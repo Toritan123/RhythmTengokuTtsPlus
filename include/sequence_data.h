@@ -764,6 +764,8 @@ extern struct SongHeader s_rat_paw_seqData;
 extern struct SongHeader s_rat_squeak_seqData;
 extern struct SongHeader s_f_boxing_two_fast_sfx_seqData;
 extern struct SongHeader s_campaign_cursor_seqData;
+extern struct SongHeader s_v_karate_man_seqData;
+extern struct SongHeader s_v_remix_1_seqData;
 extern struct SongHeader spaceball_tempo_seqData;
 extern struct SongHeader spaceball_tempo_mpart_seqData;
 extern struct SongHeader spaceball_tempo_cymbal_seqData;

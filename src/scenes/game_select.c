@@ -1051,6 +1051,20 @@ void game_select_read_dpad_inputs(void) {
     } else {
         play_sound(&s_menu_cursor1_seqData);
     }
+
+    {
+        s32 cursorLevelID = get_level_id_from_grid_xy(x, y);
+        switch (cursorLevelID) {
+            case LEVEL_KARATE_MAN:
+                play_sound(&s_v_karate_man_seqData);
+                break;
+            case LEVEL_REMIX_1:
+                play_sound(&s_v_remix_1_seqData);
+                break;
+            default:
+                break;
+        }
+    }
 }
 
 

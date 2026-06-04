@@ -9201,3 +9201,27 @@ struct SongHeader s_campaign_cursor_seqData = {
     /* Song Title    */ s_campaign_cursor_seqName,
     /* Song Number   */ 1944
 };
+
+extern const u8 s_v_karate_man_mid[];
+struct SongHeader s_v_karate_man_seqData = {
+    /* MIDI Sequence */ s_v_karate_man_mid,
+    /* Sound Player  */ SFX_PLAYER_2,
+    /* Bank Number   */ INST_BANK_61,
+    /* Volume        */ 127,
+    /* Priority      */ 90,
+    /* unk8          */ 0x40,
+    /* Song Title    */ s_v_karate_man_seqName,
+    /* Song Number   */ 1945
+};
+
+extern const u8 s_v_remix_1_mid[];
+struct SongHeader s_v_remix_1_seqData = {
+    /* MIDI Sequence */ s_v_remix_1_mid,
+    /* Sound Player  */ SFX_PLAYER_2,
+    /* Bank Number   */ INST_BANK_61,
+    /* Volume        */ 127,
+    /* Priority      */ 90,
+    /* unk8          */ 0x40,
+    /* Song Title    */ s_v_remix_1_seqName,
+    /* Song Number   */ 1946
+};

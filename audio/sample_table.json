@@ -5618,6 +5618,14 @@
         {
             "sample": "campaign_cursor.wav",
             "pitch": "C5"
+        },
+        {
+            "sample": "v_karate_man.wav",
+            "pitch": "C5"
+        },
+        {
+            "sample": "v_remix_1.wav",
+            "pitch": "C5"
         }
     ]
 }

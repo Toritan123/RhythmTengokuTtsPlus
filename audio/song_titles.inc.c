@@ -768,3 +768,5 @@ char spaceball_tempo_cymbal_seqName[] = "";
 char rhythmtweezers_tempo_seqName[] = "";
 char marching_orders_tempo_seqName[] = "";
 char s_campaign_cursor_seqName[] = "";
+char s_v_karate_man_seqName[] = "";
+char s_v_remix_1_seqName[] = "";
