@@ -6,6 +6,56 @@
 /* OPTIONS MENU SCENE */
 
 
+#include "data/scenes/options/tts_voices.inc.c"
+
+// Indices into tts_options_table.
+enum TtsOptionsVoiceEnum {
+    /* 00 */ TTS_OPT_SOUND_STEREO,
+    /* 01 */ TTS_OPT_SOUND_MONO,
+    /* 02 */ TTS_OPT_DATA_CLEAR,
+    /* 03 */ TTS_OPT_WARNING,
+    /* 04 */ TTS_OPT_YES,
+    /* 05 */ TTS_OPT_NO
+};
+
+// Short pause before speaking, so holding a direction doesn't fire a voice on
+// every entry passed through. Matches the other menus.
+#define TTS_NAME_DELAY_FRAMES 18  // ~0.3s at 60fps
+static s32 sTtsNameCountdown;
+static struct SongHeader *sTtsPendingName;
+static u8 sTtsInputsWereEnabled;  // to announce the starting selection on entry
+
+// Arm an announcement.
+static void options_speak(u32 voice) {
+    if (voice < TTS_OPTIONS_TABLE_LEN) {
+        sTtsPendingName = tts_options_table[voice];
+        sTtsNameCountdown = TTS_NAME_DELAY_FRAMES;
+    }
+}
+
+
+// Announce the highlighted row; the sound mode row includes its current value.
+static void options_speak_cursor_target(void) {
+    if (gOptionsMenu->cursorPos == OPTIONS_BUTTON_SOUND_MODE) {
+        options_speak(gOptionsMenu->soundMode ? TTS_OPT_SOUND_MONO : TTS_OPT_SOUND_STEREO);
+    } else {
+        options_speak(TTS_OPT_DATA_CLEAR);
+    }
+}
+
+
+// Count down to the pending announcement and play it when it comes due.
+static void options_update_tts(void) {
+    if (sTtsNameCountdown > 0) {
+        sTtsNameCountdown--;
+        if (sTtsNameCountdown == 0 && sTtsPendingName != NULL) {
+            play_sound(sTtsPendingName);
+            sTtsPendingName = NULL;
+        }
+    }
+}
+
+
 // Init. Static Variables
 void options_scene_init_memory(void) {
 }
@@ -148,6 +198,7 @@ void options_scene_update_main(void) {
             sprite_set_anim(gSpriteHandler, gOptionsMenu->uiDataClear, anim_options_off_data_clear, 0, 0, 0, 0);
             text_printer_set_string(gOptionsMenu->descText, options_desc_text[OPTIONS_BUTTON_SOUND_MODE]);
             play_sound(&s_menu_cursor2_seqData);
+            options_speak_cursor_target();
             break;
 
         case OPTIONS_EV_CURSOR_DOWN:
@@ -157,6 +208,7 @@ void options_scene_update_main(void) {
             sprite_set_anim(gSpriteHandler, gOptionsMenu->uiDataClear, anim_options_select_data_clear, 0, 0, 0, 0);
             text_printer_set_string(gOptionsMenu->descText, options_desc_text[OPTIONS_BUTTON_DATA_CLEAR]);
             play_sound(&s_menu_cursor2_seqData);
+            options_speak_cursor_target();
             break;
 
         case OPTIONS_EV_CONFIRM:
@@ -166,6 +218,7 @@ void options_scene_update_main(void) {
                 D_030046a8->data.unk294[8] = gOptionsMenu->soundMode;
                 set_sound_mode(gOptionsMenu->soundMode);
                 request_game_save_data_write();
+                options_speak_cursor_target();  // announce the new value
             } else {
                 gOptionsMenu->warningCursorPos = OPTIONS_WARNING_NO;
                 options_scene_move_warning_cursor(gOptionsMenu->warningCursorPos);
@@ -173,6 +226,7 @@ void options_scene_update_main(void) {
                 sprite_set_visible(gSpriteHandler, gOptionsMenu->uiWarningCursor, TRUE);
                 text_printer_show_text(gOptionsMenu->warningText, TRUE);
                 gOptionsMenu->state = OPTIONS_SCENE_STATE_WARNING;
+                options_speak(TTS_OPT_WARNING);  // "ホントに消すの？" (cursor starts on いいえ)
             }
             play_sound(&s_menu_kettei2_seqData);
             break;
@@ -200,6 +254,7 @@ void options_scene_update_warning(void) {
         sprite_set_visible(gSpriteHandler, gOptionsMenu->uiWarningCursor, FALSE);
         text_printer_show_text(gOptionsMenu->warningText, FALSE);
         gOptionsMenu->state = OPTIONS_SCENE_STATE_MAIN;
+        options_speak_cursor_target();  // back on the main list
         return;
     }
 
@@ -218,6 +273,7 @@ void options_scene_update_warning(void) {
             text_printer_show_text(gOptionsMenu->warningText, FALSE);
             play_sound(&s_menu_cancel2_seqData);
             gOptionsMenu->state = OPTIONS_SCENE_STATE_MAIN;
+            options_speak_cursor_target();  // back on the main list
         }
     }
 
@@ -227,6 +283,7 @@ void options_scene_update_warning(void) {
             options_scene_move_warning_cursor(gOptionsMenu->warningCursorPos);
             sprite_set_anim_cel(gSpriteHandler, gOptionsMenu->uiWarningCursor, 0);
             play_sound(&s_menu_cursor1_seqData);
+            options_speak(TTS_OPT_YES);
         }
     }
 
@@ -236,6 +293,7 @@ void options_scene_update_warning(void) {
             options_scene_move_warning_cursor(gOptionsMenu->warningCursorPos);
             sprite_set_anim_cel(gSpriteHandler, gOptionsMenu->uiWarningCursor, 0);
             play_sound(&s_menu_cursor1_seqData);
+            options_speak(TTS_OPT_NO);
         }
     }
 }
@@ -243,6 +301,17 @@ void options_scene_update_warning(void) {
 
 // Scene Update (Active)
 void options_scene_update(void *sVar, s32 dArg) {
+    // Announce the starting selection once the menu becomes interactive.
+    if (options_scene_inputs_enabled()) {
+        if (!sTtsInputsWereEnabled) {
+            sTtsInputsWereEnabled = TRUE;
+            options_speak_cursor_target();
+        }
+    } else {
+        sTtsInputsWereEnabled = FALSE;
+    }
+    options_update_tts();
+
     switch (gOptionsMenu->state) {
         case OPTIONS_SCENE_STATE_EXIT:
             break;

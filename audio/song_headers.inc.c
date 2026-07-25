@@ -12741,3 +12741,75 @@ struct SongHeader s_v_menu_options_menu_seqData = {
     /* Song Title    */ s_v_menu_options_menu_seqName,
     /* Song Number   */ 2239
 };
+
+extern const u8 s_v_opt_sound_stereo_mid[];
+struct SongHeader s_v_opt_sound_stereo_seqData = {
+    /* MIDI Sequence */ s_v_opt_sound_stereo_mid,
+    /* Sound Player  */ SFX_PLAYER_4,
+    /* Bank Number   */ INST_BANK_TTS_MENU,
+    /* Volume        */ 127,
+    /* Priority      */ 127,
+    /* unk8          */ 0x40,
+    /* Song Title    */ s_v_opt_sound_stereo_seqName,
+    /* Song Number   */ 2240
+};
+
+extern const u8 s_v_opt_sound_mono_mid[];
+struct SongHeader s_v_opt_sound_mono_seqData = {
+    /* MIDI Sequence */ s_v_opt_sound_mono_mid,
+    /* Sound Player  */ SFX_PLAYER_4,
+    /* Bank Number   */ INST_BANK_TTS_MENU,
+    /* Volume        */ 127,
+    /* Priority      */ 127,
+    /* unk8          */ 0x40,
+    /* Song Title    */ s_v_opt_sound_mono_seqName,
+    /* Song Number   */ 2241
+};
+
+extern const u8 s_v_opt_data_clear_mid[];
+struct SongHeader s_v_opt_data_clear_seqData = {
+    /* MIDI Sequence */ s_v_opt_data_clear_mid,
+    /* Sound Player  */ SFX_PLAYER_4,
+    /* Bank Number   */ INST_BANK_TTS_MENU,
+    /* Volume        */ 127,
+    /* Priority      */ 127,
+    /* unk8          */ 0x40,
+    /* Song Title    */ s_v_opt_data_clear_seqName,
+    /* Song Number   */ 2242
+};
+
+extern const u8 s_v_opt_warning_mid[];
+struct SongHeader s_v_opt_warning_seqData = {
+    /* MIDI Sequence */ s_v_opt_warning_mid,
+    /* Sound Player  */ SFX_PLAYER_4,
+    /* Bank Number   */ INST_BANK_TTS_MENU,
+    /* Volume        */ 127,
+    /* Priority      */ 127,
+    /* unk8          */ 0x40,
+    /* Song Title    */ s_v_opt_warning_seqName,
+    /* Song Number   */ 2243
+};
+
+extern const u8 s_v_opt_yes_mid[];
+struct SongHeader s_v_opt_yes_seqData = {
+    /* MIDI Sequence */ s_v_opt_yes_mid,
+    /* Sound Player  */ SFX_PLAYER_4,
+    /* Bank Number   */ INST_BANK_TTS_MENU,
+    /* Volume        */ 127,
+    /* Priority      */ 127,
+    /* unk8          */ 0x40,
+    /* Song Title    */ s_v_opt_yes_seqName,
+    /* Song Number   */ 2244
+};
+
+extern const u8 s_v_opt_no_mid[];
+struct SongHeader s_v_opt_no_seqData = {
+    /* MIDI Sequence */ s_v_opt_no_mid,
+    /* Sound Player  */ SFX_PLAYER_4,
+    /* Bank Number   */ INST_BANK_TTS_MENU,
+    /* Volume        */ 127,
+    /* Priority      */ 127,
+    /* unk8          */ 0x40,
+    /* Song Title    */ s_v_opt_no_seqName,
+    /* Song Number   */ 2245
+};

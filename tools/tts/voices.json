@@ -2022,6 +2022,48 @@
       "index": 4,
       "display": "オプション",
       "reading": "オプション"
+    },
+    {
+      "id": "v_opt_sound_stereo",
+      "kind": "menu_options",
+      "index": 0,
+      "display": "サウンドモード ステレオ",
+      "reading": "サウンドモード ステレオ"
+    },
+    {
+      "id": "v_opt_sound_mono",
+      "kind": "menu_options",
+      "index": 1,
+      "display": "サウンドモード モノラル",
+      "reading": "サウンドモード モノラル"
+    },
+    {
+      "id": "v_opt_data_clear",
+      "kind": "menu_options",
+      "index": 2,
+      "display": "データのクリア",
+      "reading": "データのクリア"
+    },
+    {
+      "id": "v_opt_warning",
+      "kind": "menu_options",
+      "index": 3,
+      "display": "ホントに消すの？",
+      "reading": "ホントに消すの？"
+    },
+    {
+      "id": "v_opt_yes",
+      "kind": "menu_options",
+      "index": 4,
+      "display": "はい",
+      "reading": "はい"
+    },
+    {
+      "id": "v_opt_no",
+      "kind": "menu_options",
+      "index": 5,
+      "display": "いいえ",
+      "reading": "いいえ"
     }
   ]
 }

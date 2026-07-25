@@ -6766,6 +6766,30 @@
         {
             "sample": "v_menu_options_menu.wav",
             "pitch": "C5"
+        },
+        {
+            "sample": "v_opt_sound_stereo.wav",
+            "pitch": "C5"
+        },
+        {
+            "sample": "v_opt_sound_mono.wav",
+            "pitch": "C5"
+        },
+        {
+            "sample": "v_opt_data_clear.wav",
+            "pitch": "C5"
+        },
+        {
+            "sample": "v_opt_warning.wav",
+            "pitch": "C5"
+        },
+        {
+            "sample": "v_opt_yes.wav",
+            "pitch": "C5"
+        },
+        {
+            "sample": "v_opt_no.wav",
+            "pitch": "C5"
         }
     ]
 }

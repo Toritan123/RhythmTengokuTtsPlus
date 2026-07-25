@@ -2,7 +2,7 @@
 
 static struct SongHeader *const tts_main_menu_table[] = {
     /* 0 */ &s_v_menu_game_select_seqData,  // ゲームセレクト
-    /* 1 */ &s_v_menu_rhythm_test_seqData,  // リズム感テスト
+    /* 1 */ &s_v_menu_rhythm_test_seqData,  // リズムかん チェック
     /* 2 */ &s_v_menu_rhythm_data_room_seqData,  // リズム資料室
     /* 3 */ &s_v_menu_studio_seqData,  // スタジオ
     /* 4 */ &s_v_menu_options_menu_seqData,  // オプション
