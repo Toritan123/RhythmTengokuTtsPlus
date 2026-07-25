@@ -29,6 +29,29 @@ def load_config():
         return json.load(f)
 
 
+# 生成済み wav の素性を控えておき、reading やパラメータを変えたときに
+# --force を付け忘れても作り直されるようにする。
+MANIFEST_PATH = os.path.join(HERE, "generated.json")
+
+
+def load_manifest():
+    if not os.path.exists(MANIFEST_PATH):
+        return {}
+    with open(MANIFEST_PATH, encoding="utf-8") as f:
+        return json.load(f)
+
+
+def save_manifest(manifest):
+    with open(MANIFEST_PATH, "w", encoding="utf-8") as f:
+        json.dump(manifest, f, ensure_ascii=False, indent=2, sort_keys=True)
+        f.write("\n")
+
+
+def manifest_key(params):
+    """wav の内容を決めるものだけを並べた指紋。"""
+    return json.dumps({k: params[k] for k in sorted(params)}, ensure_ascii=False)
+
+
 def build_params(defaults, phrase):
     params = dict(defaults)
     params.update(phrase.get("overrides", {}))
@@ -304,16 +327,19 @@ def main():
             print(f"unknown ids: {sorted(missing)}", file=sys.stderr)
             sys.exit(1)
 
+    manifest = load_manifest()
     skipped = generated = failed = 0
     for phrase in targets:
-        # `reuse` フレーズは別サンプルを共有するので独自 wav は生成しない
-        if phrase.get("reuse"):
+        # `reuse` は別サンプルを共有、`parts` は他フレーズの連結で鳴らすので
+        # どちらも独自の wav は持たない
+        if phrase.get("reuse") or phrase.get("parts"):
             continue
         out_path = os.path.join(out_dir, phrase["id"] + ".wav")
         rel_path = os.path.relpath(out_path, REPO)
         params = build_params(cfg["defaults"], phrase)
 
-        if os.path.exists(out_path) and not args.force:
+        key = manifest_key(params)
+        if os.path.exists(out_path) and not args.force and manifest.get(phrase["id"]) == key:
             print(f"[skip]    {rel_path}  ({phrase['display']})")
             skipped += 1
             continue
@@ -334,6 +360,8 @@ def main():
 
         size = os.path.getsize(out_path)
         print(f"          {size} bytes")
+        manifest[phrase["id"]] = key
+        save_manifest(manifest)
         generated += 1
         time.sleep(0.5)
 

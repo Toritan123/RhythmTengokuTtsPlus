@@ -34,15 +34,38 @@ PATH_TITLES = os.path.join(REPO, "audio", "song_titles.inc.c")
 PATH_SEQ_DATA = os.path.join(REPO, "include", "sequence_data.h")
 PATH_TTS_TABLE = os.path.join(REPO, "data", "scenes", "game_select", "tts_voices.inc.c")
 # Index-based menu tables: kind -> (output file, C array name).
-# Each gets its own file so the scene only pulls in what it needs.
+# Scenes get their own file so each includes only its own tables; several kinds
+# may share a file (they're emitted as separate arrays).
 MENU_TABLES = {
     "menu_main":    (os.path.join(REPO, "data", "scenes", "main_menu", "tts_voices.inc.c"),
                      "tts_main_menu_table"),
     "menu_options": (os.path.join(REPO, "data", "scenes", "options", "tts_voices.inc.c"),
                      "tts_options_table"),
+    "menu_toys":    (os.path.join(REPO, "data", "scenes", "medal_corner", "tts_voices.inc.c"),
+                     "tts_toys_table"),
+    "menu_endless": (os.path.join(REPO, "data", "scenes", "medal_corner", "tts_voices.inc.c"),
+                     "tts_endless_table"),
+    "menu_lessons": (os.path.join(REPO, "data", "scenes", "medal_corner", "tts_voices.inc.c"),
+                     "tts_lessons_table"),
+    "menu_medal":   (os.path.join(REPO, "data", "scenes", "medal_corner", "tts_voices.inc.c"),
+                     "tts_medal_misc_table"),
 }
 
 PCM_ID_BASE = 5000
+
+DESC_GAP_FRAMES = 60  # 名前を読み終えてから説明文が始まるまでの間 (1秒)
+
+# Emitted at the top of every generated table file. Scenes include exactly one
+# such file, so the structs are declared once per translation unit.
+TTS_STRUCT_DECL = """struct TtsClip {
+    struct SongHeader *song;
+    s16 frames;  // how long this clip runs, so the next one starts as it ends
+};
+
+struct TtsPhrase {
+    const struct TtsClip *clips;
+    u8 count;
+};"""
 
 # kind -> (bank_array_name, bank_enum_const, instrument_file_path)
 BANK_CONFIG = {
@@ -61,6 +84,17 @@ BANK_CONFIG = {
                    os.path.join(REPO, "audio", "instruments", "instruments_bank_tts_menu.inc.c")),
     "menu_options": ("inst_bank_tts_menu",    "INST_BANK_TTS_MENU",
                    os.path.join(REPO, "audio", "instruments", "instruments_bank_tts_menu.inc.c")),
+    "menu_toys":    ("inst_bank_tts_menu",    "INST_BANK_TTS_MENU",
+                   os.path.join(REPO, "audio", "instruments", "instruments_bank_tts_menu.inc.c")),
+    "menu_endless": ("inst_bank_tts_menu",    "INST_BANK_TTS_MENU",
+                   os.path.join(REPO, "audio", "instruments", "instruments_bank_tts_menu.inc.c")),
+    "menu_lessons": ("inst_bank_tts_menu",    "INST_BANK_TTS_MENU",
+                   os.path.join(REPO, "audio", "instruments", "instruments_bank_tts_menu.inc.c")),
+    "menu_medal":   ("inst_bank_tts_menu",    "INST_BANK_TTS_MENU",
+                   os.path.join(REPO, "audio", "instruments", "instruments_bank_tts_menu.inc.c")),
+    # Reusable fragments (numbers, common words) shared by composed phrases.
+    "part":         ("inst_bank_tts_menu",    "INST_BANK_TTS_MENU",
+                   os.path.join(REPO, "audio", "instruments", "instruments_bank_tts_menu.inc.c")),
 }
 
 
@@ -74,6 +108,11 @@ PLAYER_BY_KIND = {
     "superb":    "SFX_PLAYER_4",
     "menu_main": "SFX_PLAYER_4",
     "menu_options": "SFX_PLAYER_4",
+    "menu_toys": "SFX_PLAYER_4",
+    "menu_endless": "SFX_PLAYER_4",
+    "menu_lessons": "SFX_PLAYER_4",
+    "menu_medal": "SFX_PLAYER_4",
+    "part": "SFX_PLAYER_4",
 }
 
 
@@ -304,7 +343,9 @@ def append_seq_data(vid):
 # -------- TTS voice tables regen (per kind) --------
 
 def regen_voice_tables(phrases):
-    """3種類のテーブルを1ファイルに生成: names / descs / epilogue"""
+    """各シーン用の lookup テーブルを生成する。"""
+    by_id = {p["id"]: p for p in phrases}
+
     by_kind = {None: [], "desc": [], "try_again": [], "ok": [], "superb": []}
     for p in phrases:
         if not p.get("level"):
@@ -320,36 +361,82 @@ def regen_voice_tables(phrases):
         lines.append("};")
         return "\n".join(lines)
 
+    def sample_of(vid):
+        """実際に鳴るサンプルの id（reuse をたどる）。"""
+        seen = set()
+        while vid in by_id and by_id[vid].get("reuse"):
+            if vid in seen:
+                raise RuntimeError(f"reuse loop at {vid}")
+            seen.add(vid)
+            vid = by_id[vid]["reuse"]
+        return vid
+
     def wav_frames(vid):
         """wav の長さを 60fps フレーム数で返す（見つからなければ 90）。"""
         import wave as _wave
-        p = os.path.join(PATH_SAMPLES, f"{vid}.wav")
+        p = os.path.join(PATH_SAMPLES, f"{sample_of(vid)}.wav")
         if not os.path.exists(p):
             return 90
         with _wave.open(p) as w:
             sec = w.getnframes() / w.getframerate()
         return int(round(sec * 60))
 
+    def clips_of(vid):
+        """フレーズを (song シンボル, フレーム数) の並びに展開する。
+        parts を持つものは各部品の音を順に鳴らす。"""
+        p = by_id.get(vid)
+        if p is not None and p.get("parts"):
+            out = []
+            for part in p["parts"]:
+                out.extend(clips_of(part))
+            return out
+        return [(f"s_{vid}_seqData", wav_frames(vid))]
+
+    def phrase_frames(vid):
+        return sum(f for _, f in clips_of(vid))
+
     # level -> name duration in frames
-    name_frames = {p["level"]: wav_frames(p["id"]) for p in by_kind[None]}
+    name_frames = {p["level"]: phrase_frames(p["id"]) for p in by_kind[None]}
+
+    # Emits `<table>_clips_N[]` arrays plus the TtsPhrase table itself.
+    def emit_phrase_table(table_name, items, label=lambda p: p["display"]):
+        lines = []
+        for i, p in enumerate(items):
+            cl = ", ".join(f"{{ &{sym}, {fr} }}" for sym, fr in clips_of(p["id"]))
+            lines.append(f"static const struct TtsClip {table_name}_clips_{i}[] = {{ {cl} }};")
+        lines.append("")
+        lines.append(f"static const struct TtsPhrase {table_name}[] = {{")
+        for i, p in enumerate(items):
+            n = len(clips_of(p["id"]))
+            lines.append(f"    /* {i} */ {{ {table_name}_clips_{i}, {n} }},  // {label(p)}")
+        lines.append("};")
+        lines.append(f"#define {table_name.upper()}_LEN "
+                     f"(sizeof({table_name}) / sizeof({table_name}[0]))")
+        return "\n".join(lines)
 
     out = []
     out.append("// Auto-generated by tools/tts/wire.py. Do not hand-edit.")
     out.append("")
+    out.append(TTS_STRUCT_DECL)
+    out.append("")
     out.append("struct TtsVoiceEntry {")
     out.append("    s32 levelID;")
-    out.append("    struct SongHeader *song;")
+    out.append("    const struct TtsPhrase *phrase;")
     out.append("};")
     out.append("")
 
-    # Names table (existing name)
-    rows = [f"    {{ {p['level']}, &s_{p['id']}_seqData }}," for p in by_kind[None]]
+    # Names: one phrase each, so "カラテ家 ２" can reuse the "カラテ家" clip.
+    out.append(emit_phrase_table("tts_name_phrases", by_kind[None]))
+    out.append("")
+    rows = [f"    {{ {p['level']}, &tts_name_phrases[{i}] }},"
+            for i, p in enumerate(by_kind[None])]
     out.append(emit_table("TtsVoiceEntry", "tts_voice_table", rows))
     out.append(f"#define TTS_VOICE_TABLE_LEN (sizeof(tts_voice_table) / sizeof(tts_voice_table[0]))")
     out.append("")
 
     # Desc table: {level, song, delayFrames}
-    # delayFrames = 名前の長さ + 60 (1秒) — 名前が鳴り終わって1秒後に説明文が鳴る
+    # delayFrames は「名前を読み終えてから説明文までの間」。名前の長さは
+    # 読み上げキューが面倒を見るので、ここは純粋な待ち時間だけを持つ。
     out.append("struct TtsDescEntry {")
     out.append("    s32 levelID;")
     out.append("    struct SongHeader *song;")
@@ -358,8 +445,8 @@ def regen_voice_tables(phrases):
     out.append("")
     rows = []
     for p in by_kind["desc"]:
-        delay = name_frames.get(p["level"], 66) + 60
-        rows.append(f"    {{ {p['level']}, &s_{p['id']}_seqData, {delay} }},")
+        delay = DESC_GAP_FRAMES
+        rows.append(f"    {{ {p['level']}, &s_{sample_of(p['id'])}_seqData, {delay} }},")
     out.append(emit_table("TtsDescEntry", "tts_desc_table", rows))
     out.append(f"#define TTS_DESC_TABLE_LEN (sizeof(tts_desc_table) / sizeof(tts_desc_table[0]))")
     out.append("")
@@ -384,7 +471,7 @@ def regen_voice_tables(phrases):
     for lvl in sorted(ep, key=lambda x: (x != "LEVEL_KARATE_MAN", x)):
         d = ep[lvl]
         def ref(k):
-            return f"&s_{d[k]}_seqData" if k in d else "NULL"
+            return f"&s_{sample_of(d[k])}_seqData" if k in d else "NULL"
         rows.append(f"    {{ {lvl}, {ref('try_again')}, {ref('ok')}, {ref('superb')} }},")
     out.append(emit_table("TtsEpilogueEntry", "tts_epilogue_table", rows))
     out.append(f"#define TTS_EPILOGUE_TABLE_LEN (sizeof(tts_epilogue_table) / sizeof(tts_epilogue_table[0]))")
@@ -393,24 +480,97 @@ def regen_voice_tables(phrases):
     write_text(PATH_TTS_TABLE, "\n".join(out))
 
     # Menu tables live in their own files, indexed directly by the scene's own
-    # enum, so each scene includes only its own table (no level enums needed).
+    # enum, so each scene includes only its own tables (no level enums needed).
+    # Kinds that share a path are emitted into that file as separate arrays.
+    by_path = {}
     for kind, (path, table_name) in MENU_TABLES.items():
         items = sorted((p for p in phrases if p.get("kind") == kind),
                        key=lambda p: p["index"])
-        if not items:
-            continue
-        mout = ["// Auto-generated by tools/tts/wire.py. Do not hand-edit.", ""]
-        mout.append(f"static struct SongHeader *const {table_name}[] = {{")
-        mout += [f"    /* {p['index']} */ &s_{p['id']}_seqData,  // {p['display']}"
-                 for p in items]
-        mout.append("};")
-        mout.append(f"#define {table_name.upper()}_LEN "
-                    f"(sizeof({table_name}) / sizeof({table_name}[0]))")
-        mout.append("")
+        if items:
+            by_path.setdefault(path, []).append((table_name, items))
+
+    for path, tables in by_path.items():
+        mout = ["// Auto-generated by tools/tts/wire.py. Do not hand-edit.", "",
+                TTS_STRUCT_DECL, ""]
+        for table_name, items in tables:
+            mout.append(emit_phrase_table(table_name, items))
+            mout.append("")
         write_text(path, "\n".join(mout))
 
 
 # -------- main --------
+
+# -------- rebuild (drop every TTS entry, then wire from scratch) --------
+
+def strip_all_tts():
+    """配線済みの TTS エントリを全て取り除く。
+    合成/共有に切り替えて不要になったサンプルが ROM に残り続けるのを防ぐため、
+    毎回まっさらから貼り直せるようにしてある。
+    TTS の曲は song テーブルの末尾に固まっているので、消して詰め直しても
+    既存の曲番号はずれない。"""
+    # sample_table.json
+    with open(PATH_SAMPLE_TABLE, encoding="utf-8") as f:
+        data = json.load(f)
+    before = len(data["samples"])
+    data["samples"] = [s for s in data["samples"] if not s["sample"].startswith("v_")]
+    with open(PATH_SAMPLE_TABLE, "w", encoding="utf-8") as f:
+        json.dump(data, f, indent=4, ensure_ascii=False)
+        f.write("\n")
+    print(f"  sample_table: {before} -> {len(data['samples'])}")
+
+    # instrument files: keep only the leading comment block
+    for _, _, path in set(BANK_CONFIG.values()):
+        if not os.path.exists(path):
+            continue
+        head = []
+        for line in read(path).splitlines():
+            if line.startswith("//") or not line.strip():
+                head.append(line)
+            else:
+                break
+        write_text(path, "\n".join(head).rstrip() + "\n")
+
+    # bank arrays: back to a single NULL slot
+    banks = read(PATH_INST_BANKS)
+    for bank_name, _, _ in set(BANK_CONFIG.values()):
+        banks = replace_bank_block(banks, bank_name, render_bank(bank_name, []))
+    write_text(PATH_INST_BANKS, banks)
+
+    # song headers: drop each `extern ... s_v_*_mid[];` + its SongHeader block
+    headers = read(PATH_HEADERS)
+    headers = re.sub(r"\nextern const u8 s_v_\w+_mid\[\];\nstruct SongHeader s_v_\w+_seqData = \{.*?\n\};\n",
+                     "\n", headers, flags=re.DOTALL)
+    write_text(PATH_HEADERS, headers)
+
+    # song defines / titles / externs
+    defines = [l for l in read(PATH_DEFINES).splitlines()
+               if not re.search(r"&s_v_\w+_seqData", l)]
+    write_text(PATH_DEFINES, "\n".join(defines).rstrip() + "\n")
+
+    titles = [l for l in read(PATH_TITLES).splitlines()
+              if not re.match(r"char s_v_\w+_seqName\[\]", l)]
+    write_text(PATH_TITLES, "\n".join(titles).rstrip() + "\n")
+
+    seq = [l for l in read(PATH_SEQ_DATA).splitlines()
+           if not re.match(r"extern struct SongHeader s_v_\w+_seqData;", l)]
+    write_text(PATH_SEQ_DATA, "\n".join(seq).rstrip() + "\n")
+
+
+def prune_orphan_media(cfg):
+    """自前の音源を持たないフレーズの wav / mid を消す。"""
+    keep = {p["id"] for p in cfg["phrases"]
+            if not p.get("parts") and not p.get("reuse")}
+    removed = 0
+    for name in os.listdir(PATH_SAMPLES):
+        if name.startswith("v_") and name.endswith(".wav"):
+            if name[:-4] not in keep:
+                os.remove(os.path.join(PATH_SAMPLES, name)); removed += 1
+    for name in os.listdir(PATH_SEQUENCES):
+        if name.startswith("s_v_") and name.endswith(".mid"):
+            if name[2:-4] not in keep:
+                os.remove(os.path.join(PATH_SEQUENCES, name)); removed += 1
+    print(f"  removed {removed} orphan wav/mid")
+
 
 def refresh_all_midis():
     """既存の全 TTS MIDI を、現在の program を維持しつつ作り直す
@@ -445,6 +605,8 @@ def main():
     parser.add_argument("--dry-run", action="store_true")
     parser.add_argument("--refresh-midi", action="store_true",
                         help="既存 MIDI を全て作り直す（リバーブ抑制/ノート長更新）")
+    parser.add_argument("--rebuild", action="store_true",
+                        help="TTS の配線を一度全部剥がしてから貼り直す（不要サンプルの掃除）")
     args = parser.parse_args()
 
     if args.refresh_midi:
@@ -454,6 +616,11 @@ def main():
     with open(PATH_VOICES, encoding="utf-8") as f:
         cfg = json.load(f)
 
+    if args.rebuild:
+        print("rebuilding TTS wiring from scratch:")
+        prune_orphan_media(cfg)
+        strip_all_tts()
+
     headers = read(PATH_HEADERS)
     new_count = 0
     seen_pcm = None
@@ -461,6 +628,9 @@ def main():
     for phrase in cfg["phrases"]:
         vid = phrase["id"]
         kind = phrase.get("kind")
+        # 部品の連結 / 他サンプルの共有で鳴らすものは自前の音源を持たない
+        if phrase.get("parts") or phrase.get("reuse"):
+            continue
         wav_path = os.path.join(PATH_SAMPLES, f"{vid}.wav")
         if not os.path.exists(wav_path):
             print(f"[SKIP]  {vid}: wav missing", file=sys.stderr)

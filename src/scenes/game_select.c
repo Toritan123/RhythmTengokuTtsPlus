@@ -11,13 +11,14 @@
 
 
 #include "data/scenes/game_select/tts_voices.inc.c"
+#include "src/tts_speech.inc.c"
 
-static struct SongHeader *game_select_tts_voice_for_level(s32 levelID) {
+static const struct TtsPhrase *game_select_tts_voice_for_level(s32 levelID) {
     u32 i;
     if (levelID < 0) return NULL;
     for (i = 0; i < TTS_VOICE_TABLE_LEN; i++) {
         if (tts_voice_table[i].levelID == levelID) {
-            return tts_voice_table[i].song;
+            return tts_voice_table[i].phrase;
         }
     }
     return NULL;
@@ -35,20 +36,12 @@ static const struct TtsDescEntry *game_select_tts_desc_entry(s32 levelID) {
     return NULL;
 }
 
-// Description countdown: armed on each cursor move (in read_dpad_inputs) to the
-// level's delayFrames (= name duration + ~1s). scene_update decrements it each
-// frame and plays the description when it reaches 0, so the description starts
-// ~1s after the game-name voice has finished. Moving again re-arms it.
+// The description follows the name: once the name has finished, its countdown
+// (the level's delayFrames) runs down and then the description plays. Moving
+// the cursor re-arms both. The name itself goes through the shared tts queue.
 static s32 sTtsDescCountdown;
 static struct SongHeader *sTtsPendingDesc;
 static struct SongHeader *sTtsPlayingDesc;  // currently-sounding description (to stop on move)
-static u8 sTtsInputsWereEnabled;  // to announce the starting selection on entry
-
-// Short pause before the name is spoken, so scrolling quickly through the grid
-// doesn't fire a voice on every cell passed through.
-#define TTS_NAME_DELAY_FRAMES 18  // ~0.3s at 60fps
-static s32 sTtsNameCountdown;
-static struct SongHeader *sTtsPendingName;
 static const struct TtsDescEntry *sTtsPendingDescEntry;
 
 // Arm the announcement for the level under the cursor: the name after a short
@@ -66,17 +59,15 @@ static void game_select_speak_cursor_target(s32 x, s32 y) {
     }
     sTtsDescCountdown = 0;
     sTtsPendingDesc = NULL;
+    sTtsPendingDescEntry = NULL;
 
     if (levelState < LEVEL_STATE_OPEN) {
-        sTtsNameCountdown = 0;
-        sTtsPendingName = NULL;
-        sTtsPendingDescEntry = NULL;
+        tts_speak(NULL);
         return;
     }
 
-    sTtsPendingName = game_select_tts_voice_for_level(levelID);
+    tts_speak(game_select_tts_voice_for_level(levelID));
     sTtsPendingDescEntry = game_select_tts_desc_entry(levelID);
-    sTtsNameCountdown = (sTtsPendingName != NULL) ? TTS_NAME_DELAY_FRAMES : 0;
 }
 
 
@@ -1368,20 +1359,16 @@ void game_select_scene_update(void *sVar, s32 dArg) {
             game_select_speak_cursor_target(gGameSelect->cursorX, gGameSelect->cursorY);
         }
 
-        if (sTtsNameCountdown > 0) {
-            sTtsNameCountdown--;
-            if (sTtsNameCountdown == 0) {
-                if (sTtsPendingName != NULL) {
-                    play_sound(sTtsPendingName);
-                    sTtsPendingName = NULL;
-                }
-                if (sTtsPendingDescEntry != NULL) {
-                    sTtsDescCountdown = sTtsPendingDescEntry->delayFrames;
-                    sTtsPendingDesc = sTtsPendingDescEntry->song;
-                    sTtsPendingDescEntry = NULL;
-                }
-            }
-        } else if (sTtsDescCountdown > 0) {
+        tts_update();
+
+        // Once the name has started its last clip, hand over to the description.
+        if (tts_is_finished() && (sTtsPendingDescEntry != NULL)) {
+            sTtsDescCountdown = sTtsPendingDescEntry->delayFrames;
+            sTtsPendingDesc = sTtsPendingDescEntry->song;
+            sTtsPendingDescEntry = NULL;
+        }
+
+        if (sTtsDescCountdown > 0) {
             sTtsDescCountdown--;
             if (sTtsDescCountdown == 0 && sTtsPendingDesc != NULL) {
                 play_sound(sTtsPendingDesc);
@@ -1390,8 +1377,7 @@ void game_select_scene_update(void *sVar, s32 dArg) {
             }
         }
     } else {
-        sTtsNameCountdown = 0;
-        sTtsPendingName = NULL;
+        tts_speak(NULL);
         sTtsPendingDescEntry = NULL;
         sTtsDescCountdown = 0;
         sTtsPendingDesc = NULL;

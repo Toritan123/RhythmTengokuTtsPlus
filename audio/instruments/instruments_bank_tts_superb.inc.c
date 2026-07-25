@@ -2,7 +2,7 @@
 // Managed by tools/tts/wire.py.
 
 extern struct SampleData v_karate_man_superb_data;
-struct InstrumentPCM instrument_pcm_5064 = {
+struct InstrumentPCM instrument_pcm_5040 = {
     /* Type      */ INSTRUMENT_PCM_ALIGNED,
     /* Key       */ 0x3C,
     /* Fast Read */ FALSE,
@@ -17,7 +17,7 @@ struct InstrumentPCM instrument_pcm_5064 = {
 };
 
 extern struct SampleData v_karate_man_2_superb_data;
-struct InstrumentPCM instrument_pcm_5068 = {
+struct InstrumentPCM instrument_pcm_5044 = {
     /* Type      */ INSTRUMENT_PCM_ALIGNED,
     /* Key       */ 0x3C,
     /* Fast Read */ FALSE,
@@ -32,7 +32,7 @@ struct InstrumentPCM instrument_pcm_5068 = {
 };
 
 extern struct SampleData v_clappy_trio_superb_data;
-struct InstrumentPCM instrument_pcm_5072 = {
+struct InstrumentPCM instrument_pcm_5048 = {
     /* Type      */ INSTRUMENT_PCM_ALIGNED,
     /* Key       */ 0x3C,
     /* Fast Read */ FALSE,
@@ -47,7 +47,7 @@ struct InstrumentPCM instrument_pcm_5072 = {
 };
 
 extern struct SampleData v_snappy_trio_superb_data;
-struct InstrumentPCM instrument_pcm_5076 = {
+struct InstrumentPCM instrument_pcm_5052 = {
     /* Type      */ INSTRUMENT_PCM_ALIGNED,
     /* Key       */ 0x3C,
     /* Fast Read */ FALSE,
@@ -62,7 +62,7 @@ struct InstrumentPCM instrument_pcm_5076 = {
 };
 
 extern struct SampleData v_polyrhythm_superb_data;
-struct InstrumentPCM instrument_pcm_5080 = {
+struct InstrumentPCM instrument_pcm_5056 = {
     /* Type      */ INSTRUMENT_PCM_ALIGNED,
     /* Key       */ 0x3C,
     /* Fast Read */ FALSE,
@@ -77,7 +77,7 @@ struct InstrumentPCM instrument_pcm_5080 = {
 };
 
 extern struct SampleData v_polyrhythm_2_superb_data;
-struct InstrumentPCM instrument_pcm_5084 = {
+struct InstrumentPCM instrument_pcm_5060 = {
     /* Type      */ INSTRUMENT_PCM_ALIGNED,
     /* Key       */ 0x3C,
     /* Fast Read */ FALSE,
@@ -92,7 +92,7 @@ struct InstrumentPCM instrument_pcm_5084 = {
 };
 
 extern struct SampleData v_night_walk_superb_data;
-struct InstrumentPCM instrument_pcm_5088 = {
+struct InstrumentPCM instrument_pcm_5064 = {
     /* Type      */ INSTRUMENT_PCM_ALIGNED,
     /* Key       */ 0x3C,
     /* Fast Read */ FALSE,
@@ -107,7 +107,7 @@ struct InstrumentPCM instrument_pcm_5088 = {
 };
 
 extern struct SampleData v_night_walk_2_superb_data;
-struct InstrumentPCM instrument_pcm_5092 = {
+struct InstrumentPCM instrument_pcm_5068 = {
     /* Type      */ INSTRUMENT_PCM_ALIGNED,
     /* Key       */ 0x3C,
     /* Fast Read */ FALSE,
@@ -122,7 +122,7 @@ struct InstrumentPCM instrument_pcm_5092 = {
 };
 
 extern struct SampleData v_rhythm_tweezers_superb_data;
-struct InstrumentPCM instrument_pcm_5096 = {
+struct InstrumentPCM instrument_pcm_5072 = {
     /* Type      */ INSTRUMENT_PCM_ALIGNED,
     /* Key       */ 0x3C,
     /* Fast Read */ FALSE,
@@ -137,7 +137,7 @@ struct InstrumentPCM instrument_pcm_5096 = {
 };
 
 extern struct SampleData v_rhythm_tweezers_2_superb_data;
-struct InstrumentPCM instrument_pcm_5100 = {
+struct InstrumentPCM instrument_pcm_5076 = {
     /* Type      */ INSTRUMENT_PCM_ALIGNED,
     /* Key       */ 0x3C,
     /* Fast Read */ FALSE,
@@ -152,7 +152,7 @@ struct InstrumentPCM instrument_pcm_5100 = {
 };
 
 extern struct SampleData v_sick_beats_superb_data;
-struct InstrumentPCM instrument_pcm_5104 = {
+struct InstrumentPCM instrument_pcm_5080 = {
     /* Type      */ INSTRUMENT_PCM_ALIGNED,
     /* Key       */ 0x3C,
     /* Fast Read */ FALSE,
@@ -167,7 +167,7 @@ struct InstrumentPCM instrument_pcm_5104 = {
 };
 
 extern struct SampleData v_bouncy_road_superb_data;
-struct InstrumentPCM instrument_pcm_5108 = {
+struct InstrumentPCM instrument_pcm_5084 = {
     /* Type      */ INSTRUMENT_PCM_ALIGNED,
     /* Key       */ 0x3C,
     /* Fast Read */ FALSE,
@@ -182,7 +182,7 @@ struct InstrumentPCM instrument_pcm_5108 = {
 };
 
 extern struct SampleData v_bouncy_road_2_superb_data;
-struct InstrumentPCM instrument_pcm_5112 = {
+struct InstrumentPCM instrument_pcm_5088 = {
     /* Type      */ INSTRUMENT_PCM_ALIGNED,
     /* Key       */ 0x3C,
     /* Fast Read */ FALSE,
@@ -197,7 +197,7 @@ struct InstrumentPCM instrument_pcm_5112 = {
 };
 
 extern struct SampleData v_ninja_bodyguard_superb_data;
-struct InstrumentPCM instrument_pcm_5116 = {
+struct InstrumentPCM instrument_pcm_5092 = {
     /* Type      */ INSTRUMENT_PCM_ALIGNED,
     /* Key       */ 0x3C,
     /* Fast Read */ FALSE,
@@ -212,7 +212,7 @@ struct InstrumentPCM instrument_pcm_5116 = {
 };
 
 extern struct SampleData v_ninja_reincarnate_superb_data;
-struct InstrumentPCM instrument_pcm_5120 = {
+struct InstrumentPCM instrument_pcm_5096 = {
     /* Type      */ INSTRUMENT_PCM_ALIGNED,
     /* Key       */ 0x3C,
     /* Fast Read */ FALSE,
@@ -227,7 +227,7 @@ struct InstrumentPCM instrument_pcm_5120 = {
 };
 
 extern struct SampleData v_sneaky_spirits_superb_data;
-struct InstrumentPCM instrument_pcm_5124 = {
+struct InstrumentPCM instrument_pcm_5100 = {
     /* Type      */ INSTRUMENT_PCM_ALIGNED,
     /* Key       */ 0x3C,
     /* Fast Read */ FALSE,
@@ -242,7 +242,7 @@ struct InstrumentPCM instrument_pcm_5124 = {
 };
 
 extern struct SampleData v_sneaky_spirits_2_superb_data;
-struct InstrumentPCM instrument_pcm_5128 = {
+struct InstrumentPCM instrument_pcm_5104 = {
     /* Type      */ INSTRUMENT_PCM_ALIGNED,
     /* Key       */ 0x3C,
     /* Fast Read */ FALSE,
@@ -257,7 +257,7 @@ struct InstrumentPCM instrument_pcm_5128 = {
 };
 
 extern struct SampleData v_samurai_slice_superb_data;
-struct InstrumentPCM instrument_pcm_5132 = {
+struct InstrumentPCM instrument_pcm_5108 = {
     /* Type      */ INSTRUMENT_PCM_ALIGNED,
     /* Key       */ 0x3C,
     /* Fast Read */ FALSE,
@@ -272,7 +272,7 @@ struct InstrumentPCM instrument_pcm_5132 = {
 };
 
 extern struct SampleData v_spaceball_superb_data;
-struct InstrumentPCM instrument_pcm_5136 = {
+struct InstrumentPCM instrument_pcm_5112 = {
     /* Type      */ INSTRUMENT_PCM_ALIGNED,
     /* Key       */ 0x3C,
     /* Fast Read */ FALSE,
@@ -287,7 +287,7 @@ struct InstrumentPCM instrument_pcm_5136 = {
 };
 
 extern struct SampleData v_spaceball_2_superb_data;
-struct InstrumentPCM instrument_pcm_5140 = {
+struct InstrumentPCM instrument_pcm_5116 = {
     /* Type      */ INSTRUMENT_PCM_ALIGNED,
     /* Key       */ 0x3C,
     /* Fast Read */ FALSE,
@@ -302,7 +302,7 @@ struct InstrumentPCM instrument_pcm_5140 = {
 };
 
 extern struct SampleData v_tap_trial_superb_data;
-struct InstrumentPCM instrument_pcm_5144 = {
+struct InstrumentPCM instrument_pcm_5120 = {
     /* Type      */ INSTRUMENT_PCM_ALIGNED,
     /* Key       */ 0x3C,
     /* Fast Read */ FALSE,
@@ -317,7 +317,7 @@ struct InstrumentPCM instrument_pcm_5144 = {
 };
 
 extern struct SampleData v_tap_trial_2_superb_data;
-struct InstrumentPCM instrument_pcm_5148 = {
+struct InstrumentPCM instrument_pcm_5124 = {
     /* Type      */ INSTRUMENT_PCM_ALIGNED,
     /* Key       */ 0x3C,
     /* Fast Read */ FALSE,
@@ -332,7 +332,7 @@ struct InstrumentPCM instrument_pcm_5148 = {
 };
 
 extern struct SampleData v_marching_orders_superb_data;
-struct InstrumentPCM instrument_pcm_5152 = {
+struct InstrumentPCM instrument_pcm_5128 = {
     /* Type      */ INSTRUMENT_PCM_ALIGNED,
     /* Key       */ 0x3C,
     /* Fast Read */ FALSE,
@@ -347,7 +347,7 @@ struct InstrumentPCM instrument_pcm_5152 = {
 };
 
 extern struct SampleData v_marching_orders_2_superb_data;
-struct InstrumentPCM instrument_pcm_5156 = {
+struct InstrumentPCM instrument_pcm_5132 = {
     /* Type      */ INSTRUMENT_PCM_ALIGNED,
     /* Key       */ 0x3C,
     /* Fast Read */ FALSE,
@@ -362,7 +362,7 @@ struct InstrumentPCM instrument_pcm_5156 = {
 };
 
 extern struct SampleData v_wizards_waltz_superb_data;
-struct InstrumentPCM instrument_pcm_5160 = {
+struct InstrumentPCM instrument_pcm_5136 = {
     /* Type      */ INSTRUMENT_PCM_ALIGNED,
     /* Key       */ 0x3C,
     /* Fast Read */ FALSE,
@@ -377,7 +377,7 @@ struct InstrumentPCM instrument_pcm_5160 = {
 };
 
 extern struct SampleData v_bunny_hop_superb_data;
-struct InstrumentPCM instrument_pcm_5164 = {
+struct InstrumentPCM instrument_pcm_5140 = {
     /* Type      */ INSTRUMENT_PCM_ALIGNED,
     /* Key       */ 0x3C,
     /* Fast Read */ FALSE,
@@ -392,7 +392,7 @@ struct InstrumentPCM instrument_pcm_5164 = {
 };
 
 extern struct SampleData v_fireworks_superb_data;
-struct InstrumentPCM instrument_pcm_5168 = {
+struct InstrumentPCM instrument_pcm_5144 = {
     /* Type      */ INSTRUMENT_PCM_ALIGNED,
     /* Key       */ 0x3C,
     /* Fast Read */ FALSE,
@@ -407,7 +407,7 @@ struct InstrumentPCM instrument_pcm_5168 = {
 };
 
 extern struct SampleData v_power_calligraphy_superb_data;
-struct InstrumentPCM instrument_pcm_5172 = {
+struct InstrumentPCM instrument_pcm_5148 = {
     /* Type      */ INSTRUMENT_PCM_ALIGNED,
     /* Key       */ 0x3C,
     /* Fast Read */ FALSE,
@@ -421,23 +421,8 @@ struct InstrumentPCM instrument_pcm_5172 = {
     /* ADSR Rel  */ 0x1FC000,
 };
 
-extern struct SampleData v_power_calligraphy_2_superb_data;
-struct InstrumentPCM instrument_pcm_5176 = {
-    /* Type      */ INSTRUMENT_PCM_ALIGNED,
-    /* Key       */ 0x3C,
-    /* Fast Read */ FALSE,
-    /* Panning   */ 127,
-    /* Sample    */ &v_power_calligraphy_2_superb_data,
-    /* ADSR Init */ 0x7F0000,
-    /* ADSR Sus  */ 0x7F0000,
-    /* ADSR Atk  */ 0x600000,
-    /* ADSR Dec  */ 0x208000,
-    /* ADSR Fade */ 0x000000,
-    /* ADSR Rel  */ 0x1FC000,
-};
-
 extern struct SampleData v_toss_boys_superb_data;
-struct InstrumentPCM instrument_pcm_5180 = {
+struct InstrumentPCM instrument_pcm_5152 = {
     /* Type      */ INSTRUMENT_PCM_ALIGNED,
     /* Key       */ 0x3C,
     /* Fast Read */ FALSE,
@@ -452,7 +437,7 @@ struct InstrumentPCM instrument_pcm_5180 = {
 };
 
 extern struct SampleData v_toss_boys_2_superb_data;
-struct InstrumentPCM instrument_pcm_5184 = {
+struct InstrumentPCM instrument_pcm_5154 = {
     /* Type      */ INSTRUMENT_PCM_ALIGNED,
     /* Key       */ 0x3C,
     /* Fast Read */ FALSE,
@@ -467,7 +452,7 @@ struct InstrumentPCM instrument_pcm_5184 = {
 };
 
 extern struct SampleData v_rat_race_superb_data;
-struct InstrumentPCM instrument_pcm_5188 = {
+struct InstrumentPCM instrument_pcm_5158 = {
     /* Type      */ INSTRUMENT_PCM_ALIGNED,
     /* Key       */ 0x3C,
     /* Fast Read */ FALSE,
@@ -482,7 +467,7 @@ struct InstrumentPCM instrument_pcm_5188 = {
 };
 
 extern struct SampleData v_tram_pauline_superb_data;
-struct InstrumentPCM instrument_pcm_5192 = {
+struct InstrumentPCM instrument_pcm_5162 = {
     /* Type      */ INSTRUMENT_PCM_ALIGNED,
     /* Key       */ 0x3C,
     /* Fast Read */ FALSE,
@@ -497,7 +482,7 @@ struct InstrumentPCM instrument_pcm_5192 = {
 };
 
 extern struct SampleData v_showtime_superb_data;
-struct InstrumentPCM instrument_pcm_5196 = {
+struct InstrumentPCM instrument_pcm_5166 = {
     /* Type      */ INSTRUMENT_PCM_ALIGNED,
     /* Key       */ 0x3C,
     /* Fast Read */ FALSE,
@@ -512,7 +497,7 @@ struct InstrumentPCM instrument_pcm_5196 = {
 };
 
 extern struct SampleData v_space_dance_superb_data;
-struct InstrumentPCM instrument_pcm_5200 = {
+struct InstrumentPCM instrument_pcm_5170 = {
     /* Type      */ INSTRUMENT_PCM_ALIGNED,
     /* Key       */ 0x3C,
     /* Fast Read */ FALSE,
@@ -527,7 +512,7 @@ struct InstrumentPCM instrument_pcm_5200 = {
 };
 
 extern struct SampleData v_cosmic_dance_superb_data;
-struct InstrumentPCM instrument_pcm_5204 = {
+struct InstrumentPCM instrument_pcm_5174 = {
     /* Type      */ INSTRUMENT_PCM_ALIGNED,
     /* Key       */ 0x3C,
     /* Fast Read */ FALSE,
@@ -542,7 +527,7 @@ struct InstrumentPCM instrument_pcm_5204 = {
 };
 
 extern struct SampleData v_rap_men_superb_data;
-struct InstrumentPCM instrument_pcm_5208 = {
+struct InstrumentPCM instrument_pcm_5178 = {
     /* Type      */ INSTRUMENT_PCM_ALIGNED,
     /* Key       */ 0x3C,
     /* Fast Read */ FALSE,
@@ -557,7 +542,7 @@ struct InstrumentPCM instrument_pcm_5208 = {
 };
 
 extern struct SampleData v_rap_women_superb_data;
-struct InstrumentPCM instrument_pcm_5212 = {
+struct InstrumentPCM instrument_pcm_5182 = {
     /* Type      */ INSTRUMENT_PCM_ALIGNED,
     /* Key       */ 0x3C,
     /* Fast Read */ FALSE,
@@ -572,7 +557,7 @@ struct InstrumentPCM instrument_pcm_5212 = {
 };
 
 extern struct SampleData v_quiz_show_superb_data;
-struct InstrumentPCM instrument_pcm_5216 = {
+struct InstrumentPCM instrument_pcm_5186 = {
     /* Type      */ INSTRUMENT_PCM_ALIGNED,
     /* Key       */ 0x3C,
     /* Fast Read */ FALSE,
@@ -587,7 +572,7 @@ struct InstrumentPCM instrument_pcm_5216 = {
 };
 
 extern struct SampleData v_bon_odori_superb_data;
-struct InstrumentPCM instrument_pcm_5220 = {
+struct InstrumentPCM instrument_pcm_5190 = {
     /* Type      */ INSTRUMENT_PCM_ALIGNED,
     /* Key       */ 0x3C,
     /* Fast Read */ FALSE,
@@ -602,7 +587,7 @@ struct InstrumentPCM instrument_pcm_5220 = {
 };
 
 extern struct SampleData v_bon_dance_superb_data;
-struct InstrumentPCM instrument_pcm_5224 = {
+struct InstrumentPCM instrument_pcm_5194 = {
     /* Type      */ INSTRUMENT_PCM_ALIGNED,
     /* Key       */ 0x3C,
     /* Fast Read */ FALSE,
@@ -617,7 +602,7 @@ struct InstrumentPCM instrument_pcm_5224 = {
 };
 
 extern struct SampleData v_remix_1_superb_data;
-struct InstrumentPCM instrument_pcm_5228 = {
+struct InstrumentPCM instrument_pcm_5198 = {
     /* Type      */ INSTRUMENT_PCM_ALIGNED,
     /* Key       */ 0x3C,
     /* Fast Read */ FALSE,
@@ -632,7 +617,7 @@ struct InstrumentPCM instrument_pcm_5228 = {
 };
 
 extern struct SampleData v_remix_2_superb_data;
-struct InstrumentPCM instrument_pcm_5232 = {
+struct InstrumentPCM instrument_pcm_5201 = {
     /* Type      */ INSTRUMENT_PCM_ALIGNED,
     /* Key       */ 0x3C,
     /* Fast Read */ FALSE,
@@ -647,7 +632,7 @@ struct InstrumentPCM instrument_pcm_5232 = {
 };
 
 extern struct SampleData v_remix_3_superb_data;
-struct InstrumentPCM instrument_pcm_5236 = {
+struct InstrumentPCM instrument_pcm_5204 = {
     /* Type      */ INSTRUMENT_PCM_ALIGNED,
     /* Key       */ 0x3C,
     /* Fast Read */ FALSE,
@@ -662,7 +647,7 @@ struct InstrumentPCM instrument_pcm_5236 = {
 };
 
 extern struct SampleData v_remix_4_superb_data;
-struct InstrumentPCM instrument_pcm_5240 = {
+struct InstrumentPCM instrument_pcm_5207 = {
     /* Type      */ INSTRUMENT_PCM_ALIGNED,
     /* Key       */ 0x3C,
     /* Fast Read */ FALSE,
@@ -677,7 +662,7 @@ struct InstrumentPCM instrument_pcm_5240 = {
 };
 
 extern struct SampleData v_remix_5_superb_data;
-struct InstrumentPCM instrument_pcm_5244 = {
+struct InstrumentPCM instrument_pcm_5210 = {
     /* Type      */ INSTRUMENT_PCM_ALIGNED,
     /* Key       */ 0x3C,
     /* Fast Read */ FALSE,
@@ -692,7 +677,7 @@ struct InstrumentPCM instrument_pcm_5244 = {
 };
 
 extern struct SampleData v_remix_6_superb_data;
-struct InstrumentPCM instrument_pcm_5248 = {
+struct InstrumentPCM instrument_pcm_5213 = {
     /* Type      */ INSTRUMENT_PCM_ALIGNED,
     /* Key       */ 0x3C,
     /* Fast Read */ FALSE,
@@ -707,7 +692,7 @@ struct InstrumentPCM instrument_pcm_5248 = {
 };
 
 extern struct SampleData v_remix_7_superb_data;
-struct InstrumentPCM instrument_pcm_5252 = {
+struct InstrumentPCM instrument_pcm_5216 = {
     /* Type      */ INSTRUMENT_PCM_ALIGNED,
     /* Key       */ 0x3C,
     /* Fast Read */ FALSE,
@@ -722,7 +707,7 @@ struct InstrumentPCM instrument_pcm_5252 = {
 };
 
 extern struct SampleData v_remix_8_superb_data;
-struct InstrumentPCM instrument_pcm_5256 = {
+struct InstrumentPCM instrument_pcm_5219 = {
     /* Type      */ INSTRUMENT_PCM_ALIGNED,
     /* Key       */ 0x3C,
     /* Fast Read */ FALSE,
@@ -737,7 +722,7 @@ struct InstrumentPCM instrument_pcm_5256 = {
 };
 
 extern struct SampleData v_live_menu_superb_data;
-struct InstrumentPCM instrument_pcm_5265 = {
+struct InstrumentPCM instrument_pcm_5228 = {
     /* Type      */ INSTRUMENT_PCM_ALIGNED,
     /* Key       */ 0x3C,
     /* Fast Read */ FALSE,
@@ -752,7 +737,7 @@ struct InstrumentPCM instrument_pcm_5265 = {
 };
 
 extern struct SampleData v_karate_man_extra_superb_data;
-struct InstrumentPCM instrument_pcm_5269 = {
+struct InstrumentPCM instrument_pcm_5232 = {
     /* Type      */ INSTRUMENT_PCM_ALIGNED,
     /* Key       */ 0x3C,
     /* Fast Read */ FALSE,
@@ -767,7 +752,7 @@ struct InstrumentPCM instrument_pcm_5269 = {
 };
 
 extern struct SampleData v_rhythm_tweezers_extra_superb_data;
-struct InstrumentPCM instrument_pcm_5273 = {
+struct InstrumentPCM instrument_pcm_5236 = {
     /* Type      */ INSTRUMENT_PCM_ALIGNED,
     /* Key       */ 0x3C,
     /* Fast Read */ FALSE,
@@ -782,7 +767,7 @@ struct InstrumentPCM instrument_pcm_5273 = {
 };
 
 extern struct SampleData v_marching_orders_extra_superb_data;
-struct InstrumentPCM instrument_pcm_5277 = {
+struct InstrumentPCM instrument_pcm_5240 = {
     /* Type      */ INSTRUMENT_PCM_ALIGNED,
     /* Key       */ 0x3C,
     /* Fast Read */ FALSE,
@@ -797,7 +782,7 @@ struct InstrumentPCM instrument_pcm_5277 = {
 };
 
 extern struct SampleData v_spaceball_extra_superb_data;
-struct InstrumentPCM instrument_pcm_5281 = {
+struct InstrumentPCM instrument_pcm_5244 = {
     /* Type      */ INSTRUMENT_PCM_ALIGNED,
     /* Key       */ 0x3C,
     /* Fast Read */ FALSE,
@@ -812,7 +797,7 @@ struct InstrumentPCM instrument_pcm_5281 = {
 };
 
 extern struct SampleData v_clappy_trio_extra_superb_data;
-struct InstrumentPCM instrument_pcm_5285 = {
+struct InstrumentPCM instrument_pcm_5248 = {
     /* Type      */ INSTRUMENT_PCM_ALIGNED,
     /* Key       */ 0x3C,
     /* Fast Read */ FALSE,
@@ -827,7 +812,7 @@ struct InstrumentPCM instrument_pcm_5285 = {
 };
 
 extern struct SampleData v_remix_1_extra_superb_data;
-struct InstrumentPCM instrument_pcm_5289 = {
+struct InstrumentPCM instrument_pcm_5252 = {
     /* Type      */ INSTRUMENT_PCM_ALIGNED,
     /* Key       */ 0x3C,
     /* Fast Read */ FALSE,

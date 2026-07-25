@@ -12,12 +12,12 @@
 
 
 #include "data/scenes/game_select/tts_voices.inc.c"
+#include "src/tts_speech.inc.c"
 
-// Short pause before speaking, so the line doesn't collide with the scene's
-// opening jingle. Matches the delay used by the menus.
-#define TTS_NAME_DELAY_FRAMES 18  // ~0.3s at 60fps
-static s32 sTtsNameCountdown;
-static struct SongHeader *sTtsPendingName;
+// The result line is picked at runtime, so it gets a one-clip phrase built here
+// rather than a generated table entry.
+static struct TtsClip sTtsLineClip;
+static const struct TtsPhrase sTtsLinePhrase = { &sTtsLineClip, 1 };
 
 static struct SongHeader *epilogue_tts_for(s32 levelID, u32 rank) {
     u32 i;
@@ -104,8 +104,12 @@ void epilogue_scene_start(void *sVar, s32 dArg) {
 
         {
             s32 levelID = levelData - level_data_table;
-            sTtsPendingName = epilogue_tts_for(levelID, rank);
-            sTtsNameCountdown = (sTtsPendingName != NULL) ? TTS_NAME_DELAY_FRAMES : 0;
+            struct SongHeader *voice = epilogue_tts_for(levelID, rank);
+            if (voice != NULL) {
+                sTtsLineClip.song = voice;
+                sTtsLineClip.frames = 0;  // nothing follows it
+                tts_speak(&sTtsLinePhrase);
+            }
         }
     }
 
@@ -142,13 +146,7 @@ void epilogue_scene_paused(void *sVar, s32 dArg) {
 
 // Scene Update (Active)
 void epilogue_scene_update(void *sVar, s32 dArg) {
-    if (sTtsNameCountdown > 0) {
-        sTtsNameCountdown--;
-        if (sTtsNameCountdown == 0 && sTtsPendingName != NULL) {
-            play_sound(sTtsPendingName);
-            sTtsPendingName = NULL;
-        }
-    }
+    tts_update();
 
     if (epilogue_scene_inputs_enabled()) {
         if (D_03004afc & A_BUTTON) {

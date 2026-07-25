@@ -19,37 +19,14 @@ enum MainMenuButtonsEnum {
 
 
 #include "data/scenes/main_menu/tts_voices.inc.c"
+#include "src/tts_speech.inc.c"
 
-// Tracks the previous frame's input state so the initial selection can be
-// announced once the beatscript hands control to the player.
-static u8 sTtsInputsWereEnabled;
-
-// Short pause before speaking, so holding a direction doesn't fire a voice on
-// every button passed through. Matches the game select screen.
-#define TTS_NAME_DELAY_FRAMES 18  // ~0.3s at 60fps
-static s32 sTtsNameCountdown;
-static struct SongHeader *sTtsPendingName;
-
-// Arm the announcement for the highlighted button.
+// Announce the highlighted button.
 static void main_menu_speak_button(s32 button) {
     if ((button >= 0) && ((u32)button < TTS_MAIN_MENU_TABLE_LEN)) {
-        sTtsPendingName = tts_main_menu_table[button];
-        sTtsNameCountdown = TTS_NAME_DELAY_FRAMES;
+        tts_speak(&tts_main_menu_table[button]);
     } else {
-        sTtsPendingName = NULL;
-        sTtsNameCountdown = 0;
-    }
-}
-
-
-// Count down to the pending announcement and play it when it comes due.
-static void main_menu_update_tts(void) {
-    if (sTtsNameCountdown > 0) {
-        sTtsNameCountdown--;
-        if (sTtsNameCountdown == 0 && sTtsPendingName != NULL) {
-            play_sound(sTtsPendingName);
-            sTtsPendingName = NULL;
-        }
+        tts_speak(NULL);
     }
 }
 
@@ -142,7 +119,7 @@ void main_menu_scene_update(void *sVar, s32 dArg) {
             sTtsInputsWereEnabled = TRUE;
             main_menu_speak_button(sMainMenuButton);
         }
-        main_menu_update_tts();
+        tts_update();
 
         prevButton = sMainMenuButton;
         if (D_030053b8 & DPAD_UP) {
@@ -205,8 +182,7 @@ void main_menu_scene_update(void *sVar, s32 dArg) {
         }
     } else {
         sTtsInputsWereEnabled = FALSE;
-        sTtsNameCountdown = 0;
-        sTtsPendingName = NULL;
+        tts_speak(NULL);
     }
 }
 

@@ -13,6 +13,39 @@ static u8 sListSelLines[4];
 static s8 sDrumLessonID;
 
 
+#include "data/scenes/medal_corner/tts_voices.inc.c"
+#include "src/tts_speech.inc.c"
+
+// One voice table per menu, indexed by list item. Order matches MedalCornerMenusEnum.
+static const struct TtsPhrase *const sTtsMenuTables[] = {
+    /* RHYTHM_TOYS   */ tts_toys_table,
+    /* ENDLESS_GAMES */ tts_endless_table,
+    /* DRUM_LESSONS  */ tts_lessons_table
+};
+
+static const u32 sTtsMenuTableLens[] = {
+    /* RHYTHM_TOYS   */ TTS_TOYS_TABLE_LEN,
+    /* ENDLESS_GAMES */ TTS_ENDLESS_TABLE_LEN,
+    /* DRUM_LESSONS  */ TTS_LESSONS_TABLE_LEN
+};
+
+
+// Announce a list item. Locked entries show "？？？" on screen, so they are
+// spoken as 秘密 rather than passing silently.
+static void medal_corner_speak_item(s32 item) {
+    u32 menuID = gMedalCorner->menuID;
+
+    if (!medal_corner_level_is_unlocked(item)) {
+        tts_speak(&tts_medal_misc_table[0]);
+    } else if ((menuID < ARRAY_COUNT(sTtsMenuTables))
+            && (item >= 0) && ((u32)item < sTtsMenuTableLens[menuID])) {
+        tts_speak(&sTtsMenuTables[menuID][item]);
+    } else {
+        tts_speak(NULL);
+    }
+}
+
+
 // Display Drum Lessons Grades
 void medal_corner_init_lesson_grades(void) {
     s16 sprite;
@@ -146,6 +179,7 @@ const char *medal_corner_listbox_get_string(s32 item) {
 void medal_corner_listbox_on_scroll(s32 arg, u32 current, u32 previous) {
     medal_corner_set_current_level(current);
     play_sound(&s_menu_cursor1_seqData);
+    medal_corner_speak_item(current);
 }
 
 
@@ -252,7 +286,18 @@ void medal_corner_scene_update(void *sVar, s32 dArg) {
     u32 event = MEDAL_CORNER_EV_NONE;
     u32 item;
 
+    tts_update();
+    if (!medal_corner_scene_inputs_enabled()) {
+        sTtsInputsWereEnabled = FALSE;
+    }
+
     if (medal_corner_scene_inputs_enabled()) {
+        // Announce the starting selection once the list becomes interactive.
+        if (!sTtsInputsWereEnabled) {
+            sTtsInputsWereEnabled = TRUE;
+            medal_corner_speak_item(listbox_get_sel_item(gMedalCorner->listbox));
+        }
+
         if (D_030053b8 & DPAD_UP) {
             event = MEDAL_CORNER_EV_SCROLL_UP;
         }

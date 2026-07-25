@@ -7,6 +7,7 @@
 
 
 #include "data/scenes/options/tts_voices.inc.c"
+#include "src/tts_speech.inc.c"
 
 // Indices into tts_options_table.
 enum TtsOptionsVoiceEnum {
@@ -18,18 +19,10 @@ enum TtsOptionsVoiceEnum {
     /* 05 */ TTS_OPT_NO
 };
 
-// Short pause before speaking, so holding a direction doesn't fire a voice on
-// every entry passed through. Matches the other menus.
-#define TTS_NAME_DELAY_FRAMES 18  // ~0.3s at 60fps
-static s32 sTtsNameCountdown;
-static struct SongHeader *sTtsPendingName;
-static u8 sTtsInputsWereEnabled;  // to announce the starting selection on entry
-
-// Arm an announcement.
+// Announce one of the table entries.
 static void options_speak(u32 voice) {
     if (voice < TTS_OPTIONS_TABLE_LEN) {
-        sTtsPendingName = tts_options_table[voice];
-        sTtsNameCountdown = TTS_NAME_DELAY_FRAMES;
+        tts_speak(&tts_options_table[voice]);
     }
 }
 
@@ -40,18 +33,6 @@ static void options_speak_cursor_target(void) {
         options_speak(gOptionsMenu->soundMode ? TTS_OPT_SOUND_MONO : TTS_OPT_SOUND_STEREO);
     } else {
         options_speak(TTS_OPT_DATA_CLEAR);
-    }
-}
-
-
-// Count down to the pending announcement and play it when it comes due.
-static void options_update_tts(void) {
-    if (sTtsNameCountdown > 0) {
-        sTtsNameCountdown--;
-        if (sTtsNameCountdown == 0 && sTtsPendingName != NULL) {
-            play_sound(sTtsPendingName);
-            sTtsPendingName = NULL;
-        }
     }
 }
 
@@ -310,7 +291,7 @@ void options_scene_update(void *sVar, s32 dArg) {
     } else {
         sTtsInputsWereEnabled = FALSE;
     }
-    options_update_tts();
+    tts_update();
 
     switch (gOptionsMenu->state) {
         case OPTIONS_SCENE_STATE_EXIT:

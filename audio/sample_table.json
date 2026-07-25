@@ -5620,14 +5620,6 @@
             "pitch": "C5"
         },
         {
-            "sample": "v_remix_1.wav",
-            "pitch": "C5"
-        },
-        {
-            "sample": "v_karate_man_2.wav",
-            "pitch": "C5"
-        },
-        {
             "sample": "v_clappy_trio.wav",
             "pitch": "C5"
         },
@@ -5640,23 +5632,11 @@
             "pitch": "C5"
         },
         {
-            "sample": "v_polyrhythm_2.wav",
-            "pitch": "C5"
-        },
-        {
             "sample": "v_night_walk.wav",
             "pitch": "C5"
         },
         {
-            "sample": "v_night_walk_2.wav",
-            "pitch": "C5"
-        },
-        {
             "sample": "v_rhythm_tweezers.wav",
-            "pitch": "C5"
-        },
-        {
-            "sample": "v_rhythm_tweezers_2.wav",
             "pitch": "C5"
         },
         {
@@ -5665,10 +5645,6 @@
         },
         {
             "sample": "v_bouncy_road.wav",
-            "pitch": "C5"
-        },
-        {
-            "sample": "v_bouncy_road_2.wav",
             "pitch": "C5"
         },
         {
@@ -5684,19 +5660,11 @@
             "pitch": "C5"
         },
         {
-            "sample": "v_sneaky_spirits_2.wav",
-            "pitch": "C5"
-        },
-        {
             "sample": "v_samurai_slice.wav",
             "pitch": "C5"
         },
         {
             "sample": "v_spaceball.wav",
-            "pitch": "C5"
-        },
-        {
-            "sample": "v_spaceball_2.wav",
             "pitch": "C5"
         },
         {
@@ -5709,10 +5677,6 @@
         },
         {
             "sample": "v_marching_orders.wav",
-            "pitch": "C5"
-        },
-        {
-            "sample": "v_marching_orders_2.wav",
             "pitch": "C5"
         },
         {
@@ -5732,15 +5696,7 @@
             "pitch": "C5"
         },
         {
-            "sample": "v_power_calligraphy_2.wav",
-            "pitch": "C5"
-        },
-        {
             "sample": "v_toss_boys.wav",
-            "pitch": "C5"
-        },
-        {
-            "sample": "v_toss_boys_2.wav",
             "pitch": "C5"
         },
         {
@@ -5784,34 +5740,6 @@
             "pitch": "C5"
         },
         {
-            "sample": "v_remix_2.wav",
-            "pitch": "C5"
-        },
-        {
-            "sample": "v_remix_3.wav",
-            "pitch": "C5"
-        },
-        {
-            "sample": "v_remix_4.wav",
-            "pitch": "C5"
-        },
-        {
-            "sample": "v_remix_5.wav",
-            "pitch": "C5"
-        },
-        {
-            "sample": "v_remix_6.wav",
-            "pitch": "C5"
-        },
-        {
-            "sample": "v_remix_7.wav",
-            "pitch": "C5"
-        },
-        {
-            "sample": "v_remix_8.wav",
-            "pitch": "C5"
-        },
-        {
             "sample": "v_cafe.wav",
             "pitch": "C5"
         },
@@ -5833,30 +5761,6 @@
         },
         {
             "sample": "v_live_menu.wav",
-            "pitch": "C5"
-        },
-        {
-            "sample": "v_karate_man_extra.wav",
-            "pitch": "C5"
-        },
-        {
-            "sample": "v_rhythm_tweezers_extra.wav",
-            "pitch": "C5"
-        },
-        {
-            "sample": "v_marching_orders_extra.wav",
-            "pitch": "C5"
-        },
-        {
-            "sample": "v_spaceball_extra.wav",
-            "pitch": "C5"
-        },
-        {
-            "sample": "v_clappy_trio_extra.wav",
-            "pitch": "C5"
-        },
-        {
-            "sample": "v_remix_1_extra.wav",
             "pitch": "C5"
         },
         {
@@ -6308,22 +6212,6 @@
             "pitch": "C5"
         },
         {
-            "sample": "v_power_calligraphy_2_desc.wav",
-            "pitch": "C5"
-        },
-        {
-            "sample": "v_power_calligraphy_2_try_again.wav",
-            "pitch": "C5"
-        },
-        {
-            "sample": "v_power_calligraphy_2_ok.wav",
-            "pitch": "C5"
-        },
-        {
-            "sample": "v_power_calligraphy_2_superb.wav",
-            "pitch": "C5"
-        },
-        {
             "sample": "v_toss_boys_desc.wav",
             "pitch": "C5"
         },
@@ -6340,15 +6228,7 @@
             "pitch": "C5"
         },
         {
-            "sample": "v_toss_boys_2_desc.wav",
-            "pitch": "C5"
-        },
-        {
             "sample": "v_toss_boys_2_try_again.wav",
-            "pitch": "C5"
-        },
-        {
-            "sample": "v_toss_boys_2_ok.wav",
             "pitch": "C5"
         },
         {
@@ -6789,6 +6669,110 @@
         },
         {
             "sample": "v_opt_no.wav",
+            "pitch": "C5"
+        },
+        {
+            "sample": "v_toy_0.wav",
+            "pitch": "C5"
+        },
+        {
+            "sample": "v_toy_1.wav",
+            "pitch": "C5"
+        },
+        {
+            "sample": "v_toy_2.wav",
+            "pitch": "C5"
+        },
+        {
+            "sample": "v_toy_3.wav",
+            "pitch": "C5"
+        },
+        {
+            "sample": "v_endless_0.wav",
+            "pitch": "C5"
+        },
+        {
+            "sample": "v_endless_1.wav",
+            "pitch": "C5"
+        },
+        {
+            "sample": "v_endless_2.wav",
+            "pitch": "C5"
+        },
+        {
+            "sample": "v_endless_3.wav",
+            "pitch": "C5"
+        },
+        {
+            "sample": "v_lesson_22.wav",
+            "pitch": "C5"
+        },
+        {
+            "sample": "v_medal_locked.wav",
+            "pitch": "C5"
+        },
+        {
+            "sample": "v_p_1.wav",
+            "pitch": "C5"
+        },
+        {
+            "sample": "v_p_2.wav",
+            "pitch": "C5"
+        },
+        {
+            "sample": "v_p_3.wav",
+            "pitch": "C5"
+        },
+        {
+            "sample": "v_p_4.wav",
+            "pitch": "C5"
+        },
+        {
+            "sample": "v_p_5.wav",
+            "pitch": "C5"
+        },
+        {
+            "sample": "v_p_6.wav",
+            "pitch": "C5"
+        },
+        {
+            "sample": "v_p_7.wav",
+            "pitch": "C5"
+        },
+        {
+            "sample": "v_p_8.wav",
+            "pitch": "C5"
+        },
+        {
+            "sample": "v_p_9.wav",
+            "pitch": "C5"
+        },
+        {
+            "sample": "v_p_intro.wav",
+            "pitch": "C5"
+        },
+        {
+            "sample": "v_p_basic.wav",
+            "pitch": "C5"
+        },
+        {
+            "sample": "v_p_short.wav",
+            "pitch": "C5"
+        },
+        {
+            "sample": "v_p_long.wav",
+            "pitch": "C5"
+        },
+        {
+            "sample": "v_p_hitech.wav",
+            "pitch": "C5"
+        },
+        {
+            "sample": "v_p_remix.wav",
+            "pitch": "C5"
+        },
+        {
+            "sample": "v_p_extra.wav",
             "pitch": "C5"
         }
     ]
