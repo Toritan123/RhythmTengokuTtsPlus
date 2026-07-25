@@ -10,6 +10,40 @@
 /* GAME SELECT SCENE */
 
 
+#include "data/scenes/game_select/tts_voices.inc.c"
+
+static struct SongHeader *game_select_tts_voice_for_level(s32 levelID) {
+    u32 i;
+    if (levelID < 0) return NULL;
+    for (i = 0; i < TTS_VOICE_TABLE_LEN; i++) {
+        if (tts_voice_table[i].levelID == levelID) {
+            return tts_voice_table[i].song;
+        }
+    }
+    return NULL;
+}
+
+// Find the description entry for a level (song + per-level delay in frames).
+static const struct TtsDescEntry *game_select_tts_desc_entry(s32 levelID) {
+    u32 i;
+    if (levelID < 0) return NULL;
+    for (i = 0; i < TTS_DESC_TABLE_LEN; i++) {
+        if (tts_desc_table[i].levelID == levelID) {
+            return &tts_desc_table[i];
+        }
+    }
+    return NULL;
+}
+
+// Description countdown: armed on each cursor move (in read_dpad_inputs) to the
+// level's delayFrames (= name duration + ~1s). scene_update decrements it each
+// frame and plays the description when it reaches 0, so the description starts
+// ~1s after the game-name voice has finished. Moving again re-arms it.
+static s32 sTtsDescCountdown;
+static struct SongHeader *sTtsPendingDesc;
+static struct SongHeader *sTtsPlayingDesc;  // currently-sounding description (to stop on move)
+
+
 #define COLOR_MOD_MAX_WAIT_TIME 60
 #define COLOR_MOD_INTERP_TIME 96
 
@@ -1053,16 +1087,28 @@ void game_select_read_dpad_inputs(void) {
     }
 
     {
-        s32 cursorLevelID = get_level_id_from_grid_xy(x, y);
-        switch (cursorLevelID) {
-            case LEVEL_KARATE_MAN:
-                play_sound(&s_v_karate_man_seqData);
-                break;
-            case LEVEL_REMIX_1:
-                play_sound(&s_v_remix_1_seqData);
-                break;
-            default:
-                break;
+        s32 levelID = get_level_id_from_grid_xy(x, y);
+        struct SongHeader *voice = game_select_tts_voice_for_level(levelID);
+        const struct TtsDescEntry *desc;
+
+        // Stop any description still sounding from the previous cell.
+        if (sTtsPlayingDesc != NULL) {
+            stop_sound(sTtsPlayingDesc);
+            sTtsPlayingDesc = NULL;
+        }
+
+        if (voice != NULL) {
+            play_sound(voice);
+        }
+        // Arm the description countdown: play the level's description
+        // `delayFrames` after this move (name duration + ~1s).
+        desc = game_select_tts_desc_entry(levelID);
+        if (desc != NULL) {
+            sTtsDescCountdown = desc->delayFrames;
+            sTtsPendingDesc = desc->song;
+        } else {
+            sTtsDescCountdown = 0;
+            sTtsPendingDesc = NULL;
         }
     }
 }
@@ -1299,6 +1345,21 @@ void game_select_scene_update(void *sVar, s32 dArg) {
         case GS_STATE_DISPLAYING_CAMPAIGN:
             update_campaign_notice();
             break;
+    }
+
+    // TTS description countdown (armed on cursor move in read_dpad_inputs).
+    if (gGameSelect->sceneState == GS_STATE_MAIN) {
+        if (sTtsDescCountdown > 0) {
+            sTtsDescCountdown--;
+            if (sTtsDescCountdown == 0 && sTtsPendingDesc != NULL) {
+                play_sound(sTtsPendingDesc);
+                sTtsPlayingDesc = sTtsPendingDesc;
+                sTtsPendingDesc = NULL;
+            }
+        }
+    } else {
+        sTtsDescCountdown = 0;
+        sTtsPendingDesc = NULL;
     }
 
     game_select_update_bg_colors();

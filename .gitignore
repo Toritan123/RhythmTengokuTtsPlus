@@ -4,6 +4,8 @@
 **/*.d
 
 # General project-specific ignores
+.DS_Store
+**/.DS_Store
 build/*
 tools/agbcc/*
 .claude/*

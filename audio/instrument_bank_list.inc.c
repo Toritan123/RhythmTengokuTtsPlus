@@ -111,5 +111,10 @@ union Instrument *instrument_banks[] = {
     /* 110 */ inst_bank_62,
     /* 111 */ inst_bank_63,
     /* 112 */ inst_bank_69,
+    /* 113 */ inst_bank_tts,
+    /* 114 */ inst_bank_tts_desc,
+    /* 115 */ inst_bank_tts_try_again,
+    /* 116 */ inst_bank_tts_ok,
+    /* 117 */ inst_bank_tts_superb,
     (void *)1
 };

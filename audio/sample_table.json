@@ -5127,59 +5127,59 @@
             "sample": "sample_962.wav",
             "pitch": "C5"
         },
-                {
+        {
             "sample": "march_ord_1.wav",
             "pitch": "C5"
         },
-                {
+        {
             "sample": "march_ord_2.wav",
             "pitch": "C5"
         },
-                {
+        {
             "sample": "march_ord_3.wav",
             "pitch": "C5"
         },
-                {
+        {
             "sample": "march_ord_4.wav",
             "pitch": "C5"
         },
-                {
+        {
             "sample": "march_ord_5.wav",
             "pitch": "C5"
         },
-                {
+        {
             "sample": "march_ord_6.wav",
             "pitch": "C5"
         },
-                {
+        {
             "sample": "march_ord_7.wav",
             "pitch": "C5"
         },
-                {
+        {
             "sample": "march_ord_8.wav",
             "pitch": "C5"
         },
-                {
+        {
             "sample": "march_ord_9.wav",
             "pitch": "C5"
         },
-                {
+        {
             "sample": "march_ord_10.wav",
             "pitch": "C5"
         },
-                {
+        {
             "sample": "march_ord_11.wav",
             "pitch": "C5"
         },
-                        {
+        {
             "sample": "march_ord_12.wav",
             "pitch": "C5"
         },
-                        {
+        {
             "sample": "march_ord_13.wav",
             "pitch": "C5"
         },
-                        {
+        {
             "sample": "march_ord_14.wav",
             "pitch": "C5"
         },
@@ -5190,22 +5190,18 @@
         {
             "sample": "sample_076_2.wav",
             "pitch": "C5"
-
         },
         {
             "sample": "sample_078_2.wav",
             "pitch": "C5"
-
         },
         {
             "sample": "sample_080_2.wav",
             "pitch": "C5"
-
         },
         {
             "sample": "sample_082_2.wav",
             "pitch": "C5"
-
         },
         {
             "sample": "sample_082_3.wav",
@@ -5331,11 +5327,11 @@
             "sample": "rt_tempo_9.wav",
             "pitch": "C5"
         },
-                {
+        {
             "sample": "rt_tempo_10.wav",
             "pitch": "C5"
         },
-                {
+        {
             "sample": "rt_tempo_11.wav",
             "pitch": "C3"
         },
@@ -5625,6 +5621,1130 @@
         },
         {
             "sample": "v_remix_1.wav",
+            "pitch": "C5"
+        },
+        {
+            "sample": "v_karate_man_2.wav",
+            "pitch": "C5"
+        },
+        {
+            "sample": "v_clappy_trio.wav",
+            "pitch": "C5"
+        },
+        {
+            "sample": "v_snappy_trio.wav",
+            "pitch": "C5"
+        },
+        {
+            "sample": "v_polyrhythm.wav",
+            "pitch": "C5"
+        },
+        {
+            "sample": "v_polyrhythm_2.wav",
+            "pitch": "C5"
+        },
+        {
+            "sample": "v_night_walk.wav",
+            "pitch": "C5"
+        },
+        {
+            "sample": "v_night_walk_2.wav",
+            "pitch": "C5"
+        },
+        {
+            "sample": "v_rhythm_tweezers.wav",
+            "pitch": "C5"
+        },
+        {
+            "sample": "v_rhythm_tweezers_2.wav",
+            "pitch": "C5"
+        },
+        {
+            "sample": "v_sick_beats.wav",
+            "pitch": "C5"
+        },
+        {
+            "sample": "v_bouncy_road.wav",
+            "pitch": "C5"
+        },
+        {
+            "sample": "v_bouncy_road_2.wav",
+            "pitch": "C5"
+        },
+        {
+            "sample": "v_ninja_bodyguard.wav",
+            "pitch": "C5"
+        },
+        {
+            "sample": "v_ninja_reincarnate.wav",
+            "pitch": "C5"
+        },
+        {
+            "sample": "v_sneaky_spirits.wav",
+            "pitch": "C5"
+        },
+        {
+            "sample": "v_sneaky_spirits_2.wav",
+            "pitch": "C5"
+        },
+        {
+            "sample": "v_samurai_slice.wav",
+            "pitch": "C5"
+        },
+        {
+            "sample": "v_spaceball.wav",
+            "pitch": "C5"
+        },
+        {
+            "sample": "v_spaceball_2.wav",
+            "pitch": "C5"
+        },
+        {
+            "sample": "v_tap_trial.wav",
+            "pitch": "C5"
+        },
+        {
+            "sample": "v_tap_trial_2.wav",
+            "pitch": "C5"
+        },
+        {
+            "sample": "v_marching_orders.wav",
+            "pitch": "C5"
+        },
+        {
+            "sample": "v_marching_orders_2.wav",
+            "pitch": "C5"
+        },
+        {
+            "sample": "v_wizards_waltz.wav",
+            "pitch": "C5"
+        },
+        {
+            "sample": "v_bunny_hop.wav",
+            "pitch": "C5"
+        },
+        {
+            "sample": "v_fireworks.wav",
+            "pitch": "C5"
+        },
+        {
+            "sample": "v_power_calligraphy.wav",
+            "pitch": "C5"
+        },
+        {
+            "sample": "v_power_calligraphy_2.wav",
+            "pitch": "C5"
+        },
+        {
+            "sample": "v_toss_boys.wav",
+            "pitch": "C5"
+        },
+        {
+            "sample": "v_toss_boys_2.wav",
+            "pitch": "C5"
+        },
+        {
+            "sample": "v_rat_race.wav",
+            "pitch": "C5"
+        },
+        {
+            "sample": "v_tram_pauline.wav",
+            "pitch": "C5"
+        },
+        {
+            "sample": "v_showtime.wav",
+            "pitch": "C5"
+        },
+        {
+            "sample": "v_space_dance.wav",
+            "pitch": "C5"
+        },
+        {
+            "sample": "v_cosmic_dance.wav",
+            "pitch": "C5"
+        },
+        {
+            "sample": "v_rap_men.wav",
+            "pitch": "C5"
+        },
+        {
+            "sample": "v_rap_women.wav",
+            "pitch": "C5"
+        },
+        {
+            "sample": "v_quiz_show.wav",
+            "pitch": "C5"
+        },
+        {
+            "sample": "v_bon_odori.wav",
+            "pitch": "C5"
+        },
+        {
+            "sample": "v_bon_dance.wav",
+            "pitch": "C5"
+        },
+        {
+            "sample": "v_remix_2.wav",
+            "pitch": "C5"
+        },
+        {
+            "sample": "v_remix_3.wav",
+            "pitch": "C5"
+        },
+        {
+            "sample": "v_remix_4.wav",
+            "pitch": "C5"
+        },
+        {
+            "sample": "v_remix_5.wav",
+            "pitch": "C5"
+        },
+        {
+            "sample": "v_remix_6.wav",
+            "pitch": "C5"
+        },
+        {
+            "sample": "v_remix_7.wav",
+            "pitch": "C5"
+        },
+        {
+            "sample": "v_remix_8.wav",
+            "pitch": "C5"
+        },
+        {
+            "sample": "v_cafe.wav",
+            "pitch": "C5"
+        },
+        {
+            "sample": "v_rhythm_toys.wav",
+            "pitch": "C5"
+        },
+        {
+            "sample": "v_endless_games.wav",
+            "pitch": "C5"
+        },
+        {
+            "sample": "v_drum_lessons.wav",
+            "pitch": "C5"
+        },
+        {
+            "sample": "v_staff_credit.wav",
+            "pitch": "C5"
+        },
+        {
+            "sample": "v_live_menu.wav",
+            "pitch": "C5"
+        },
+        {
+            "sample": "v_karate_man_extra.wav",
+            "pitch": "C5"
+        },
+        {
+            "sample": "v_rhythm_tweezers_extra.wav",
+            "pitch": "C5"
+        },
+        {
+            "sample": "v_marching_orders_extra.wav",
+            "pitch": "C5"
+        },
+        {
+            "sample": "v_spaceball_extra.wav",
+            "pitch": "C5"
+        },
+        {
+            "sample": "v_clappy_trio_extra.wav",
+            "pitch": "C5"
+        },
+        {
+            "sample": "v_remix_1_extra.wav",
+            "pitch": "C5"
+        },
+        {
+            "sample": "v_karate_man_desc.wav",
+            "pitch": "C5"
+        },
+        {
+            "sample": "v_karate_man_try_again.wav",
+            "pitch": "C5"
+        },
+        {
+            "sample": "v_karate_man_ok.wav",
+            "pitch": "C5"
+        },
+        {
+            "sample": "v_karate_man_superb.wav",
+            "pitch": "C5"
+        },
+        {
+            "sample": "v_karate_man_2_desc.wav",
+            "pitch": "C5"
+        },
+        {
+            "sample": "v_karate_man_2_try_again.wav",
+            "pitch": "C5"
+        },
+        {
+            "sample": "v_karate_man_2_ok.wav",
+            "pitch": "C5"
+        },
+        {
+            "sample": "v_karate_man_2_superb.wav",
+            "pitch": "C5"
+        },
+        {
+            "sample": "v_clappy_trio_desc.wav",
+            "pitch": "C5"
+        },
+        {
+            "sample": "v_clappy_trio_try_again.wav",
+            "pitch": "C5"
+        },
+        {
+            "sample": "v_clappy_trio_ok.wav",
+            "pitch": "C5"
+        },
+        {
+            "sample": "v_clappy_trio_superb.wav",
+            "pitch": "C5"
+        },
+        {
+            "sample": "v_snappy_trio_desc.wav",
+            "pitch": "C5"
+        },
+        {
+            "sample": "v_snappy_trio_try_again.wav",
+            "pitch": "C5"
+        },
+        {
+            "sample": "v_snappy_trio_ok.wav",
+            "pitch": "C5"
+        },
+        {
+            "sample": "v_snappy_trio_superb.wav",
+            "pitch": "C5"
+        },
+        {
+            "sample": "v_polyrhythm_desc.wav",
+            "pitch": "C5"
+        },
+        {
+            "sample": "v_polyrhythm_try_again.wav",
+            "pitch": "C5"
+        },
+        {
+            "sample": "v_polyrhythm_ok.wav",
+            "pitch": "C5"
+        },
+        {
+            "sample": "v_polyrhythm_superb.wav",
+            "pitch": "C5"
+        },
+        {
+            "sample": "v_polyrhythm_2_desc.wav",
+            "pitch": "C5"
+        },
+        {
+            "sample": "v_polyrhythm_2_try_again.wav",
+            "pitch": "C5"
+        },
+        {
+            "sample": "v_polyrhythm_2_ok.wav",
+            "pitch": "C5"
+        },
+        {
+            "sample": "v_polyrhythm_2_superb.wav",
+            "pitch": "C5"
+        },
+        {
+            "sample": "v_night_walk_desc.wav",
+            "pitch": "C5"
+        },
+        {
+            "sample": "v_night_walk_try_again.wav",
+            "pitch": "C5"
+        },
+        {
+            "sample": "v_night_walk_ok.wav",
+            "pitch": "C5"
+        },
+        {
+            "sample": "v_night_walk_superb.wav",
+            "pitch": "C5"
+        },
+        {
+            "sample": "v_night_walk_2_desc.wav",
+            "pitch": "C5"
+        },
+        {
+            "sample": "v_night_walk_2_try_again.wav",
+            "pitch": "C5"
+        },
+        {
+            "sample": "v_night_walk_2_ok.wav",
+            "pitch": "C5"
+        },
+        {
+            "sample": "v_night_walk_2_superb.wav",
+            "pitch": "C5"
+        },
+        {
+            "sample": "v_rhythm_tweezers_desc.wav",
+            "pitch": "C5"
+        },
+        {
+            "sample": "v_rhythm_tweezers_try_again.wav",
+            "pitch": "C5"
+        },
+        {
+            "sample": "v_rhythm_tweezers_ok.wav",
+            "pitch": "C5"
+        },
+        {
+            "sample": "v_rhythm_tweezers_superb.wav",
+            "pitch": "C5"
+        },
+        {
+            "sample": "v_rhythm_tweezers_2_desc.wav",
+            "pitch": "C5"
+        },
+        {
+            "sample": "v_rhythm_tweezers_2_try_again.wav",
+            "pitch": "C5"
+        },
+        {
+            "sample": "v_rhythm_tweezers_2_ok.wav",
+            "pitch": "C5"
+        },
+        {
+            "sample": "v_rhythm_tweezers_2_superb.wav",
+            "pitch": "C5"
+        },
+        {
+            "sample": "v_sick_beats_desc.wav",
+            "pitch": "C5"
+        },
+        {
+            "sample": "v_sick_beats_try_again.wav",
+            "pitch": "C5"
+        },
+        {
+            "sample": "v_sick_beats_ok.wav",
+            "pitch": "C5"
+        },
+        {
+            "sample": "v_sick_beats_superb.wav",
+            "pitch": "C5"
+        },
+        {
+            "sample": "v_bouncy_road_desc.wav",
+            "pitch": "C5"
+        },
+        {
+            "sample": "v_bouncy_road_try_again.wav",
+            "pitch": "C5"
+        },
+        {
+            "sample": "v_bouncy_road_ok.wav",
+            "pitch": "C5"
+        },
+        {
+            "sample": "v_bouncy_road_superb.wav",
+            "pitch": "C5"
+        },
+        {
+            "sample": "v_bouncy_road_2_desc.wav",
+            "pitch": "C5"
+        },
+        {
+            "sample": "v_bouncy_road_2_try_again.wav",
+            "pitch": "C5"
+        },
+        {
+            "sample": "v_bouncy_road_2_ok.wav",
+            "pitch": "C5"
+        },
+        {
+            "sample": "v_bouncy_road_2_superb.wav",
+            "pitch": "C5"
+        },
+        {
+            "sample": "v_ninja_bodyguard_desc.wav",
+            "pitch": "C5"
+        },
+        {
+            "sample": "v_ninja_bodyguard_try_again.wav",
+            "pitch": "C5"
+        },
+        {
+            "sample": "v_ninja_bodyguard_ok.wav",
+            "pitch": "C5"
+        },
+        {
+            "sample": "v_ninja_bodyguard_superb.wav",
+            "pitch": "C5"
+        },
+        {
+            "sample": "v_ninja_reincarnate_desc.wav",
+            "pitch": "C5"
+        },
+        {
+            "sample": "v_ninja_reincarnate_try_again.wav",
+            "pitch": "C5"
+        },
+        {
+            "sample": "v_ninja_reincarnate_ok.wav",
+            "pitch": "C5"
+        },
+        {
+            "sample": "v_ninja_reincarnate_superb.wav",
+            "pitch": "C5"
+        },
+        {
+            "sample": "v_sneaky_spirits_desc.wav",
+            "pitch": "C5"
+        },
+        {
+            "sample": "v_sneaky_spirits_try_again.wav",
+            "pitch": "C5"
+        },
+        {
+            "sample": "v_sneaky_spirits_ok.wav",
+            "pitch": "C5"
+        },
+        {
+            "sample": "v_sneaky_spirits_superb.wav",
+            "pitch": "C5"
+        },
+        {
+            "sample": "v_sneaky_spirits_2_desc.wav",
+            "pitch": "C5"
+        },
+        {
+            "sample": "v_sneaky_spirits_2_try_again.wav",
+            "pitch": "C5"
+        },
+        {
+            "sample": "v_sneaky_spirits_2_ok.wav",
+            "pitch": "C5"
+        },
+        {
+            "sample": "v_sneaky_spirits_2_superb.wav",
+            "pitch": "C5"
+        },
+        {
+            "sample": "v_samurai_slice_desc.wav",
+            "pitch": "C5"
+        },
+        {
+            "sample": "v_samurai_slice_try_again.wav",
+            "pitch": "C5"
+        },
+        {
+            "sample": "v_samurai_slice_ok.wav",
+            "pitch": "C5"
+        },
+        {
+            "sample": "v_samurai_slice_superb.wav",
+            "pitch": "C5"
+        },
+        {
+            "sample": "v_spaceball_desc.wav",
+            "pitch": "C5"
+        },
+        {
+            "sample": "v_spaceball_try_again.wav",
+            "pitch": "C5"
+        },
+        {
+            "sample": "v_spaceball_ok.wav",
+            "pitch": "C5"
+        },
+        {
+            "sample": "v_spaceball_superb.wav",
+            "pitch": "C5"
+        },
+        {
+            "sample": "v_spaceball_2_desc.wav",
+            "pitch": "C5"
+        },
+        {
+            "sample": "v_spaceball_2_try_again.wav",
+            "pitch": "C5"
+        },
+        {
+            "sample": "v_spaceball_2_ok.wav",
+            "pitch": "C5"
+        },
+        {
+            "sample": "v_spaceball_2_superb.wav",
+            "pitch": "C5"
+        },
+        {
+            "sample": "v_tap_trial_desc.wav",
+            "pitch": "C5"
+        },
+        {
+            "sample": "v_tap_trial_try_again.wav",
+            "pitch": "C5"
+        },
+        {
+            "sample": "v_tap_trial_ok.wav",
+            "pitch": "C5"
+        },
+        {
+            "sample": "v_tap_trial_superb.wav",
+            "pitch": "C5"
+        },
+        {
+            "sample": "v_tap_trial_2_desc.wav",
+            "pitch": "C5"
+        },
+        {
+            "sample": "v_tap_trial_2_try_again.wav",
+            "pitch": "C5"
+        },
+        {
+            "sample": "v_tap_trial_2_ok.wav",
+            "pitch": "C5"
+        },
+        {
+            "sample": "v_tap_trial_2_superb.wav",
+            "pitch": "C5"
+        },
+        {
+            "sample": "v_marching_orders_desc.wav",
+            "pitch": "C5"
+        },
+        {
+            "sample": "v_marching_orders_try_again.wav",
+            "pitch": "C5"
+        },
+        {
+            "sample": "v_marching_orders_ok.wav",
+            "pitch": "C5"
+        },
+        {
+            "sample": "v_marching_orders_superb.wav",
+            "pitch": "C5"
+        },
+        {
+            "sample": "v_marching_orders_2_desc.wav",
+            "pitch": "C5"
+        },
+        {
+            "sample": "v_marching_orders_2_try_again.wav",
+            "pitch": "C5"
+        },
+        {
+            "sample": "v_marching_orders_2_ok.wav",
+            "pitch": "C5"
+        },
+        {
+            "sample": "v_marching_orders_2_superb.wav",
+            "pitch": "C5"
+        },
+        {
+            "sample": "v_wizards_waltz_desc.wav",
+            "pitch": "C5"
+        },
+        {
+            "sample": "v_wizards_waltz_try_again.wav",
+            "pitch": "C5"
+        },
+        {
+            "sample": "v_wizards_waltz_ok.wav",
+            "pitch": "C5"
+        },
+        {
+            "sample": "v_wizards_waltz_superb.wav",
+            "pitch": "C5"
+        },
+        {
+            "sample": "v_bunny_hop_desc.wav",
+            "pitch": "C5"
+        },
+        {
+            "sample": "v_bunny_hop_try_again.wav",
+            "pitch": "C5"
+        },
+        {
+            "sample": "v_bunny_hop_ok.wav",
+            "pitch": "C5"
+        },
+        {
+            "sample": "v_bunny_hop_superb.wav",
+            "pitch": "C5"
+        },
+        {
+            "sample": "v_fireworks_desc.wav",
+            "pitch": "C5"
+        },
+        {
+            "sample": "v_fireworks_try_again.wav",
+            "pitch": "C5"
+        },
+        {
+            "sample": "v_fireworks_ok.wav",
+            "pitch": "C5"
+        },
+        {
+            "sample": "v_fireworks_superb.wav",
+            "pitch": "C5"
+        },
+        {
+            "sample": "v_power_calligraphy_desc.wav",
+            "pitch": "C5"
+        },
+        {
+            "sample": "v_power_calligraphy_try_again.wav",
+            "pitch": "C5"
+        },
+        {
+            "sample": "v_power_calligraphy_ok.wav",
+            "pitch": "C5"
+        },
+        {
+            "sample": "v_power_calligraphy_superb.wav",
+            "pitch": "C5"
+        },
+        {
+            "sample": "v_power_calligraphy_2_desc.wav",
+            "pitch": "C5"
+        },
+        {
+            "sample": "v_power_calligraphy_2_try_again.wav",
+            "pitch": "C5"
+        },
+        {
+            "sample": "v_power_calligraphy_2_ok.wav",
+            "pitch": "C5"
+        },
+        {
+            "sample": "v_power_calligraphy_2_superb.wav",
+            "pitch": "C5"
+        },
+        {
+            "sample": "v_toss_boys_desc.wav",
+            "pitch": "C5"
+        },
+        {
+            "sample": "v_toss_boys_try_again.wav",
+            "pitch": "C5"
+        },
+        {
+            "sample": "v_toss_boys_ok.wav",
+            "pitch": "C5"
+        },
+        {
+            "sample": "v_toss_boys_superb.wav",
+            "pitch": "C5"
+        },
+        {
+            "sample": "v_toss_boys_2_desc.wav",
+            "pitch": "C5"
+        },
+        {
+            "sample": "v_toss_boys_2_try_again.wav",
+            "pitch": "C5"
+        },
+        {
+            "sample": "v_toss_boys_2_ok.wav",
+            "pitch": "C5"
+        },
+        {
+            "sample": "v_toss_boys_2_superb.wav",
+            "pitch": "C5"
+        },
+        {
+            "sample": "v_rat_race_desc.wav",
+            "pitch": "C5"
+        },
+        {
+            "sample": "v_rat_race_try_again.wav",
+            "pitch": "C5"
+        },
+        {
+            "sample": "v_rat_race_ok.wav",
+            "pitch": "C5"
+        },
+        {
+            "sample": "v_rat_race_superb.wav",
+            "pitch": "C5"
+        },
+        {
+            "sample": "v_tram_pauline_desc.wav",
+            "pitch": "C5"
+        },
+        {
+            "sample": "v_tram_pauline_try_again.wav",
+            "pitch": "C5"
+        },
+        {
+            "sample": "v_tram_pauline_ok.wav",
+            "pitch": "C5"
+        },
+        {
+            "sample": "v_tram_pauline_superb.wav",
+            "pitch": "C5"
+        },
+        {
+            "sample": "v_showtime_desc.wav",
+            "pitch": "C5"
+        },
+        {
+            "sample": "v_showtime_try_again.wav",
+            "pitch": "C5"
+        },
+        {
+            "sample": "v_showtime_ok.wav",
+            "pitch": "C5"
+        },
+        {
+            "sample": "v_showtime_superb.wav",
+            "pitch": "C5"
+        },
+        {
+            "sample": "v_space_dance_desc.wav",
+            "pitch": "C5"
+        },
+        {
+            "sample": "v_space_dance_try_again.wav",
+            "pitch": "C5"
+        },
+        {
+            "sample": "v_space_dance_ok.wav",
+            "pitch": "C5"
+        },
+        {
+            "sample": "v_space_dance_superb.wav",
+            "pitch": "C5"
+        },
+        {
+            "sample": "v_cosmic_dance_desc.wav",
+            "pitch": "C5"
+        },
+        {
+            "sample": "v_cosmic_dance_try_again.wav",
+            "pitch": "C5"
+        },
+        {
+            "sample": "v_cosmic_dance_ok.wav",
+            "pitch": "C5"
+        },
+        {
+            "sample": "v_cosmic_dance_superb.wav",
+            "pitch": "C5"
+        },
+        {
+            "sample": "v_rap_men_desc.wav",
+            "pitch": "C5"
+        },
+        {
+            "sample": "v_rap_men_try_again.wav",
+            "pitch": "C5"
+        },
+        {
+            "sample": "v_rap_men_ok.wav",
+            "pitch": "C5"
+        },
+        {
+            "sample": "v_rap_men_superb.wav",
+            "pitch": "C5"
+        },
+        {
+            "sample": "v_rap_women_desc.wav",
+            "pitch": "C5"
+        },
+        {
+            "sample": "v_rap_women_try_again.wav",
+            "pitch": "C5"
+        },
+        {
+            "sample": "v_rap_women_ok.wav",
+            "pitch": "C5"
+        },
+        {
+            "sample": "v_rap_women_superb.wav",
+            "pitch": "C5"
+        },
+        {
+            "sample": "v_quiz_show_desc.wav",
+            "pitch": "C5"
+        },
+        {
+            "sample": "v_quiz_show_try_again.wav",
+            "pitch": "C5"
+        },
+        {
+            "sample": "v_quiz_show_ok.wav",
+            "pitch": "C5"
+        },
+        {
+            "sample": "v_quiz_show_superb.wav",
+            "pitch": "C5"
+        },
+        {
+            "sample": "v_bon_odori_desc.wav",
+            "pitch": "C5"
+        },
+        {
+            "sample": "v_bon_odori_try_again.wav",
+            "pitch": "C5"
+        },
+        {
+            "sample": "v_bon_odori_ok.wav",
+            "pitch": "C5"
+        },
+        {
+            "sample": "v_bon_odori_superb.wav",
+            "pitch": "C5"
+        },
+        {
+            "sample": "v_bon_dance_desc.wav",
+            "pitch": "C5"
+        },
+        {
+            "sample": "v_bon_dance_try_again.wav",
+            "pitch": "C5"
+        },
+        {
+            "sample": "v_bon_dance_ok.wav",
+            "pitch": "C5"
+        },
+        {
+            "sample": "v_bon_dance_superb.wav",
+            "pitch": "C5"
+        },
+        {
+            "sample": "v_remix_1_desc.wav",
+            "pitch": "C5"
+        },
+        {
+            "sample": "v_remix_1_try_again.wav",
+            "pitch": "C5"
+        },
+        {
+            "sample": "v_remix_1_ok.wav",
+            "pitch": "C5"
+        },
+        {
+            "sample": "v_remix_1_superb.wav",
+            "pitch": "C5"
+        },
+        {
+            "sample": "v_remix_2_try_again.wav",
+            "pitch": "C5"
+        },
+        {
+            "sample": "v_remix_2_ok.wav",
+            "pitch": "C5"
+        },
+        {
+            "sample": "v_remix_2_superb.wav",
+            "pitch": "C5"
+        },
+        {
+            "sample": "v_remix_3_try_again.wav",
+            "pitch": "C5"
+        },
+        {
+            "sample": "v_remix_3_ok.wav",
+            "pitch": "C5"
+        },
+        {
+            "sample": "v_remix_3_superb.wav",
+            "pitch": "C5"
+        },
+        {
+            "sample": "v_remix_4_try_again.wav",
+            "pitch": "C5"
+        },
+        {
+            "sample": "v_remix_4_ok.wav",
+            "pitch": "C5"
+        },
+        {
+            "sample": "v_remix_4_superb.wav",
+            "pitch": "C5"
+        },
+        {
+            "sample": "v_remix_5_try_again.wav",
+            "pitch": "C5"
+        },
+        {
+            "sample": "v_remix_5_ok.wav",
+            "pitch": "C5"
+        },
+        {
+            "sample": "v_remix_5_superb.wav",
+            "pitch": "C5"
+        },
+        {
+            "sample": "v_remix_6_try_again.wav",
+            "pitch": "C5"
+        },
+        {
+            "sample": "v_remix_6_ok.wav",
+            "pitch": "C5"
+        },
+        {
+            "sample": "v_remix_6_superb.wav",
+            "pitch": "C5"
+        },
+        {
+            "sample": "v_remix_7_try_again.wav",
+            "pitch": "C5"
+        },
+        {
+            "sample": "v_remix_7_ok.wav",
+            "pitch": "C5"
+        },
+        {
+            "sample": "v_remix_7_superb.wav",
+            "pitch": "C5"
+        },
+        {
+            "sample": "v_remix_8_try_again.wav",
+            "pitch": "C5"
+        },
+        {
+            "sample": "v_remix_8_ok.wav",
+            "pitch": "C5"
+        },
+        {
+            "sample": "v_remix_8_superb.wav",
+            "pitch": "C5"
+        },
+        {
+            "sample": "v_cafe_desc.wav",
+            "pitch": "C5"
+        },
+        {
+            "sample": "v_rhythm_toys_desc.wav",
+            "pitch": "C5"
+        },
+        {
+            "sample": "v_endless_games_desc.wav",
+            "pitch": "C5"
+        },
+        {
+            "sample": "v_drum_lessons_desc.wav",
+            "pitch": "C5"
+        },
+        {
+            "sample": "v_staff_credit_desc.wav",
+            "pitch": "C5"
+        },
+        {
+            "sample": "v_live_menu_desc.wav",
+            "pitch": "C5"
+        },
+        {
+            "sample": "v_live_menu_try_again.wav",
+            "pitch": "C5"
+        },
+        {
+            "sample": "v_live_menu_ok.wav",
+            "pitch": "C5"
+        },
+        {
+            "sample": "v_live_menu_superb.wav",
+            "pitch": "C5"
+        },
+        {
+            "sample": "v_karate_man_extra_desc.wav",
+            "pitch": "C5"
+        },
+        {
+            "sample": "v_karate_man_extra_try_again.wav",
+            "pitch": "C5"
+        },
+        {
+            "sample": "v_karate_man_extra_ok.wav",
+            "pitch": "C5"
+        },
+        {
+            "sample": "v_karate_man_extra_superb.wav",
+            "pitch": "C5"
+        },
+        {
+            "sample": "v_rhythm_tweezers_extra_desc.wav",
+            "pitch": "C5"
+        },
+        {
+            "sample": "v_rhythm_tweezers_extra_try_again.wav",
+            "pitch": "C5"
+        },
+        {
+            "sample": "v_rhythm_tweezers_extra_ok.wav",
+            "pitch": "C5"
+        },
+        {
+            "sample": "v_rhythm_tweezers_extra_superb.wav",
+            "pitch": "C5"
+        },
+        {
+            "sample": "v_marching_orders_extra_desc.wav",
+            "pitch": "C5"
+        },
+        {
+            "sample": "v_marching_orders_extra_try_again.wav",
+            "pitch": "C5"
+        },
+        {
+            "sample": "v_marching_orders_extra_ok.wav",
+            "pitch": "C5"
+        },
+        {
+            "sample": "v_marching_orders_extra_superb.wav",
+            "pitch": "C5"
+        },
+        {
+            "sample": "v_spaceball_extra_desc.wav",
+            "pitch": "C5"
+        },
+        {
+            "sample": "v_spaceball_extra_try_again.wav",
+            "pitch": "C5"
+        },
+        {
+            "sample": "v_spaceball_extra_ok.wav",
+            "pitch": "C5"
+        },
+        {
+            "sample": "v_spaceball_extra_superb.wav",
+            "pitch": "C5"
+        },
+        {
+            "sample": "v_clappy_trio_extra_desc.wav",
+            "pitch": "C5"
+        },
+        {
+            "sample": "v_clappy_trio_extra_try_again.wav",
+            "pitch": "C5"
+        },
+        {
+            "sample": "v_clappy_trio_extra_ok.wav",
+            "pitch": "C5"
+        },
+        {
+            "sample": "v_clappy_trio_extra_superb.wav",
+            "pitch": "C5"
+        },
+        {
+            "sample": "v_remix_1_extra_desc.wav",
+            "pitch": "C5"
+        },
+        {
+            "sample": "v_remix_1_extra_try_again.wav",
+            "pitch": "C5"
+        },
+        {
+            "sample": "v_remix_1_extra_ok.wav",
+            "pitch": "C5"
+        },
+        {
+            "sample": "v_remix_1_extra_superb.wav",
             "pitch": "C5"
         }
     ]

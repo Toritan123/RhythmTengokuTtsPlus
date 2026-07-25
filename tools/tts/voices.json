@@ -1,0 +1,1992 @@
+{
+  "_comment": "TTSフレーズ定義。display は data/scenes/game_select/levels.inc.c の Level Name と一致させる。reading はTTSに送るカタカナ。engine=readspeaker (Hikari + pitch 135 = リズム天国ミラクルスターズと同じ)。",
+  "engine": "readspeaker",
+  "endpoint": "https://readspeaker.jp/voicedemo/vd_ajax.php",
+  "output_dir": "audio/samples",
+  "defaults": {
+    "lang": "日本語",
+    "voice": "Hikari (女性)",
+    "speed": 120,
+    "volume": 100,
+    "pitch": 135,
+    "format": "mp3"
+  },
+  "phrases": [
+    {
+      "id": "v_karate_man",
+      "level": "LEVEL_KARATE_MAN",
+      "display": "カラテ家",
+      "reading": "カラテ家"
+    },
+    {
+      "id": "v_karate_man_2",
+      "level": "LEVEL_KARATE_MAN_2",
+      "display": "カラテ家 ２",
+      "reading": "カラテ家 ２"
+    },
+    {
+      "id": "v_clappy_trio",
+      "level": "LEVEL_CLAPPY_TRIO",
+      "display": "パチパチ三人衆",
+      "reading": "パチパチ三人衆"
+    },
+    {
+      "id": "v_snappy_trio",
+      "level": "LEVEL_SNAPPY_TRIO",
+      "display": "バリバリ三人衆",
+      "reading": "バリバリ三人衆"
+    },
+    {
+      "id": "v_polyrhythm",
+      "level": "LEVEL_POLYRHYTHM",
+      "display": "ポリリズム",
+      "reading": "ポリリズム"
+    },
+    {
+      "id": "v_polyrhythm_2",
+      "level": "LEVEL_POLYRHYTHM_2",
+      "display": "ポリリズム ２",
+      "reading": "ポリリズム ２"
+    },
+    {
+      "id": "v_night_walk",
+      "level": "LEVEL_NIGHT_WALK",
+      "display": "ナイトウォーク",
+      "reading": "ナイトウォーク"
+    },
+    {
+      "id": "v_night_walk_2",
+      "level": "LEVEL_NIGHT_WALK_2",
+      "display": "ナイトウォーク ２",
+      "reading": "ナイトウォーク ２"
+    },
+    {
+      "id": "v_rhythm_tweezers",
+      "level": "LEVEL_RHYTHM_TWEEZERS",
+      "display": "リズム脱毛",
+      "reading": "リズム脱毛"
+    },
+    {
+      "id": "v_rhythm_tweezers_2",
+      "level": "LEVEL_RHYTHM_TWEEZERS_2",
+      "display": "リズム脱毛 ２",
+      "reading": "リズム脱毛 ２"
+    },
+    {
+      "id": "v_sick_beats",
+      "level": "LEVEL_SICK_BEATS",
+      "display": "バイキン はかせ",
+      "reading": "バイキンはかせ"
+    },
+    {
+      "id": "v_bouncy_road",
+      "level": "LEVEL_BOUNCY_ROAD",
+      "display": "ホッピングロード",
+      "reading": "ホッピングロード"
+    },
+    {
+      "id": "v_bouncy_road_2",
+      "level": "LEVEL_BOUNCY_ROAD_2",
+      "display": "ホッピングロード２",
+      "reading": "ホッピングロード２"
+    },
+    {
+      "id": "v_ninja_bodyguard",
+      "level": "LEVEL_NINJA_BODYGUARD",
+      "display": "忍者",
+      "reading": "忍者"
+    },
+    {
+      "id": "v_ninja_reincarnate",
+      "level": "LEVEL_NINJA_REINCARNATE",
+      "display": "忍者の子孫",
+      "reading": "忍者の子孫"
+    },
+    {
+      "id": "v_sneaky_spirits",
+      "level": "LEVEL_SNEAKY_SPIRITS",
+      "display": "しろいおばけ",
+      "reading": "しろいおばけ"
+    },
+    {
+      "id": "v_sneaky_spirits_2",
+      "level": "LEVEL_SNEAKY_SPIRITS_2",
+      "display": "しろいおばけ ２",
+      "reading": "しろいおばけ ２"
+    },
+    {
+      "id": "v_samurai_slice",
+      "level": "LEVEL_SAMURAI_SLICE",
+      "display": "ゐあひ斬り",
+      "reading": "イアイギリ"
+    },
+    {
+      "id": "v_spaceball",
+      "level": "LEVEL_SPACEBALL",
+      "display": "エアーバッター",
+      "reading": "エアーバッター"
+    },
+    {
+      "id": "v_spaceball_2",
+      "level": "LEVEL_SPACEBALL_2",
+      "display": "エアーバッター ２",
+      "reading": "エアーバッター ２"
+    },
+    {
+      "id": "v_tap_trial",
+      "level": "LEVEL_TAP_TRIAL",
+      "display": "タップダンズ",
+      "reading": "タップダンズ"
+    },
+    {
+      "id": "v_tap_trial_2",
+      "level": "LEVEL_TAP_TRIAL_2",
+      "display": "スーパータップ",
+      "reading": "スーパータップ"
+    },
+    {
+      "id": "v_marching_orders",
+      "level": "LEVEL_MARCHING_ORDERS",
+      "display": "マーチャ",
+      "reading": "マーチャ"
+    },
+    {
+      "id": "v_marching_orders_2",
+      "level": "LEVEL_MARCHING_ORDERS_2",
+      "display": "マーチャ ２",
+      "reading": "マーチャ ２"
+    },
+    {
+      "id": "v_wizards_waltz",
+      "level": "LEVEL_WIZARDS_WALTZ",
+      "display": "まほうつかい",
+      "reading": "魔法使い"
+    },
+    {
+      "id": "v_bunny_hop",
+      "level": "LEVEL_BUNNY_HOP",
+      "display": "ウサギとび",
+      "reading": "ウサギとび"
+    },
+    {
+      "id": "v_fireworks",
+      "level": "LEVEL_FIREWORKS",
+      "display": "花火",
+      "reading": "花火"
+    },
+    {
+      "id": "v_power_calligraphy",
+      "level": "LEVEL_POWER_CALLIGRAPHY",
+      "display": "リズムお習字",
+      "reading": "リズムお習字"
+    },
+    {
+      "id": "v_power_calligraphy_2",
+      "level": "LEVEL_POWER_CALLIGRAPHY_2",
+      "display": "リズムお習字 ２",
+      "reading": "リズムお習字 ２"
+    },
+    {
+      "id": "v_toss_boys",
+      "level": "LEVEL_TOSS_BOYS",
+      "display": "トスボーイズ",
+      "reading": "トスボーイズ"
+    },
+    {
+      "id": "v_toss_boys_2",
+      "level": "LEVEL_TOSS_BOYS_2",
+      "display": "トスボーイズ ２",
+      "reading": "トスボーイズ ２"
+    },
+    {
+      "id": "v_rat_race",
+      "level": "LEVEL_RAT_RACE",
+      "display": "こっそり ラット",
+      "reading": "こっそりラット"
+    },
+    {
+      "id": "v_tram_pauline",
+      "level": "LEVEL_TRAM_PAULINE",
+      "display": "トランとポリン",
+      "reading": "トランとポリン"
+    },
+    {
+      "id": "v_showtime",
+      "level": "LEVEL_SHOWTIME",
+      "display": "ショータイム",
+      "reading": "ショータイム"
+    },
+    {
+      "id": "v_space_dance",
+      "level": "LEVEL_SPACE_DANCE",
+      "display": "スペースダンス",
+      "reading": "スペースダンス"
+    },
+    {
+      "id": "v_cosmic_dance",
+      "level": "LEVEL_COSMIC_DANCE",
+      "display": "コスモダンス",
+      "reading": "コスモダンス"
+    },
+    {
+      "id": "v_rap_men",
+      "level": "LEVEL_RAP_MEN",
+      "display": "ラップメン",
+      "reading": "ラップメン"
+    },
+    {
+      "id": "v_rap_women",
+      "level": "LEVEL_RAP_WOMEN",
+      "display": "ラップウイメン",
+      "reading": "ラップウイメン"
+    },
+    {
+      "id": "v_quiz_show",
+      "level": "LEVEL_QUIZ_SHOW",
+      "display": "クイズ",
+      "reading": "クイズ"
+    },
+    {
+      "id": "v_bon_odori",
+      "level": "LEVEL_BON_ODORI",
+      "display": "ザ☆ぼんおどり",
+      "reading": "ザ ぼんおどり"
+    },
+    {
+      "id": "v_bon_dance",
+      "level": "LEVEL_BON_DANCE",
+      "display": "ボンダンス",
+      "reading": "ボンダンス"
+    },
+    {
+      "id": "v_remix_1",
+      "level": "LEVEL_REMIX_1",
+      "display": "リミックス １",
+      "reading": "リミックス １"
+    },
+    {
+      "id": "v_remix_2",
+      "level": "LEVEL_REMIX_2",
+      "display": "リミックス ２",
+      "reading": "リミックス ２"
+    },
+    {
+      "id": "v_remix_3",
+      "level": "LEVEL_REMIX_3",
+      "display": "リミックス ３",
+      "reading": "リミックス ３"
+    },
+    {
+      "id": "v_remix_4",
+      "level": "LEVEL_REMIX_4",
+      "display": "リミックス ４",
+      "reading": "リミックス ４"
+    },
+    {
+      "id": "v_remix_5",
+      "level": "LEVEL_REMIX_5",
+      "display": "リミックス ５",
+      "reading": "リミックス ５"
+    },
+    {
+      "id": "v_remix_6",
+      "level": "LEVEL_REMIX_6",
+      "display": "リミックス ６",
+      "reading": "リミックス ６"
+    },
+    {
+      "id": "v_remix_7",
+      "level": "LEVEL_REMIX_7",
+      "display": "リミックス ７",
+      "reading": "リミックス ７"
+    },
+    {
+      "id": "v_remix_8",
+      "level": "LEVEL_REMIX_8",
+      "display": "リミックス ８",
+      "reading": "リミックス ８"
+    },
+    {
+      "id": "v_cafe",
+      "level": "LEVEL_CAFE",
+      "display": "喫茶カウンセル",
+      "reading": "喫茶カウンセル"
+    },
+    {
+      "id": "v_rhythm_toys",
+      "level": "LEVEL_RHYTHM_TOYS",
+      "display": "おもちゃ",
+      "reading": "おもちゃ"
+    },
+    {
+      "id": "v_endless_games",
+      "level": "LEVEL_ENDLESS_GAMES",
+      "display": "ゲーム",
+      "reading": "ゲーム"
+    },
+    {
+      "id": "v_drum_lessons",
+      "level": "LEVEL_DRUM_LESSONS",
+      "display": "ドラムレッスン",
+      "reading": "ドラムレッスン"
+    },
+    {
+      "id": "v_staff_credit",
+      "level": "LEVEL_STAFF_CREDIT",
+      "display": "スタッフ",
+      "reading": "スタッフ"
+    },
+    {
+      "id": "v_live_menu",
+      "level": "LEVEL_LIVE_MENU",
+      "display": "ライブ",
+      "reading": "ライブ"
+    },
+    {
+      "id": "v_karate_man_extra",
+      "level": "LEVEL_KARATE_MAN_EXTRA",
+      "display": "カラテ家 (エクストラ)",
+      "reading": "カラテ家 エクストラ"
+    },
+    {
+      "id": "v_rhythm_tweezers_extra",
+      "level": "LEVEL_RHYTHM_TWEEZERS_EXTRA",
+      "display": "リズム脱毛 (エクストラ)",
+      "reading": "リズム脱毛 エクストラ"
+    },
+    {
+      "id": "v_marching_orders_extra",
+      "level": "LEVEL_MARCHING_ORDERS_EXTRA",
+      "display": "マーチャ (エクストラ)",
+      "reading": "マーチャ エクストラ"
+    },
+    {
+      "id": "v_spaceball_extra",
+      "level": "LEVEL_SPACEBALL_EXTRA",
+      "display": "エアーバッター (エクストラ)",
+      "reading": "エアーバッター エクストラ"
+    },
+    {
+      "id": "v_clappy_trio_extra",
+      "level": "LEVEL_CLAPPY_TRIO_EXTRA",
+      "display": "パチパチ三人衆 (エクストラ)",
+      "reading": "パチパチ三人衆 エクストラ"
+    },
+    {
+      "id": "v_remix_1_extra",
+      "level": "LEVEL_REMIX_1_EXTRA",
+      "display": "リミックス １ (エクストラ)",
+      "reading": "リミックス １ エクストラ"
+    },
+    {
+      "id": "v_karate_man_desc",
+      "level": "LEVEL_KARATE_MAN",
+      "kind": "desc",
+      "display": "とんでくるモノを Aボタンでパンチ！ よくあるゲーム？ …かもね。",
+      "reading": "とんでくるモノを Aボタンでパンチ！ よくあるゲーム？ …かもね。"
+    },
+    {
+      "id": "v_karate_man_try_again",
+      "level": "LEVEL_KARATE_MAN",
+      "kind": "try_again",
+      "display": "明日が あるさ。",
+      "reading": "明日が あるさ。"
+    },
+    {
+      "id": "v_karate_man_ok",
+      "level": "LEVEL_KARATE_MAN",
+      "kind": "ok",
+      "display": "とりあえず、ごはん 食べとこう！",
+      "reading": "とりあえず、ごはん 食べとこう！"
+    },
+    {
+      "id": "v_karate_man_superb",
+      "level": "LEVEL_KARATE_MAN",
+      "kind": "superb",
+      "display": "こんなに ブッとばしちゃった！！",
+      "reading": "こんなに ブッとばしちゃった！！"
+    },
+    {
+      "id": "v_karate_man_2_desc",
+      "level": "LEVEL_KARATE_MAN_2",
+      "kind": "desc",
+      "display": "とんでくるモノを Aボタンでパンチ！ でも、 スピードが ヘンテコだヨ。",
+      "reading": "とんでくるモノを Aボタンでパンチ！ でも、 スピードが ヘンテコだヨ。"
+    },
+    {
+      "id": "v_karate_man_2_try_again",
+      "level": "LEVEL_KARATE_MAN_2",
+      "kind": "try_again",
+      "display": "テンポが なんだー！！",
+      "reading": "テンポが なんだー！！"
+    },
+    {
+      "id": "v_karate_man_2_ok",
+      "level": "LEVEL_KARATE_MAN_2",
+      "kind": "ok",
+      "display": "ま、さておき。 ごはん 食べよう！",
+      "reading": "ま、さておき。 ごはん 食べよう！"
+    },
+    {
+      "id": "v_karate_man_2_superb",
+      "level": "LEVEL_KARATE_MAN_2",
+      "kind": "superb",
+      "display": "ざっと こんなモンだぜー！！",
+      "reading": "ざっと こんなモンだぜー！！"
+    },
+    {
+      "id": "v_clappy_trio_desc",
+      "level": "LEVEL_CLAPPY_TRIO",
+      "kind": "desc",
+      "display": "順番に拍手をするヨ！ あなたは３番目。 前の2人をよく見てネ！",
+      "reading": "順番に拍手をするヨ！ あなたは３番目。 前の2人をよく見てネ！"
+    },
+    {
+      "id": "v_clappy_trio_try_again",
+      "level": "LEVEL_CLAPPY_TRIO",
+      "kind": "try_again",
+      "display": "仲間が帰っちゃった！",
+      "reading": "仲間が帰っちゃった！"
+    },
+    {
+      "id": "v_clappy_trio_ok",
+      "level": "LEVEL_CLAPPY_TRIO",
+      "kind": "ok",
+      "display": "満足するのは まだ早いかもね。",
+      "reading": "満足するのは まだ早いかもね。"
+    },
+    {
+      "id": "v_clappy_trio_superb",
+      "level": "LEVEL_CLAPPY_TRIO",
+      "kind": "superb",
+      "display": "この三人衆、 息ピッタリだ！！",
+      "reading": "この三人衆、 息ピッタリだ！！"
+    },
+    {
+      "id": "v_snappy_trio_desc",
+      "level": "LEVEL_SNAPPY_TRIO",
+      "kind": "desc",
+      "display": "ラフだった彼らが バリっとスーツを 着てきたヨ！ カッコイイ！！",
+      "reading": "ラフだった彼らが バリっとスーツを 着てきたヨ！ カッコイイ！！"
+    },
+    {
+      "id": "v_snappy_trio_try_again",
+      "level": "LEVEL_SNAPPY_TRIO",
+      "kind": "try_again",
+      "display": "キャー！ ゆるしてー！！",
+      "reading": "キャー！ ゆるしてー！！"
+    },
+    {
+      "id": "v_snappy_trio_ok",
+      "level": "LEVEL_SNAPPY_TRIO",
+      "kind": "ok",
+      "display": "あとチョットなんだけどね…",
+      "reading": "あとチョットなんだけどね…"
+    },
+    {
+      "id": "v_snappy_trio_superb",
+      "level": "LEVEL_SNAPPY_TRIO",
+      "kind": "superb",
+      "display": "息ピッタリでーす！ イェーイ！",
+      "reading": "息ピッタリでーす！ イェーイ！"
+    },
+    {
+      "id": "v_polyrhythm_desc",
+      "level": "LEVEL_POLYRHYTHM",
+      "kind": "desc",
+      "display": "十\\字ボタンとＡボタンの同時押しをマスターだ！けっこうカンタンだ。たぶん…",
+      "reading": "十\\字ボタンとＡボタンの同時押しをマスターだ！けっこうカンタンだ。たぶん…"
+    },
+    {
+      "id": "v_polyrhythm_try_again",
+      "level": "LEVEL_POLYRHYTHM",
+      "kind": "try_again",
+      "display": "赤いモノ、量産は たいへんだなぁ…",
+      "reading": "赤いモノ、量産は たいへんだなぁ…"
+    },
+    {
+      "id": "v_polyrhythm_ok",
+      "level": "LEVEL_POLYRHYTHM",
+      "kind": "ok",
+      "display": "どんどん 赤いモノを 生産だ！",
+      "reading": "どんどん 赤いモノを 生産だ！"
+    },
+    {
+      "id": "v_polyrhythm_superb",
+      "level": "LEVEL_POLYRHYTHM",
+      "kind": "superb",
+      "display": "赤いモノを 生産しまくりだネ！！",
+      "reading": "赤いモノを 生産しまくりだネ！！"
+    },
+    {
+      "id": "v_polyrhythm_2_desc",
+      "level": "LEVEL_POLYRHYTHM_2",
+      "kind": "desc",
+      "display": "これぞ左右独立！ テンポよく こなして レッツ ポリリズム！ イェーイ！",
+      "reading": "これぞ左右独立！ テンポよく こなして レッツ ポリリズム！ イェーイ！"
+    },
+    {
+      "id": "v_polyrhythm_2_try_again",
+      "level": "LEVEL_POLYRHYTHM_2",
+      "kind": "try_again",
+      "display": "赤いモノ、もっと生産しなきゃ…",
+      "reading": "赤いモノ、もっと生産しなきゃ…"
+    },
+    {
+      "id": "v_polyrhythm_2_ok",
+      "level": "LEVEL_POLYRHYTHM_2",
+      "kind": "ok",
+      "display": "もっともっと 赤いモノを 生産だ！",
+      "reading": "もっともっと 赤いモノを 生産だ！"
+    },
+    {
+      "id": "v_polyrhythm_2_superb",
+      "level": "LEVEL_POLYRHYTHM_2",
+      "kind": "superb",
+      "display": "赤いモノを じゃんじゃん生産しちゃうヨ！！",
+      "reading": "赤いモノを じゃんじゃん生産しちゃうヨ！！"
+    },
+    {
+      "id": "v_night_walk_desc",
+      "level": "LEVEL_NIGHT_WALK",
+      "kind": "desc",
+      "display": "音楽にあわせて ジャンプしてネ！ 星たちが あつまって あなたも夜空へ…",
+      "reading": "音楽にあわせて ジャンプしてネ！ 星たちが あつまって あなたも夜空へ…"
+    },
+    {
+      "id": "v_night_walk_try_again",
+      "level": "LEVEL_NIGHT_WALK",
+      "kind": "try_again",
+      "display": "つぎは もっと がんばってネ…",
+      "reading": "つぎは もっと がんばってネ…"
+    },
+    {
+      "id": "v_night_walk_ok",
+      "level": "LEVEL_NIGHT_WALK",
+      "kind": "ok",
+      "display": "夜空の おさんぽ、 たのしいな。",
+      "reading": "夜空の おさんぽ、 たのしいな。"
+    },
+    {
+      "id": "v_night_walk_superb",
+      "level": "LEVEL_NIGHT_WALK",
+      "kind": "superb",
+      "display": "星たちが かんげいしてるヨ！",
+      "reading": "星たちが かんげいしてるヨ！"
+    },
+    {
+      "id": "v_night_walk_2_desc",
+      "level": "LEVEL_NIGHT_WALK_2",
+      "kind": "desc",
+      "display": "音楽にあわせて ジャンプしてネ！ ビリビリウオに 気をつけよう。",
+      "reading": "音楽にあわせて ジャンプしてネ！ ビリビリウオに 気をつけよう。"
+    },
+    {
+      "id": "v_night_walk_2_try_again",
+      "level": "LEVEL_NIGHT_WALK_2",
+      "kind": "try_again",
+      "display": "うひゃー！ しっぱいしちゃった！！",
+      "reading": "うひゃー！ しっぱいしちゃった！！"
+    },
+    {
+      "id": "v_night_walk_2_ok",
+      "level": "LEVEL_NIGHT_WALK_2",
+      "kind": "ok",
+      "display": "夜風が とっても きもちいいな。",
+      "reading": "夜風が とっても きもちいいな。"
+    },
+    {
+      "id": "v_night_walk_2_superb",
+      "level": "LEVEL_NIGHT_WALK_2",
+      "kind": "superb",
+      "display": "星たちと おともだちだヨ！",
+      "reading": "星たちと おともだちだヨ！"
+    },
+    {
+      "id": "v_rhythm_tweezers_desc",
+      "level": "LEVEL_RHYTHM_TWEEZERS",
+      "kind": "desc",
+      "display": "どんどん生えてくる うっとうしい「毛」！ ぬいちゃえ、 ぬいちゃえ！",
+      "reading": "どんどん生えてくる うっとうしい「毛」！ ぬいちゃえ、 ぬいちゃえ！"
+    },
+    {
+      "id": "v_rhythm_tweezers_try_again",
+      "level": "LEVEL_RHYTHM_TWEEZERS",
+      "kind": "try_again",
+      "display": "これじゃ 売りものに ならん！",
+      "reading": "これじゃ 売りものに ならん！"
+    },
+    {
+      "id": "v_rhythm_tweezers_ok",
+      "level": "LEVEL_RHYTHM_TWEEZERS",
+      "kind": "ok",
+      "display": "なんで うちのヤサイは 毛がはえるんだ？",
+      "reading": "なんで うちのヤサイは 毛がはえるんだ？"
+    },
+    {
+      "id": "v_rhythm_tweezers_superb",
+      "level": "LEVEL_RHYTHM_TWEEZERS",
+      "kind": "superb",
+      "display": "スッキリそうかい！ 空気がうまい！！",
+      "reading": "スッキリそうかい！ 空気がうまい！！"
+    },
+    {
+      "id": "v_rhythm_tweezers_2_desc",
+      "level": "LEVEL_RHYTHM_TWEEZERS_2",
+      "kind": "desc",
+      "display": "またしても生えてくる うっとうしい「毛」！ ぬいちゃえ、 ぬいちゃえ！",
+      "reading": "またしても生えてくる うっとうしい「毛」！ ぬいちゃえ、 ぬいちゃえ！"
+    },
+    {
+      "id": "v_rhythm_tweezers_2_try_again",
+      "level": "LEVEL_RHYTHM_TWEEZERS_2",
+      "kind": "try_again",
+      "display": "なんで 毛が はえるんだー！？",
+      "reading": "なんで 毛が はえるんだー！？"
+    },
+    {
+      "id": "v_rhythm_tweezers_2_ok",
+      "level": "LEVEL_RHYTHM_TWEEZERS_2",
+      "kind": "ok",
+      "display": "しかしなんで うちのヤサイだけに 毛が…？",
+      "reading": "しかしなんで うちのヤサイだけに 毛が…？"
+    },
+    {
+      "id": "v_rhythm_tweezers_2_superb",
+      "level": "LEVEL_RHYTHM_TWEEZERS_2",
+      "kind": "superb",
+      "display": "スッキリそうかい！ 空気がうますぎ！！",
+      "reading": "スッキリそうかい！ 空気がうますぎ！！"
+    },
+    {
+      "id": "v_sick_beats_desc",
+      "level": "LEVEL_SICK_BEATS",
+      "kind": "desc",
+      "display": "助手からの知らせ 「大変です！ バイキン発生です！！ 先生、たすけて～」",
+      "reading": "助手からの知らせ 「大変です！ バイキン発生です！！ 先生、たすけて～」"
+    },
+    {
+      "id": "v_sick_beats_try_again",
+      "level": "LEVEL_SICK_BEATS",
+      "kind": "try_again",
+      "display": "研究は失敗だ。",
+      "reading": "研究は失敗だ。"
+    },
+    {
+      "id": "v_sick_beats_ok",
+      "level": "LEVEL_SICK_BEATS",
+      "kind": "ok",
+      "display": "失敗は成功のもとカモ！",
+      "reading": "失敗は成功のもとカモ！"
+    },
+    {
+      "id": "v_sick_beats_superb",
+      "level": "LEVEL_SICK_BEATS",
+      "kind": "superb",
+      "display": "ものすごいクスリができた！！",
+      "reading": "ものすごいクスリができた！！"
+    },
+    {
+      "id": "v_bouncy_road_desc",
+      "level": "LEVEL_BOUNCY_ROAD",
+      "kind": "desc",
+      "display": "とんでくる丸い玉。 あれはイイやつです。 落とさないでネ！",
+      "reading": "とんでくる丸い玉。 あれはイイやつです。 落とさないでネ！"
+    },
+    {
+      "id": "v_bouncy_road_try_again",
+      "level": "LEVEL_BOUNCY_ROAD",
+      "kind": "try_again",
+      "display": "なかなか ムズカシー！",
+      "reading": "なかなか ムズカシー！"
+    },
+    {
+      "id": "v_bouncy_road_ok",
+      "level": "LEVEL_BOUNCY_ROAD",
+      "kind": "ok",
+      "display": "けっこうな コンビネーションだったネ！",
+      "reading": "けっこうな コンビネーションだったネ！"
+    },
+    {
+      "id": "v_bouncy_road_superb",
+      "level": "LEVEL_BOUNCY_ROAD",
+      "kind": "superb",
+      "display": "かんたん かんたん♪",
+      "reading": "かんたん かんたん♪"
+    },
+    {
+      "id": "v_bouncy_road_2_desc",
+      "level": "LEVEL_BOUNCY_ROAD_2",
+      "kind": "desc",
+      "display": "とんでくる丸い玉。 ほんとにイイやつ なんですヨ～。 落とさないでネ！",
+      "reading": "とんでくる丸い玉。 ほんとにイイやつ なんですヨ～。 落とさないでネ！"
+    },
+    {
+      "id": "v_bouncy_road_2_try_again",
+      "level": "LEVEL_BOUNCY_ROAD_2",
+      "kind": "try_again",
+      "display": "エーン！ しっぱい！！",
+      "reading": "エーン！ しっぱい！！"
+    },
+    {
+      "id": "v_bouncy_road_2_ok",
+      "level": "LEVEL_BOUNCY_ROAD_2",
+      "kind": "ok",
+      "display": "なかなか がんばっていたネ！",
+      "reading": "なかなか がんばっていたネ！"
+    },
+    {
+      "id": "v_bouncy_road_2_superb",
+      "level": "LEVEL_BOUNCY_ROAD_2",
+      "kind": "superb",
+      "display": "らくちん らくちん♪",
+      "reading": "らくちん らくちん♪"
+    },
+    {
+      "id": "v_ninja_bodyguard_desc",
+      "level": "LEVEL_NINJA_BODYGUARD",
+      "kind": "desc",
+      "display": "敵襲(てきしゅう)だ！ 十\\字ボタンとAボタンで応戦(おうせん)だ！ フジヤマ（ふじさん）！！",
+      "reading": "敵襲(てきしゅう)だ！ 十\\字ボタンとAボタンで応戦(おうせん)だ！ フジヤマ（ふじさん）！！"
+    },
+    {
+      "id": "v_ninja_bodyguard_try_again",
+      "level": "LEVEL_NINJA_BODYGUARD",
+      "kind": "try_again",
+      "display": "ゲッ！ トノが きぜつしてる！！",
+      "reading": "ゲッ！ トノが きぜつしてる！！"
+    },
+    {
+      "id": "v_ninja_bodyguard_ok",
+      "level": "LEVEL_NINJA_BODYGUARD",
+      "kind": "ok",
+      "display": "トノ！ ごめんなさ～い。",
+      "reading": "トノ！ ごめんなさ～い。"
+    },
+    {
+      "id": "v_ninja_bodyguard_superb",
+      "level": "LEVEL_NINJA_BODYGUARD",
+      "kind": "superb",
+      "display": "アッパレって 言われちゃったゼ！！",
+      "reading": "アッパレって 言われちゃったゼ！！"
+    },
+    {
+      "id": "v_ninja_reincarnate_desc",
+      "level": "LEVEL_NINJA_REINCARNATE",
+      "kind": "desc",
+      "display": "オレのじいちゃんの じいちゃんの じいちゃんは 忍者なんだぜ。",
+      "reading": "オレのじいちゃんの じいちゃんの じいちゃんは 忍者なんだぜ。"
+    },
+    {
+      "id": "v_ninja_reincarnate_try_again",
+      "level": "LEVEL_NINJA_REINCARNATE",
+      "kind": "try_again",
+      "display": "まけるな！ おまえが頼りなのだー！！",
+      "reading": "まけるな！ おまえが頼りなのだー！！"
+    },
+    {
+      "id": "v_ninja_reincarnate_ok",
+      "level": "LEVEL_NINJA_REINCARNATE",
+      "kind": "ok",
+      "display": "うむ、スジは良いな。がんばれ！",
+      "reading": "うむ、スジは良いな。がんばれ！"
+    },
+    {
+      "id": "v_ninja_reincarnate_superb",
+      "level": "LEVEL_NINJA_REINCARNATE",
+      "kind": "superb",
+      "display": "オヌシは強い。お幸せに…！",
+      "reading": "オヌシは強い。お幸せに…！"
+    },
+    {
+      "id": "v_sneaky_spirits_desc",
+      "level": "LEVEL_SNEAKY_SPIRITS",
+      "kind": "desc",
+      "display": "白いヤツが こちらを バカにしている！ ムキーッ！！ こらしめちゃおう！",
+      "reading": "白いヤツが こちらを バカにしている！ ムキーッ！！ こらしめちゃおう！"
+    },
+    {
+      "id": "v_sneaky_spirits_try_again",
+      "level": "LEVEL_SNEAKY_SPIRITS",
+      "kind": "try_again",
+      "display": "逃げたヤツにイタズラされた！",
+      "reading": "逃げたヤツにイタズラされた！"
+    },
+    {
+      "id": "v_sneaky_spirits_ok",
+      "level": "LEVEL_SNEAKY_SPIRITS",
+      "kind": "ok",
+      "display": "しとめた！",
+      "reading": "しとめた！"
+    },
+    {
+      "id": "v_sneaky_spirits_superb",
+      "level": "LEVEL_SNEAKY_SPIRITS",
+      "kind": "superb",
+      "display": "いっぱい しとめた！！",
+      "reading": "いっぱい しとめた！！"
+    },
+    {
+      "id": "v_sneaky_spirits_2_desc",
+      "level": "LEVEL_SNEAKY_SPIRITS_2",
+      "kind": "desc",
+      "display": "白いヤツが こちらを ナメきっている！ ムカムカーッ！！ こらしめちゃおう！",
+      "reading": "白いヤツが こちらを ナメきっている！ ムカムカーッ！！ こらしめちゃおう！"
+    },
+    {
+      "id": "v_sneaky_spirits_2_try_again",
+      "level": "LEVEL_SNEAKY_SPIRITS_2",
+      "kind": "try_again",
+      "display": "うわー！ やられほうだいだ！",
+      "reading": "うわー！ やられほうだいだ！"
+    },
+    {
+      "id": "v_sneaky_spirits_2_ok",
+      "level": "LEVEL_SNEAKY_SPIRITS_2",
+      "kind": "ok",
+      "display": "おばけ「ナ、ナンダヨ～」",
+      "reading": "おばけ「ナ、ナンダヨ～」"
+    },
+    {
+      "id": "v_sneaky_spirits_2_superb",
+      "level": "LEVEL_SNEAKY_SPIRITS_2",
+      "kind": "superb",
+      "display": "みんな、反省してネ！",
+      "reading": "みんな、反省してネ！"
+    },
+    {
+      "id": "v_samurai_slice_desc",
+      "level": "LEVEL_SAMURAI_SLICE",
+      "kind": "desc",
+      "display": "そこのけ そこのけ 奴らが通る。 おぬしは サムライ、 斬り捨て 御免！",
+      "reading": "そこのけ そこのけ 奴らが通る。 おぬしは サムライ、 斬り捨て 御免！"
+    },
+    {
+      "id": "v_samurai_slice_try_again",
+      "level": "LEVEL_SAMURAI_SLICE",
+      "kind": "try_again",
+      "display": "刃こぼれしちまった！",
+      "reading": "刃こぼれしちまった！"
+    },
+    {
+      "id": "v_samurai_slice_ok",
+      "level": "LEVEL_SAMURAI_SLICE",
+      "kind": "ok",
+      "display": "さらに精進（しょうじん）すべし！",
+      "reading": "さらに精進（しょうじん）すべし！"
+    },
+    {
+      "id": "v_samurai_slice_superb",
+      "level": "LEVEL_SAMURAI_SLICE",
+      "kind": "superb",
+      "display": "切れあじ、 サイコーだ！！",
+      "reading": "切れあじ、 サイコーだ！！"
+    },
+    {
+      "id": "v_spaceball_desc",
+      "level": "LEVEL_SPACEBALL",
+      "kind": "desc",
+      "display": "ズームをきにするな！ 心でボールを打て！ 視覚に頼るな！ どんと行け～！",
+      "reading": "ズームをきにするな！ 心でボールを打て！ 視覚に頼るな！ どんと行け～！"
+    },
+    {
+      "id": "v_spaceball_try_again",
+      "level": "LEVEL_SPACEBALL",
+      "kind": "try_again",
+      "display": "これで ゆるしてください。",
+      "reading": "これで ゆるしてください。"
+    },
+    {
+      "id": "v_spaceball_ok",
+      "level": "LEVEL_SPACEBALL",
+      "kind": "ok",
+      "display": "さらに上を目指して練習だ！",
+      "reading": "さらに上を目指して練習だ！"
+    },
+    {
+      "id": "v_spaceball_superb",
+      "level": "LEVEL_SPACEBALL",
+      "kind": "superb",
+      "display": "こんなの もらっちゃったー！",
+      "reading": "こんなの もらっちゃったー！"
+    },
+    {
+      "id": "v_spaceball_2_desc",
+      "level": "LEVEL_SPACEBALL_2",
+      "kind": "desc",
+      "display": "ズームをきにするな！ 心でボールを打て！ 視覚に頼るな！ 涙もふくな～！",
+      "reading": "ズームをきにするな！ 心でボールを打て！ 視覚に頼るな！ 涙もふくな～！"
+    },
+    {
+      "id": "v_spaceball_2_try_again",
+      "level": "LEVEL_SPACEBALL_2",
+      "kind": "try_again",
+      "display": "ナニスルノデスカー！",
+      "reading": "ナニスルノデスカー！"
+    },
+    {
+      "id": "v_spaceball_2_ok",
+      "level": "LEVEL_SPACEBALL_2",
+      "kind": "ok",
+      "display": "こんなところで 終われない！",
+      "reading": "こんなところで 終われない！"
+    },
+    {
+      "id": "v_spaceball_2_superb",
+      "level": "LEVEL_SPACEBALL_2",
+      "kind": "superb",
+      "display": "みんな、見て見てー！",
+      "reading": "みんな、見て見てー！"
+    },
+    {
+      "id": "v_tap_trial_desc",
+      "level": "LEVEL_TAP_TRIAL",
+      "kind": "desc",
+      "display": "あなたは女の子。 となりのサルたちに 合わせてタップを きざむッス！",
+      "reading": "あなたは女の子。 となりのサルたちに 合わせてタップを きざむッス！"
+    },
+    {
+      "id": "v_tap_trial_try_again",
+      "level": "LEVEL_TAP_TRIAL",
+      "kind": "try_again",
+      "display": "無念だわ。",
+      "reading": "無念だわ。"
+    },
+    {
+      "id": "v_tap_trial_ok",
+      "level": "LEVEL_TAP_TRIAL",
+      "kind": "ok",
+      "display": "ちょっと、 ヘンなトコあったけどネ！",
+      "reading": "ちょっと、 ヘンなトコあったけどネ！"
+    },
+    {
+      "id": "v_tap_trial_superb",
+      "level": "LEVEL_TAP_TRIAL",
+      "kind": "superb",
+      "display": "気分は もう、サイコー！！",
+      "reading": "気分は もう、サイコー！！"
+    },
+    {
+      "id": "v_tap_trial_2_desc",
+      "level": "LEVEL_TAP_TRIAL_2",
+      "kind": "desc",
+      "display": "サルがパワーアップ！ あなたは かれらに ついていけるか！？ まけるな～！",
+      "reading": "サルがパワーアップ！ あなたは かれらに ついていけるか！？ まけるな～！"
+    },
+    {
+      "id": "v_tap_trial_2_try_again",
+      "level": "LEVEL_TAP_TRIAL_2",
+      "kind": "try_again",
+      "display": "ガーン！",
+      "reading": "ガーン！"
+    },
+    {
+      "id": "v_tap_trial_2_ok",
+      "level": "LEVEL_TAP_TRIAL_2",
+      "kind": "ok",
+      "display": "う～ん… すこし ちがうカンジ…",
+      "reading": "う～ん… すこし ちがうカンジ…"
+    },
+    {
+      "id": "v_tap_trial_2_superb",
+      "level": "LEVEL_TAP_TRIAL_2",
+      "kind": "superb",
+      "display": "この気持ち、とまらなーい！",
+      "reading": "この気持ち、とまらなーい！"
+    },
+    {
+      "id": "v_marching_orders_desc",
+      "level": "LEVEL_MARCHING_ORDERS",
+      "kind": "desc",
+      "display": "行進をするのだ。 かってな行動はチームをダメにする！ がんばりたまえ。",
+      "reading": "行進をするのだ。 かってな行動はチームをダメにする！ がんばりたまえ。"
+    },
+    {
+      "id": "v_marching_orders_try_again",
+      "level": "LEVEL_MARCHING_ORDERS",
+      "kind": "try_again",
+      "display": "わぁっ！おいてけぼりされた！",
+      "reading": "わぁっ！おいてけぼりされた！"
+    },
+    {
+      "id": "v_marching_orders_ok",
+      "level": "LEVEL_MARCHING_ORDERS",
+      "kind": "ok",
+      "display": "今日の任務は、おそうじでーす♪",
+      "reading": "今日の任務は、おそうじでーす♪"
+    },
+    {
+      "id": "v_marching_orders_superb",
+      "level": "LEVEL_MARCHING_ORDERS",
+      "kind": "superb",
+      "display": "宇宙人の救出、大成功！！",
+      "reading": "宇宙人の救出、大成功！！"
+    },
+    {
+      "id": "v_marching_orders_2_desc",
+      "level": "LEVEL_MARCHING_ORDERS_2",
+      "kind": "desc",
+      "display": "行進をするのだ。 こんどのは ちょっと テクニカルだ！ がんばりたまえ。",
+      "reading": "行進をするのだ。 こんどのは ちょっと テクニカルだ！ がんばりたまえ。"
+    },
+    {
+      "id": "v_marching_orders_2_try_again",
+      "level": "LEVEL_MARCHING_ORDERS_2",
+      "kind": "try_again",
+      "display": "こ、これでは、イカン！う～む…",
+      "reading": "こ、これでは、イカン！う～む…"
+    },
+    {
+      "id": "v_marching_orders_2_ok",
+      "level": "LEVEL_MARCHING_ORDERS_2",
+      "kind": "ok",
+      "display": "ぐっ！ もっとカッコよくおどらなければ！",
+      "reading": "ぐっ！ もっとカッコよくおどらなければ！"
+    },
+    {
+      "id": "v_marching_orders_2_superb",
+      "level": "LEVEL_MARCHING_ORDERS_2",
+      "kind": "superb",
+      "display": "ごほうびに、こんなのもらってしまった！！",
+      "reading": "ごほうびに、こんなのもらってしまった！！"
+    },
+    {
+      "id": "v_wizards_waltz_desc",
+      "level": "LEVEL_WIZARDS_WALTZ",
+      "kind": "desc",
+      "display": "あなたはまほう使い。 さみしがりやの おじょうちゃんに花を プレゼントしよう。",
+      "reading": "あなたはまほう使い。 さみしがりやの おじょうちゃんに花を プレゼントしよう。"
+    },
+    {
+      "id": "v_wizards_waltz_try_again",
+      "level": "LEVEL_WIZARDS_WALTZ",
+      "kind": "try_again",
+      "display": "こんなのヤダ～、 こわいヨ～！",
+      "reading": "こんなのヤダ～、 こわいヨ～！"
+    },
+    {
+      "id": "v_wizards_waltz_ok",
+      "level": "LEVEL_WIZARDS_WALTZ",
+      "kind": "ok",
+      "display": "もっと 花がさくと うれしいな～。",
+      "reading": "もっと 花がさくと うれしいな～。"
+    },
+    {
+      "id": "v_wizards_waltz_superb",
+      "level": "LEVEL_WIZARDS_WALTZ",
+      "kind": "superb",
+      "display": "わーい、 わたし もう さみしくないヨ！",
+      "reading": "わーい、 わたし もう さみしくないヨ！"
+    },
+    {
+      "id": "v_bunny_hop_desc",
+      "level": "LEVEL_BUNNY_HOP",
+      "kind": "desc",
+      "display": "ジャンプが得意な 白いウサギさん。 ビートにのって 海をわたろう！",
+      "reading": "ジャンプが得意な 白いウサギさん。 ビートにのって 海をわたろう！"
+    },
+    {
+      "id": "v_bunny_hop_try_again",
+      "level": "LEVEL_BUNNY_HOP",
+      "kind": "try_again",
+      "display": "月に帰りた～い！",
+      "reading": "月に帰りた～い！"
+    },
+    {
+      "id": "v_bunny_hop_ok",
+      "level": "LEVEL_BUNNY_HOP",
+      "kind": "ok",
+      "display": "着地は失敗しちゃった…",
+      "reading": "着地は失敗しちゃった…"
+    },
+    {
+      "id": "v_bunny_hop_superb",
+      "level": "LEVEL_BUNNY_HOP",
+      "kind": "superb",
+      "display": "まん点！！",
+      "reading": "まん点！！"
+    },
+    {
+      "id": "v_fireworks_desc",
+      "level": "LEVEL_FIREWORKS",
+      "kind": "desc",
+      "display": "夏といえばさ、 やっぱ花火かな？ 色あざやかに 打ち上げよう！",
+      "reading": "夏といえばさ、 やっぱ花火かな？ 色あざやかに 打ち上げよう！"
+    },
+    {
+      "id": "v_fireworks_try_again",
+      "level": "LEVEL_FIREWORKS",
+      "kind": "try_again",
+      "display": "ゲホゲホッ… 失敗。",
+      "reading": "ゲホゲホッ… 失敗。"
+    },
+    {
+      "id": "v_fireworks_ok",
+      "level": "LEVEL_FIREWORKS",
+      "kind": "ok",
+      "display": "なかなかのデキだぜ！",
+      "reading": "なかなかのデキだぜ！"
+    },
+    {
+      "id": "v_fireworks_superb",
+      "level": "LEVEL_FIREWORKS",
+      "kind": "superb",
+      "display": "花火のことならオレにまかせろ！！",
+      "reading": "花火のことならオレにまかせろ！！"
+    },
+    {
+      "id": "v_power_calligraphy_desc",
+      "level": "LEVEL_POWER_CALLIGRAPHY",
+      "kind": "desc",
+      "display": "筆を使って日本語を 書きます。 あなたがするのは オイシイとこだけ。",
+      "reading": "筆を使って日本語を 書きます。 あなたがするのは オイシイとこだけ。"
+    },
+    {
+      "id": "v_power_calligraphy_try_again",
+      "level": "LEVEL_POWER_CALLIGRAPHY",
+      "kind": "try_again",
+      "display": "ふ～… アカンわ。",
+      "reading": "ふ～… アカンわ。"
+    },
+    {
+      "id": "v_power_calligraphy_ok",
+      "level": "LEVEL_POWER_CALLIGRAPHY",
+      "kind": "ok",
+      "display": "お習字を もっと楽しもう！",
+      "reading": "お習字を もっと楽しもう！"
+    },
+    {
+      "id": "v_power_calligraphy_superb",
+      "level": "LEVEL_POWER_CALLIGRAPHY",
+      "kind": "superb",
+      "display": "お習字って ノリノリだネ！！",
+      "reading": "お習字って ノリノリだネ！！"
+    },
+    {
+      "id": "v_power_calligraphy_2_desc",
+      "level": "LEVEL_POWER_CALLIGRAPHY_2",
+      "kind": "desc",
+      "display": "筆を使って日本語を 書きます。 あなたがするのは オイシイとこだけ。",
+      "reading": "筆を使って日本語を 書きます。 あなたがするのは オイシイとこだけ。"
+    },
+    {
+      "id": "v_power_calligraphy_2_try_again",
+      "level": "LEVEL_POWER_CALLIGRAPHY_2",
+      "kind": "try_again",
+      "display": "ふ～… アカンわ。",
+      "reading": "ふ～… アカンわ。"
+    },
+    {
+      "id": "v_power_calligraphy_2_ok",
+      "level": "LEVEL_POWER_CALLIGRAPHY_2",
+      "kind": "ok",
+      "display": "お習字を もっと楽しもう！",
+      "reading": "お習字を もっと楽しもう！"
+    },
+    {
+      "id": "v_power_calligraphy_2_superb",
+      "level": "LEVEL_POWER_CALLIGRAPHY_2",
+      "kind": "superb",
+      "display": "お習字って ノリノリだネ！！",
+      "reading": "お習字って ノリノリだネ！！"
+    },
+    {
+      "id": "v_toss_boys_desc",
+      "level": "LEVEL_TOSS_BOYS",
+      "kind": "desc",
+      "display": "なかよし３人組、 声をかけあいながら いつも楽しくトスの 練習してます。",
+      "reading": "なかよし３人組、 声をかけあいながら いつも楽しくトスの 練習してます。"
+    },
+    {
+      "id": "v_toss_boys_try_again",
+      "level": "LEVEL_TOSS_BOYS",
+      "kind": "try_again",
+      "display": "ダメダメだァ～！",
+      "reading": "ダメダメだァ～！"
+    },
+    {
+      "id": "v_toss_boys_ok",
+      "level": "LEVEL_TOSS_BOYS",
+      "kind": "ok",
+      "display": "まだまだもっと上手にできるはず！",
+      "reading": "まだまだもっと上手にできるはず！"
+    },
+    {
+      "id": "v_toss_boys_superb",
+      "level": "LEVEL_TOSS_BOYS",
+      "kind": "superb",
+      "display": "目標は、 トス世界選手権 優勝だー！！",
+      "reading": "目標は、 トス世界選手権 優勝だー！！"
+    },
+    {
+      "id": "v_toss_boys_2_desc",
+      "level": "LEVEL_TOSS_BOYS_2",
+      "kind": "desc",
+      "display": "なかよし３人組、 声をかけあいながら いつも楽しくトスの 練習してます。",
+      "reading": "なかよし３人組、 声をかけあいながら いつも楽しくトスの 練習してます。"
+    },
+    {
+      "id": "v_toss_boys_2_try_again",
+      "level": "LEVEL_TOSS_BOYS_2",
+      "kind": "try_again",
+      "display": "ボロボロだァ～！",
+      "reading": "ボロボロだァ～！"
+    },
+    {
+      "id": "v_toss_boys_2_ok",
+      "level": "LEVEL_TOSS_BOYS_2",
+      "kind": "ok",
+      "display": "こんなところで 終われない！",
+      "reading": "こんなところで 終われない！"
+    },
+    {
+      "id": "v_toss_boys_2_superb",
+      "level": "LEVEL_TOSS_BOYS_2",
+      "kind": "superb",
+      "display": "最強メンバーのたんじょうだー！！",
+      "reading": "最強メンバーのたんじょうだー！！"
+    },
+    {
+      "id": "v_rat_race_desc",
+      "level": "LEVEL_RAT_RACE",
+      "kind": "desc",
+      "display": "あなたはネズミ。 大スキなチーズを めざして ストップ＆ゴー！！",
+      "reading": "あなたはネズミ。 大スキなチーズを めざして ストップ＆ゴー！！"
+    },
+    {
+      "id": "v_rat_race_try_again",
+      "level": "LEVEL_RAT_RACE",
+      "kind": "try_again",
+      "display": "チーズ 食べたいよ～…",
+      "reading": "チーズ 食べたいよ～…"
+    },
+    {
+      "id": "v_rat_race_ok",
+      "level": "LEVEL_RAT_RACE",
+      "kind": "ok",
+      "display": "チーズ おいしいね。",
+      "reading": "チーズ おいしいね。"
+    },
+    {
+      "id": "v_rat_race_superb",
+      "level": "LEVEL_RAT_RACE",
+      "kind": "superb",
+      "display": "みんな、 よかったネ！",
+      "reading": "みんな、 よかったネ！"
+    },
+    {
+      "id": "v_tram_pauline_desc",
+      "level": "LEVEL_TRAM_PAULINE",
+      "kind": "desc",
+      "display": "こぎつねトラン、 そしてポリンの アクロバティックショーがはじまるヨ！",
+      "reading": "こぎつねトラン、 そしてポリンの アクロバティックショーがはじまるヨ！"
+    },
+    {
+      "id": "v_tram_pauline_try_again",
+      "level": "LEVEL_TRAM_PAULINE",
+      "kind": "try_again",
+      "display": "大しっぱいだ～！！",
+      "reading": "大しっぱいだ～！！"
+    },
+    {
+      "id": "v_tram_pauline_ok",
+      "level": "LEVEL_TRAM_PAULINE",
+      "kind": "ok",
+      "display": "ちゅうとハンパでした…",
+      "reading": "ちゅうとハンパでした…"
+    },
+    {
+      "id": "v_tram_pauline_superb",
+      "level": "LEVEL_TRAM_PAULINE",
+      "kind": "superb",
+      "display": "コンビネーション バッチシ！！",
+      "reading": "コンビネーション バッチシ！！"
+    },
+    {
+      "id": "v_showtime_desc",
+      "level": "LEVEL_SHOWTIME",
+      "kind": "desc",
+      "display": "ペンギン君たちの ショータイムが はじまるヨ！ わーいわーい！",
+      "reading": "ペンギン君たちの ショータイムが はじまるヨ！ わーいわーい！"
+    },
+    {
+      "id": "v_showtime_try_again",
+      "level": "LEVEL_SHOWTIME",
+      "kind": "try_again",
+      "display": "お客さん、 おこってたネ…",
+      "reading": "お客さん、 おこってたネ…"
+    },
+    {
+      "id": "v_showtime_ok",
+      "level": "LEVEL_SHOWTIME",
+      "kind": "ok",
+      "display": "ボクたち こんなもんじゃないはず…",
+      "reading": "ボクたち こんなもんじゃないはず…"
+    },
+    {
+      "id": "v_showtime_superb",
+      "level": "LEVEL_SHOWTIME",
+      "kind": "superb",
+      "display": "やった！！ お客さん 楽しんでくれたー！！",
+      "reading": "やった！！ お客さん 楽しんでくれたー！！"
+    },
+    {
+      "id": "v_space_dance_desc",
+      "level": "LEVEL_SPACE_DANCE",
+      "kind": "desc",
+      "display": "ここは無重力の宇宙。 でも、 おどろうヨ！ レッツスペースダンス！",
+      "reading": "ここは無重力の宇宙。 でも、 おどろうヨ！ レッツスペースダンス！"
+    },
+    {
+      "id": "v_space_dance_try_again",
+      "level": "LEVEL_SPACE_DANCE",
+      "kind": "try_again",
+      "display": "ブ、 ブラックホールだー！！",
+      "reading": "ブ、 ブラックホールだー！！"
+    },
+    {
+      "id": "v_space_dance_ok",
+      "level": "LEVEL_SPACE_DANCE",
+      "kind": "ok",
+      "display": "あの星のように かがやきたいな…",
+      "reading": "あの星のように かがやきたいな…"
+    },
+    {
+      "id": "v_space_dance_superb",
+      "level": "LEVEL_SPACE_DANCE",
+      "kind": "superb",
+      "display": "ボクたちは スペーススーパースター！！",
+      "reading": "ボクたちは スペーススーパースター！！"
+    },
+    {
+      "id": "v_cosmic_dance_desc",
+      "level": "LEVEL_COSMIC_DANCE",
+      "kind": "desc",
+      "display": "宇宙を代表\\する ダンサーたち！ キレた動きに くぎづけです！！",
+      "reading": "宇宙を代表\\する ダンサーたち！ キレた動きに くぎづけです！！"
+    },
+    {
+      "id": "v_cosmic_dance_try_again",
+      "level": "LEVEL_COSMIC_DANCE",
+      "kind": "try_again",
+      "display": "お、おわりだー！！",
+      "reading": "お、おわりだー！！"
+    },
+    {
+      "id": "v_cosmic_dance_ok",
+      "level": "LEVEL_COSMIC_DANCE",
+      "kind": "ok",
+      "display": "あなたたちって こんなものなの？",
+      "reading": "あなたたちって こんなものなの？"
+    },
+    {
+      "id": "v_cosmic_dance_superb",
+      "level": "LEVEL_COSMIC_DANCE",
+      "kind": "superb",
+      "display": "ボクたちは スーパーコスモスターさ！！",
+      "reading": "ボクたちは スーパーコスモスターさ！！"
+    },
+    {
+      "id": "v_rap_men_desc",
+      "level": "LEVEL_RAP_MEN",
+      "kind": "desc",
+      "display": "クールなふたり組が やってきた！ アツいラップで 大コーフンだぜ！",
+      "reading": "クールなふたり組が やってきた！ アツいラップで 大コーフンだぜ！"
+    },
+    {
+      "id": "v_rap_men_try_again",
+      "level": "LEVEL_RAP_MEN",
+      "kind": "try_again",
+      "display": "オレたち、 ダサいやん…",
+      "reading": "オレたち、 ダサいやん…"
+    },
+    {
+      "id": "v_rap_men_ok",
+      "level": "LEVEL_RAP_MEN",
+      "kind": "ok",
+      "display": "チェッ。 なんか 調子わるいわぁ。",
+      "reading": "チェッ。 なんか 調子わるいわぁ。"
+    },
+    {
+      "id": "v_rap_men_superb",
+      "level": "LEVEL_RAP_MEN",
+      "kind": "superb",
+      "display": "これからも よろしく たのんまっせー！！",
+      "reading": "これからも よろしく たのんまっせー！！"
+    },
+    {
+      "id": "v_rap_women_desc",
+      "level": "LEVEL_RAP_WOMEN",
+      "kind": "desc",
+      "display": "あのラップメンに ライバルが登場だ！ キュートなボイスに もう メロメロ！",
+      "reading": "あのラップメンに ライバルが登場だ！ キュートなボイスに もう メロメロ！"
+    },
+    {
+      "id": "v_rap_women_try_again",
+      "level": "LEVEL_RAP_WOMEN",
+      "kind": "try_again",
+      "display": "こんなん ちゃうわぁ…",
+      "reading": "こんなん ちゃうわぁ…"
+    },
+    {
+      "id": "v_rap_women_ok",
+      "level": "LEVEL_RAP_WOMEN",
+      "kind": "ok",
+      "display": "なんか ちょっと イマイチかも…！",
+      "reading": "なんか ちょっと イマイチかも…！"
+    },
+    {
+      "id": "v_rap_women_superb",
+      "level": "LEVEL_RAP_WOMEN",
+      "kind": "superb",
+      "display": "そうそう コレコレ、これやわー！！イェーイ！",
+      "reading": "そうそう コレコレ、これやわー！！イェーイ！"
+    },
+    {
+      "id": "v_quiz_show_desc",
+      "level": "LEVEL_QUIZ_SHOW",
+      "kind": "desc",
+      "display": "司会者の、 「たたいた回数」を 当てるカンタンな クイズです。",
+      "reading": "司会者の、 「たたいた回数」を 当てるカンタンな クイズです。"
+    },
+    {
+      "id": "v_quiz_show_try_again",
+      "level": "LEVEL_QUIZ_SHOW",
+      "kind": "try_again",
+      "display": "ま、 こんなものさ。",
+      "reading": "ま、 こんなものさ。"
+    },
+    {
+      "id": "v_quiz_show_ok",
+      "level": "LEVEL_QUIZ_SHOW",
+      "kind": "ok",
+      "display": "次回に向けて 勉強、勉強…Zzz",
+      "reading": "次回に向けて 勉強、勉強…Zzz"
+    },
+    {
+      "id": "v_quiz_show_superb",
+      "level": "LEVEL_QUIZ_SHOW",
+      "kind": "superb",
+      "display": "世界旅行 もらっちゃった！",
+      "reading": "世界旅行 もらっちゃった！"
+    },
+    {
+      "id": "v_bon_odori_desc",
+      "level": "LEVEL_BON_ODORI",
+      "kind": "desc",
+      "display": "ぼんおどりの うたに あわせて パンッと 手を たたきましょう。",
+      "reading": "ぼんおどりの うたに あわせて パンッと 手を たたきましょう。"
+    },
+    {
+      "id": "v_bon_odori_try_again",
+      "level": "LEVEL_BON_ODORI",
+      "kind": "try_again",
+      "display": "さむいわ…",
+      "reading": "さむいわ…"
+    },
+    {
+      "id": "v_bon_odori_ok",
+      "level": "LEVEL_BON_ODORI",
+      "kind": "ok",
+      "display": "せんこう花火って、せつないね。",
+      "reading": "せんこう花火って、せつないね。"
+    },
+    {
+      "id": "v_bon_odori_superb",
+      "level": "LEVEL_BON_ODORI",
+      "kind": "superb",
+      "display": "あー、楽しかった！",
+      "reading": "あー、楽しかった！"
+    },
+    {
+      "id": "v_bon_dance_desc",
+      "level": "LEVEL_BON_DANCE",
+      "kind": "desc",
+      "display": "これが いまどきの ぼんおどり！ ノリノリだヨ！ イェーイ！",
+      "reading": "これが いまどきの ぼんおどり！ ノリノリだヨ！ イェーイ！"
+    },
+    {
+      "id": "v_bon_dance_try_again",
+      "level": "LEVEL_BON_DANCE",
+      "kind": "try_again",
+      "display": "もういや…",
+      "reading": "もういや…"
+    },
+    {
+      "id": "v_bon_dance_ok",
+      "level": "LEVEL_BON_DANCE",
+      "kind": "ok",
+      "display": "うーん、雨がふってきちゃった。",
+      "reading": "うーん、雨がふってきちゃった。"
+    },
+    {
+      "id": "v_bon_dance_superb",
+      "level": "LEVEL_BON_DANCE",
+      "kind": "superb",
+      "display": "ボンダンスって すごく楽しいよネー！",
+      "reading": "ボンダンスって すごく楽しいよネー！"
+    },
+    {
+      "id": "v_remix_1_desc",
+      "level": "LEVEL_REMIX_1",
+      "kind": "desc",
+      "display": "キミの実力を 試してみてみる？ これまでの経験が モノを言うヨ～！",
+      "reading": "キミの実力を 試してみてみる？ これまでの経験が モノを言うヨ～！"
+    },
+    {
+      "id": "v_remix_1_try_again",
+      "level": "LEVEL_REMIX_1",
+      "kind": "try_again",
+      "display": "今回のデキ ： 猫のおやつクラス",
+      "reading": "今回のデキ ： 猫のおやつクラス"
+    },
+    {
+      "id": "v_remix_1_ok",
+      "level": "LEVEL_REMIX_1",
+      "kind": "ok",
+      "display": "今回のデキ ： 朝食クラス",
+      "reading": "今回のデキ ： 朝食クラス"
+    },
+    {
+      "id": "v_remix_1_superb",
+      "level": "LEVEL_REMIX_1",
+      "kind": "superb",
+      "display": "今回のデキ ： なんと、 ディナークラス！！",
+      "reading": "今回のデキ ： なんと、 ディナークラス！！"
+    },
+    {
+      "id": "v_remix_2_desc",
+      "level": "LEVEL_REMIX_2",
+      "kind": "desc",
+      "display": "キミの実力を 試してみてみる？ これまでの経験が モノを言うヨ～！",
+      "reading": "キミの実力を 試してみてみる？ これまでの経験が モノを言うヨ～！",
+      "reuse": "v_remix_1_desc"
+    },
+    {
+      "id": "v_remix_2_try_again",
+      "level": "LEVEL_REMIX_2",
+      "kind": "try_again",
+      "display": "今回の熱気 ： ひとりで練習レベル",
+      "reading": "今回の熱気 ： ひとりで練習レベル"
+    },
+    {
+      "id": "v_remix_2_ok",
+      "level": "LEVEL_REMIX_2",
+      "kind": "ok",
+      "display": "今回の熱気 ： 楽しくキャッチボールレベル",
+      "reading": "今回の熱気 ： 楽しくキャッチボールレベル"
+    },
+    {
+      "id": "v_remix_2_superb",
+      "level": "LEVEL_REMIX_2",
+      "kind": "superb",
+      "display": "今回の熱気 ： すごい大会レベル！！",
+      "reading": "今回の熱気 ： すごい大会レベル！！"
+    },
+    {
+      "id": "v_remix_3_desc",
+      "level": "LEVEL_REMIX_3",
+      "kind": "desc",
+      "display": "キミの実力を 試してみてみる？ これまでの経験が モノを言うヨ～！",
+      "reading": "キミの実力を 試してみてみる？ これまでの経験が モノを言うヨ～！",
+      "reuse": "v_remix_1_desc"
+    },
+    {
+      "id": "v_remix_3_try_again",
+      "level": "LEVEL_REMIX_3",
+      "kind": "try_again",
+      "display": "今回のラブ ： ブロークンハートかも…",
+      "reading": "今回のラブ ： ブロークンハートかも…"
+    },
+    {
+      "id": "v_remix_3_ok",
+      "level": "LEVEL_REMIX_3",
+      "kind": "ok",
+      "display": "今回のラブ ： とってもフレンドリーな感じ♪",
+      "reading": "今回のラブ ： とってもフレンドリーな感じ♪"
+    },
+    {
+      "id": "v_remix_3_superb",
+      "level": "LEVEL_REMIX_3",
+      "kind": "superb",
+      "display": "今回のラブ ： ラブラブでーす！！",
+      "reading": "今回のラブ ： ラブラブでーす！！"
+    },
+    {
+      "id": "v_remix_4_desc",
+      "level": "LEVEL_REMIX_4",
+      "kind": "desc",
+      "display": "キミの実力を 試してみてみる？ これまでの経験が モノを言うヨ～！",
+      "reading": "キミの実力を 試してみてみる？ これまでの経験が モノを言うヨ～！",
+      "reuse": "v_remix_1_desc"
+    },
+    {
+      "id": "v_remix_4_try_again",
+      "level": "LEVEL_REMIX_4",
+      "kind": "try_again",
+      "display": "今回の天気 ： 雨",
+      "reading": "今回の天気 ： 雨"
+    },
+    {
+      "id": "v_remix_4_ok",
+      "level": "LEVEL_REMIX_4",
+      "kind": "ok",
+      "display": "今回の天気 ： くもり",
+      "reading": "今回の天気 ： くもり"
+    },
+    {
+      "id": "v_remix_4_superb",
+      "level": "LEVEL_REMIX_4",
+      "kind": "superb",
+      "display": "今回の天気 ： ハッピーな晴れ！！",
+      "reading": "今回の天気 ： ハッピーな晴れ！！"
+    },
+    {
+      "id": "v_remix_5_desc",
+      "level": "LEVEL_REMIX_5",
+      "kind": "desc",
+      "display": "キミの実力を 試してみてみる？ これまでの経験が モノを言うヨ～！",
+      "reading": "キミの実力を 試してみてみる？ これまでの経験が モノを言うヨ～！",
+      "reuse": "v_remix_1_desc"
+    },
+    {
+      "id": "v_remix_5_try_again",
+      "level": "LEVEL_REMIX_5",
+      "kind": "try_again",
+      "display": "今回のふたり ： ジャマされてしまった！",
+      "reading": "今回のふたり ： ジャマされてしまった！"
+    },
+    {
+      "id": "v_remix_5_ok",
+      "level": "LEVEL_REMIX_5",
+      "kind": "ok",
+      "display": "今回のふたり ： このさき、チョット不安かも…",
+      "reading": "今回のふたり ： このさき、チョット不安かも…"
+    },
+    {
+      "id": "v_remix_5_superb",
+      "level": "LEVEL_REMIX_5",
+      "kind": "superb",
+      "display": "今回のふたり ： 幸せになりました♪",
+      "reading": "今回のふたり ： 幸せになりました♪"
+    },
+    {
+      "id": "v_remix_6_desc",
+      "level": "LEVEL_REMIX_6",
+      "kind": "desc",
+      "display": "キミの実力を 試してみてみる？ これまでの経験が モノを言うヨ～！",
+      "reading": "キミの実力を 試してみてみる？ これまでの経験が モノを言うヨ～！",
+      "reuse": "v_remix_1_desc"
+    },
+    {
+      "id": "v_remix_6_try_again",
+      "level": "LEVEL_REMIX_6",
+      "kind": "try_again",
+      "display": "今回の内容 ： ややさみしいカンジ",
+      "reading": "今回の内容 ： ややさみしいカンジ"
+    },
+    {
+      "id": "v_remix_6_ok",
+      "level": "LEVEL_REMIX_6",
+      "kind": "ok",
+      "display": "今回の内容 ： 意外なカンジ",
+      "reading": "今回の内容 ： 意外なカンジ"
+    },
+    {
+      "id": "v_remix_6_superb",
+      "level": "LEVEL_REMIX_6",
+      "kind": "superb",
+      "display": "今回の内容 ： アンビリーバボーなカンジ！！",
+      "reading": "今回の内容 ： アンビリーバボーなカンジ！！"
+    },
+    {
+      "id": "v_remix_7_desc",
+      "level": "LEVEL_REMIX_7",
+      "kind": "desc",
+      "display": "キミの実力を 試してみてみる？ これまでの経験が モノを言うヨ～！",
+      "reading": "キミの実力を 試してみてみる？ これまでの経験が モノを言うヨ～！",
+      "reuse": "v_remix_1_desc"
+    },
+    {
+      "id": "v_remix_7_try_again",
+      "level": "LEVEL_REMIX_7",
+      "kind": "try_again",
+      "display": "今回のきょうりゅう ： いじわる",
+      "reading": "今回のきょうりゅう ： いじわる"
+    },
+    {
+      "id": "v_remix_7_ok",
+      "level": "LEVEL_REMIX_7",
+      "kind": "ok",
+      "display": "今回のきょうりゅう ： ほのぼの",
+      "reading": "今回のきょうりゅう ： ほのぼの"
+    },
+    {
+      "id": "v_remix_7_superb",
+      "level": "LEVEL_REMIX_7",
+      "kind": "superb",
+      "display": "今回のきょうりゅう ： 楽しすぎ～！！",
+      "reading": "今回のきょうりゅう ： 楽しすぎ～！！"
+    },
+    {
+      "id": "v_remix_8_desc",
+      "level": "LEVEL_REMIX_8",
+      "kind": "desc",
+      "display": "キミの実力を 試してみてみる？ これまでの経験が モノを言うヨ～！",
+      "reading": "キミの実力を 試してみてみる？ これまでの経験が モノを言うヨ～！",
+      "reuse": "v_remix_1_desc"
+    },
+    {
+      "id": "v_remix_8_try_again",
+      "level": "LEVEL_REMIX_8",
+      "kind": "try_again",
+      "display": "今回のドライブ ： んもぅ…",
+      "reading": "今回のドライブ ： んもぅ…"
+    },
+    {
+      "id": "v_remix_8_ok",
+      "level": "LEVEL_REMIX_8",
+      "kind": "ok",
+      "display": "今回のドライブ ： まだまだかかるなぁ",
+      "reading": "今回のドライブ ： まだまだかかるなぁ"
+    },
+    {
+      "id": "v_remix_8_superb",
+      "level": "LEVEL_REMIX_8",
+      "kind": "superb",
+      "display": "今回のドライブ ： とっても爽快！！",
+      "reading": "今回のドライブ ： とっても爽快！！"
+    },
+    {
+      "id": "v_cafe_desc",
+      "level": "LEVEL_CAFE",
+      "kind": "desc",
+      "display": "最近の調子 どう？ なにか気になれば ここで相談を してみよう。",
+      "reading": "最近の調子 どう？ なにか気になれば ここで相談を してみよう。"
+    },
+    {
+      "id": "v_rhythm_toys_desc",
+      "level": "LEVEL_RHYTHM_TOYS",
+      "kind": "desc",
+      "display": "メダルを あつめて 音のでるおもちゃで あそんでみてネ！ いくつかあるヨ。",
+      "reading": "メダルを あつめて 音のでるおもちゃで あそんでみてネ！ いくつかあるヨ。"
+    },
+    {
+      "id": "v_endless_games_desc",
+      "level": "LEVEL_ENDLESS_GAMES",
+      "kind": "desc",
+      "display": "メダルを あつめて とくべつなゲームに 挑戦してみてネ！ いくつかあるヨ。",
+      "reading": "メダルを あつめて とくべつなゲームに 挑戦してみてネ！ いくつかあるヨ。"
+    },
+    {
+      "id": "v_drum_lessons_desc",
+      "level": "LEVEL_DRUM_LESSONS",
+      "kind": "desc",
+      "display": "メダルを あつめて ドラムのレッスンを うけてみよう。 上手になってネ！",
+      "reading": "メダルを あつめて ドラムのレッスンを うけてみよう。 上手になってネ！"
+    },
+    {
+      "id": "v_staff_credit_desc",
+      "level": "LEVEL_STAFF_CREDIT",
+      "kind": "desc",
+      "display": "もし よかったら 見てみてネ。 このゲームの スタッフたちです。",
+      "reading": "もし よかったら 見てみてネ。 このゲームの スタッフたちです。"
+    },
+    {
+      "id": "v_live_menu_desc",
+      "level": "LEVEL_LIVE_MENU",
+      "kind": "desc",
+      "display": "ライブに出演だ！ キミのリズム感は よいと思うから どうぞお気楽に～",
+      "reading": "ライブに出演だ！ キミのリズム感は よいと思うから どうぞお気楽に～"
+    },
+    {
+      "id": "v_live_menu_try_again",
+      "level": "LEVEL_LIVE_MENU",
+      "kind": "try_again",
+      "display": "おばちゃん「またつぎ、がんばりなよ！」",
+      "reading": "おばちゃん「またつぎ、がんばりなよ！」"
+    },
+    {
+      "id": "v_live_menu_ok",
+      "level": "LEVEL_LIVE_MENU",
+      "kind": "ok",
+      "display": "オーナー「キミ、なかなか スジあるヨ」",
+      "reading": "オーナー「キミ、なかなか スジあるヨ」"
+    },
+    {
+      "id": "v_live_menu_superb",
+      "level": "LEVEL_LIVE_MENU",
+      "kind": "superb",
+      "display": "プロデューサー「うちで、ガンバってみない？」",
+      "reading": "プロデューサー「うちで、ガンバってみない？」"
+    },
+    {
+      "id": "v_karate_man_extra_desc",
+      "level": "LEVEL_KARATE_MAN_EXTRA",
+      "kind": "desc",
+      "display": "とんでくるモノを Aボタンでパンチ！ でも、スピードが 速くなってるヨ。",
+      "reading": "とんでくるモノを Aボタンでパンチ！ でも、スピードが 速くなってるヨ。"
+    },
+    {
+      "id": "v_karate_man_extra_try_again",
+      "level": "LEVEL_KARATE_MAN_EXTRA",
+      "kind": "try_again",
+      "display": "大会当日はイマイチでした。",
+      "reading": "大会当日はイマイチでした。"
+    },
+    {
+      "id": "v_karate_man_extra_ok",
+      "level": "LEVEL_KARATE_MAN_EXTRA",
+      "kind": "ok",
+      "display": "大会当日、わリといいカンジでした！",
+      "reading": "大会当日、わリといいカンジでした！"
+    },
+    {
+      "id": "v_karate_man_extra_superb",
+      "level": "LEVEL_KARATE_MAN_EXTRA",
+      "kind": "superb",
+      "display": "あの大会で優勝しちゃった！！",
+      "reading": "あの大会で優勝しちゃった！！"
+    },
+    {
+      "id": "v_rhythm_tweezers_extra_desc",
+      "level": "LEVEL_RHYTHM_TWEEZERS_EXTRA",
+      "kind": "desc",
+      "display": "すごい速さで生える うっとうしい「毛」！ ぬいちゃえ、 ぬいちゃえ！",
+      "reading": "すごい速さで生える うっとうしい「毛」！ ぬいちゃえ、 ぬいちゃえ！"
+    },
+    {
+      "id": "v_rhythm_tweezers_extra_try_again",
+      "level": "LEVEL_RHYTHM_TWEEZERS_EXTRA",
+      "kind": "try_again",
+      "display": "毛が速すぎるんだよなぁ・・・",
+      "reading": "毛が速すぎるんだよなぁ・・・"
+    },
+    {
+      "id": "v_rhythm_tweezers_extra_ok",
+      "level": "LEVEL_RHYTHM_TWEEZERS_EXTRA",
+      "kind": "ok",
+      "display": "なかなか手ごわい毛だったなぁ",
+      "reading": "なかなか手ごわい毛だったなぁ"
+    },
+    {
+      "id": "v_rhythm_tweezers_extra_superb",
+      "level": "LEVEL_RHYTHM_TWEEZERS_EXTRA",
+      "kind": "superb",
+      "display": "うーん、スッキリ！花でも見るか！",
+      "reading": "うーん、スッキリ！花でも見るか！"
+    },
+    {
+      "id": "v_marching_orders_extra_desc",
+      "level": "LEVEL_MARCHING_ORDERS_EXTRA",
+      "kind": "desc",
+      "display": "行進をするのだ。 今回はすばやい 判断が必要だ！ がんばりたまえ。",
+      "reading": "行進をするのだ。 今回はすばやい 判断が必要だ！ がんばりたまえ。"
+    },
+    {
+      "id": "v_marching_orders_extra_try_again",
+      "level": "LEVEL_MARCHING_ORDERS_EXTRA",
+      "kind": "try_again",
+      "display": "たいきゃく！たいきゃくでーす！！",
+      "reading": "たいきゃく！たいきゃくでーす！！"
+    },
+    {
+      "id": "v_marching_orders_extra_ok",
+      "level": "LEVEL_MARCHING_ORDERS_EXTRA",
+      "kind": "ok",
+      "display": "あっ、まいごちゃん 発見で一す！",
+      "reading": "あっ、まいごちゃん 発見で一す！"
+    },
+    {
+      "id": "v_marching_orders_extra_superb",
+      "level": "LEVEL_MARCHING_ORDERS_EXTRA",
+      "kind": "superb",
+      "display": "まいごちゃんを助けたヨ！やった！！",
+      "reading": "まいごちゃんを助けたヨ！やった！！"
+    },
+    {
+      "id": "v_spaceball_extra_desc",
+      "level": "LEVEL_SPACEBALL_EXTRA",
+      "kind": "desc",
+      "display": "ズームをきにするな！ 心でボールを打て！ 視覚に頼るな！ スピードに負けるな～！",
+      "reading": "ズームをきにするな！ 心でボールを打て！ 視覚に頼るな！ スピードに負けるな～！"
+    },
+    {
+      "id": "v_spaceball_extra_try_again",
+      "level": "LEVEL_SPACEBALL_EXTRA",
+      "kind": "try_again",
+      "display": "うわっ、ダメだ～！",
+      "reading": "うわっ、ダメだ～！"
+    },
+    {
+      "id": "v_spaceball_extra_ok",
+      "level": "LEVEL_SPACEBALL_EXTRA",
+      "kind": "ok",
+      "display": "えい。",
+      "reading": "えい。"
+    },
+    {
+      "id": "v_spaceball_extra_superb",
+      "level": "LEVEL_SPACEBALL_EXTRA",
+      "kind": "superb",
+      "display": "やりましたー！！",
+      "reading": "やりましたー！！"
+    },
+    {
+      "id": "v_clappy_trio_extra_desc",
+      "level": "LEVEL_CLAPPY_TRIO_EXTRA",
+      "kind": "desc",
+      "display": "順番に拍手をするヨ！ あなたは３番目。 速くなってるから 気を付けてネ！",
+      "reading": "順番に拍手をするヨ！ あなたは３番目。 速くなってるから 気を付けてネ！"
+    },
+    {
+      "id": "v_clappy_trio_extra_try_again",
+      "level": "LEVEL_CLAPPY_TRIO_EXTRA",
+      "kind": "try_again",
+      "display": "おいてかないで～っ！",
+      "reading": "おいてかないで～っ！"
+    },
+    {
+      "id": "v_clappy_trio_extra_ok",
+      "level": "LEVEL_CLAPPY_TRIO_EXTRA",
+      "kind": "ok",
+      "display": "楽しいスペースクルージング。",
+      "reading": "楽しいスペースクルージング。"
+    },
+    {
+      "id": "v_clappy_trio_extra_superb",
+      "level": "LEVEL_CLAPPY_TRIO_EXTRA",
+      "kind": "superb",
+      "display": "未知の星に１番のり！偉業！！",
+      "reading": "未知の星に１番のり！偉業！！"
+    },
+    {
+      "id": "v_remix_1_extra_desc",
+      "level": "LEVEL_REMIX_1_EXTRA",
+      "kind": "desc",
+      "display": "ついに最後の リミックスだ！ これまでの経験が モノを言うヨ～！",
+      "reading": "ついに最後の リミックスだ！ これまでの経験が モノを言うヨ～！"
+    },
+    {
+      "id": "v_remix_1_extra_try_again",
+      "level": "LEVEL_REMIX_1_EXTRA",
+      "kind": "try_again",
+      "display": "まだまだ、これからだネ。",
+      "reading": "まだまだ、これからだネ。"
+    },
+    {
+      "id": "v_remix_1_extra_ok",
+      "level": "LEVEL_REMIX_1_EXTRA",
+      "kind": "ok",
+      "display": "ふつうでした～。ピヨピヨ。",
+      "reading": "ふつうでした～。ピヨピヨ。"
+    },
+    {
+      "id": "v_remix_1_extra_superb",
+      "level": "LEVEL_REMIX_1_EXTRA",
+      "kind": "superb",
+      "display": "りっぱに成長したネ！リリしい！！",
+      "reading": "りっぱに成長したネ！リリしい！！"
+    }
+  ]
+}

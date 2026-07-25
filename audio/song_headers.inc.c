@@ -9205,10 +9205,10 @@ struct SongHeader s_campaign_cursor_seqData = {
 extern const u8 s_v_karate_man_mid[];
 struct SongHeader s_v_karate_man_seqData = {
     /* MIDI Sequence */ s_v_karate_man_mid,
-    /* Sound Player  */ SFX_PLAYER_2,
-    /* Bank Number   */ INST_BANK_61,
+    /* Sound Player  */ SFX_PLAYER_4,
+    /* Bank Number   */ INST_BANK_TTS,
     /* Volume        */ 127,
-    /* Priority      */ 90,
+    /* Priority      */ 127,
     /* unk8          */ 0x40,
     /* Song Title    */ s_v_karate_man_seqName,
     /* Song Number   */ 1945
@@ -9217,11 +9217,3467 @@ struct SongHeader s_v_karate_man_seqData = {
 extern const u8 s_v_remix_1_mid[];
 struct SongHeader s_v_remix_1_seqData = {
     /* MIDI Sequence */ s_v_remix_1_mid,
-    /* Sound Player  */ SFX_PLAYER_2,
-    /* Bank Number   */ INST_BANK_61,
+    /* Sound Player  */ SFX_PLAYER_4,
+    /* Bank Number   */ INST_BANK_TTS,
     /* Volume        */ 127,
-    /* Priority      */ 90,
+    /* Priority      */ 127,
     /* unk8          */ 0x40,
     /* Song Title    */ s_v_remix_1_seqName,
     /* Song Number   */ 1946
+};
+
+extern const u8 s_v_karate_man_2_mid[];
+struct SongHeader s_v_karate_man_2_seqData = {
+    /* MIDI Sequence */ s_v_karate_man_2_mid,
+    /* Sound Player  */ SFX_PLAYER_4,
+    /* Bank Number   */ INST_BANK_TTS,
+    /* Volume        */ 127,
+    /* Priority      */ 127,
+    /* unk8          */ 0x40,
+    /* Song Title    */ s_v_karate_man_2_seqName,
+    /* Song Number   */ 1947
+};
+
+extern const u8 s_v_clappy_trio_mid[];
+struct SongHeader s_v_clappy_trio_seqData = {
+    /* MIDI Sequence */ s_v_clappy_trio_mid,
+    /* Sound Player  */ SFX_PLAYER_4,
+    /* Bank Number   */ INST_BANK_TTS,
+    /* Volume        */ 127,
+    /* Priority      */ 127,
+    /* unk8          */ 0x40,
+    /* Song Title    */ s_v_clappy_trio_seqName,
+    /* Song Number   */ 1948
+};
+
+extern const u8 s_v_snappy_trio_mid[];
+struct SongHeader s_v_snappy_trio_seqData = {
+    /* MIDI Sequence */ s_v_snappy_trio_mid,
+    /* Sound Player  */ SFX_PLAYER_4,
+    /* Bank Number   */ INST_BANK_TTS,
+    /* Volume        */ 127,
+    /* Priority      */ 127,
+    /* unk8          */ 0x40,
+    /* Song Title    */ s_v_snappy_trio_seqName,
+    /* Song Number   */ 1949
+};
+
+extern const u8 s_v_polyrhythm_mid[];
+struct SongHeader s_v_polyrhythm_seqData = {
+    /* MIDI Sequence */ s_v_polyrhythm_mid,
+    /* Sound Player  */ SFX_PLAYER_4,
+    /* Bank Number   */ INST_BANK_TTS,
+    /* Volume        */ 127,
+    /* Priority      */ 127,
+    /* unk8          */ 0x40,
+    /* Song Title    */ s_v_polyrhythm_seqName,
+    /* Song Number   */ 1950
+};
+
+extern const u8 s_v_polyrhythm_2_mid[];
+struct SongHeader s_v_polyrhythm_2_seqData = {
+    /* MIDI Sequence */ s_v_polyrhythm_2_mid,
+    /* Sound Player  */ SFX_PLAYER_4,
+    /* Bank Number   */ INST_BANK_TTS,
+    /* Volume        */ 127,
+    /* Priority      */ 127,
+    /* unk8          */ 0x40,
+    /* Song Title    */ s_v_polyrhythm_2_seqName,
+    /* Song Number   */ 1951
+};
+
+extern const u8 s_v_night_walk_mid[];
+struct SongHeader s_v_night_walk_seqData = {
+    /* MIDI Sequence */ s_v_night_walk_mid,
+    /* Sound Player  */ SFX_PLAYER_4,
+    /* Bank Number   */ INST_BANK_TTS,
+    /* Volume        */ 127,
+    /* Priority      */ 127,
+    /* unk8          */ 0x40,
+    /* Song Title    */ s_v_night_walk_seqName,
+    /* Song Number   */ 1952
+};
+
+extern const u8 s_v_night_walk_2_mid[];
+struct SongHeader s_v_night_walk_2_seqData = {
+    /* MIDI Sequence */ s_v_night_walk_2_mid,
+    /* Sound Player  */ SFX_PLAYER_4,
+    /* Bank Number   */ INST_BANK_TTS,
+    /* Volume        */ 127,
+    /* Priority      */ 127,
+    /* unk8          */ 0x40,
+    /* Song Title    */ s_v_night_walk_2_seqName,
+    /* Song Number   */ 1953
+};
+
+extern const u8 s_v_rhythm_tweezers_mid[];
+struct SongHeader s_v_rhythm_tweezers_seqData = {
+    /* MIDI Sequence */ s_v_rhythm_tweezers_mid,
+    /* Sound Player  */ SFX_PLAYER_4,
+    /* Bank Number   */ INST_BANK_TTS,
+    /* Volume        */ 127,
+    /* Priority      */ 127,
+    /* unk8          */ 0x40,
+    /* Song Title    */ s_v_rhythm_tweezers_seqName,
+    /* Song Number   */ 1954
+};
+
+extern const u8 s_v_rhythm_tweezers_2_mid[];
+struct SongHeader s_v_rhythm_tweezers_2_seqData = {
+    /* MIDI Sequence */ s_v_rhythm_tweezers_2_mid,
+    /* Sound Player  */ SFX_PLAYER_4,
+    /* Bank Number   */ INST_BANK_TTS,
+    /* Volume        */ 127,
+    /* Priority      */ 127,
+    /* unk8          */ 0x40,
+    /* Song Title    */ s_v_rhythm_tweezers_2_seqName,
+    /* Song Number   */ 1955
+};
+
+extern const u8 s_v_sick_beats_mid[];
+struct SongHeader s_v_sick_beats_seqData = {
+    /* MIDI Sequence */ s_v_sick_beats_mid,
+    /* Sound Player  */ SFX_PLAYER_4,
+    /* Bank Number   */ INST_BANK_TTS,
+    /* Volume        */ 127,
+    /* Priority      */ 127,
+    /* unk8          */ 0x40,
+    /* Song Title    */ s_v_sick_beats_seqName,
+    /* Song Number   */ 1956
+};
+
+extern const u8 s_v_bouncy_road_mid[];
+struct SongHeader s_v_bouncy_road_seqData = {
+    /* MIDI Sequence */ s_v_bouncy_road_mid,
+    /* Sound Player  */ SFX_PLAYER_4,
+    /* Bank Number   */ INST_BANK_TTS,
+    /* Volume        */ 127,
+    /* Priority      */ 127,
+    /* unk8          */ 0x40,
+    /* Song Title    */ s_v_bouncy_road_seqName,
+    /* Song Number   */ 1957
+};
+
+extern const u8 s_v_bouncy_road_2_mid[];
+struct SongHeader s_v_bouncy_road_2_seqData = {
+    /* MIDI Sequence */ s_v_bouncy_road_2_mid,
+    /* Sound Player  */ SFX_PLAYER_4,
+    /* Bank Number   */ INST_BANK_TTS,
+    /* Volume        */ 127,
+    /* Priority      */ 127,
+    /* unk8          */ 0x40,
+    /* Song Title    */ s_v_bouncy_road_2_seqName,
+    /* Song Number   */ 1958
+};
+
+extern const u8 s_v_ninja_bodyguard_mid[];
+struct SongHeader s_v_ninja_bodyguard_seqData = {
+    /* MIDI Sequence */ s_v_ninja_bodyguard_mid,
+    /* Sound Player  */ SFX_PLAYER_4,
+    /* Bank Number   */ INST_BANK_TTS,
+    /* Volume        */ 127,
+    /* Priority      */ 127,
+    /* unk8          */ 0x40,
+    /* Song Title    */ s_v_ninja_bodyguard_seqName,
+    /* Song Number   */ 1959
+};
+
+extern const u8 s_v_ninja_reincarnate_mid[];
+struct SongHeader s_v_ninja_reincarnate_seqData = {
+    /* MIDI Sequence */ s_v_ninja_reincarnate_mid,
+    /* Sound Player  */ SFX_PLAYER_4,
+    /* Bank Number   */ INST_BANK_TTS,
+    /* Volume        */ 127,
+    /* Priority      */ 127,
+    /* unk8          */ 0x40,
+    /* Song Title    */ s_v_ninja_reincarnate_seqName,
+    /* Song Number   */ 1960
+};
+
+extern const u8 s_v_sneaky_spirits_mid[];
+struct SongHeader s_v_sneaky_spirits_seqData = {
+    /* MIDI Sequence */ s_v_sneaky_spirits_mid,
+    /* Sound Player  */ SFX_PLAYER_4,
+    /* Bank Number   */ INST_BANK_TTS,
+    /* Volume        */ 127,
+    /* Priority      */ 127,
+    /* unk8          */ 0x40,
+    /* Song Title    */ s_v_sneaky_spirits_seqName,
+    /* Song Number   */ 1961
+};
+
+extern const u8 s_v_sneaky_spirits_2_mid[];
+struct SongHeader s_v_sneaky_spirits_2_seqData = {
+    /* MIDI Sequence */ s_v_sneaky_spirits_2_mid,
+    /* Sound Player  */ SFX_PLAYER_4,
+    /* Bank Number   */ INST_BANK_TTS,
+    /* Volume        */ 127,
+    /* Priority      */ 127,
+    /* unk8          */ 0x40,
+    /* Song Title    */ s_v_sneaky_spirits_2_seqName,
+    /* Song Number   */ 1962
+};
+
+extern const u8 s_v_samurai_slice_mid[];
+struct SongHeader s_v_samurai_slice_seqData = {
+    /* MIDI Sequence */ s_v_samurai_slice_mid,
+    /* Sound Player  */ SFX_PLAYER_4,
+    /* Bank Number   */ INST_BANK_TTS,
+    /* Volume        */ 127,
+    /* Priority      */ 127,
+    /* unk8          */ 0x40,
+    /* Song Title    */ s_v_samurai_slice_seqName,
+    /* Song Number   */ 1963
+};
+
+extern const u8 s_v_spaceball_mid[];
+struct SongHeader s_v_spaceball_seqData = {
+    /* MIDI Sequence */ s_v_spaceball_mid,
+    /* Sound Player  */ SFX_PLAYER_4,
+    /* Bank Number   */ INST_BANK_TTS,
+    /* Volume        */ 127,
+    /* Priority      */ 127,
+    /* unk8          */ 0x40,
+    /* Song Title    */ s_v_spaceball_seqName,
+    /* Song Number   */ 1964
+};
+
+extern const u8 s_v_spaceball_2_mid[];
+struct SongHeader s_v_spaceball_2_seqData = {
+    /* MIDI Sequence */ s_v_spaceball_2_mid,
+    /* Sound Player  */ SFX_PLAYER_4,
+    /* Bank Number   */ INST_BANK_TTS,
+    /* Volume        */ 127,
+    /* Priority      */ 127,
+    /* unk8          */ 0x40,
+    /* Song Title    */ s_v_spaceball_2_seqName,
+    /* Song Number   */ 1965
+};
+
+extern const u8 s_v_tap_trial_mid[];
+struct SongHeader s_v_tap_trial_seqData = {
+    /* MIDI Sequence */ s_v_tap_trial_mid,
+    /* Sound Player  */ SFX_PLAYER_4,
+    /* Bank Number   */ INST_BANK_TTS,
+    /* Volume        */ 127,
+    /* Priority      */ 127,
+    /* unk8          */ 0x40,
+    /* Song Title    */ s_v_tap_trial_seqName,
+    /* Song Number   */ 1966
+};
+
+extern const u8 s_v_tap_trial_2_mid[];
+struct SongHeader s_v_tap_trial_2_seqData = {
+    /* MIDI Sequence */ s_v_tap_trial_2_mid,
+    /* Sound Player  */ SFX_PLAYER_4,
+    /* Bank Number   */ INST_BANK_TTS,
+    /* Volume        */ 127,
+    /* Priority      */ 127,
+    /* unk8          */ 0x40,
+    /* Song Title    */ s_v_tap_trial_2_seqName,
+    /* Song Number   */ 1967
+};
+
+extern const u8 s_v_marching_orders_mid[];
+struct SongHeader s_v_marching_orders_seqData = {
+    /* MIDI Sequence */ s_v_marching_orders_mid,
+    /* Sound Player  */ SFX_PLAYER_4,
+    /* Bank Number   */ INST_BANK_TTS,
+    /* Volume        */ 127,
+    /* Priority      */ 127,
+    /* unk8          */ 0x40,
+    /* Song Title    */ s_v_marching_orders_seqName,
+    /* Song Number   */ 1968
+};
+
+extern const u8 s_v_marching_orders_2_mid[];
+struct SongHeader s_v_marching_orders_2_seqData = {
+    /* MIDI Sequence */ s_v_marching_orders_2_mid,
+    /* Sound Player  */ SFX_PLAYER_4,
+    /* Bank Number   */ INST_BANK_TTS,
+    /* Volume        */ 127,
+    /* Priority      */ 127,
+    /* unk8          */ 0x40,
+    /* Song Title    */ s_v_marching_orders_2_seqName,
+    /* Song Number   */ 1969
+};
+
+extern const u8 s_v_wizards_waltz_mid[];
+struct SongHeader s_v_wizards_waltz_seqData = {
+    /* MIDI Sequence */ s_v_wizards_waltz_mid,
+    /* Sound Player  */ SFX_PLAYER_4,
+    /* Bank Number   */ INST_BANK_TTS,
+    /* Volume        */ 127,
+    /* Priority      */ 127,
+    /* unk8          */ 0x40,
+    /* Song Title    */ s_v_wizards_waltz_seqName,
+    /* Song Number   */ 1970
+};
+
+extern const u8 s_v_bunny_hop_mid[];
+struct SongHeader s_v_bunny_hop_seqData = {
+    /* MIDI Sequence */ s_v_bunny_hop_mid,
+    /* Sound Player  */ SFX_PLAYER_4,
+    /* Bank Number   */ INST_BANK_TTS,
+    /* Volume        */ 127,
+    /* Priority      */ 127,
+    /* unk8          */ 0x40,
+    /* Song Title    */ s_v_bunny_hop_seqName,
+    /* Song Number   */ 1971
+};
+
+extern const u8 s_v_fireworks_mid[];
+struct SongHeader s_v_fireworks_seqData = {
+    /* MIDI Sequence */ s_v_fireworks_mid,
+    /* Sound Player  */ SFX_PLAYER_4,
+    /* Bank Number   */ INST_BANK_TTS,
+    /* Volume        */ 127,
+    /* Priority      */ 127,
+    /* unk8          */ 0x40,
+    /* Song Title    */ s_v_fireworks_seqName,
+    /* Song Number   */ 1972
+};
+
+extern const u8 s_v_power_calligraphy_mid[];
+struct SongHeader s_v_power_calligraphy_seqData = {
+    /* MIDI Sequence */ s_v_power_calligraphy_mid,
+    /* Sound Player  */ SFX_PLAYER_4,
+    /* Bank Number   */ INST_BANK_TTS,
+    /* Volume        */ 127,
+    /* Priority      */ 127,
+    /* unk8          */ 0x40,
+    /* Song Title    */ s_v_power_calligraphy_seqName,
+    /* Song Number   */ 1973
+};
+
+extern const u8 s_v_power_calligraphy_2_mid[];
+struct SongHeader s_v_power_calligraphy_2_seqData = {
+    /* MIDI Sequence */ s_v_power_calligraphy_2_mid,
+    /* Sound Player  */ SFX_PLAYER_4,
+    /* Bank Number   */ INST_BANK_TTS,
+    /* Volume        */ 127,
+    /* Priority      */ 127,
+    /* unk8          */ 0x40,
+    /* Song Title    */ s_v_power_calligraphy_2_seqName,
+    /* Song Number   */ 1974
+};
+
+extern const u8 s_v_toss_boys_mid[];
+struct SongHeader s_v_toss_boys_seqData = {
+    /* MIDI Sequence */ s_v_toss_boys_mid,
+    /* Sound Player  */ SFX_PLAYER_4,
+    /* Bank Number   */ INST_BANK_TTS,
+    /* Volume        */ 127,
+    /* Priority      */ 127,
+    /* unk8          */ 0x40,
+    /* Song Title    */ s_v_toss_boys_seqName,
+    /* Song Number   */ 1975
+};
+
+extern const u8 s_v_toss_boys_2_mid[];
+struct SongHeader s_v_toss_boys_2_seqData = {
+    /* MIDI Sequence */ s_v_toss_boys_2_mid,
+    /* Sound Player  */ SFX_PLAYER_4,
+    /* Bank Number   */ INST_BANK_TTS,
+    /* Volume        */ 127,
+    /* Priority      */ 127,
+    /* unk8          */ 0x40,
+    /* Song Title    */ s_v_toss_boys_2_seqName,
+    /* Song Number   */ 1976
+};
+
+extern const u8 s_v_rat_race_mid[];
+struct SongHeader s_v_rat_race_seqData = {
+    /* MIDI Sequence */ s_v_rat_race_mid,
+    /* Sound Player  */ SFX_PLAYER_4,
+    /* Bank Number   */ INST_BANK_TTS,
+    /* Volume        */ 127,
+    /* Priority      */ 127,
+    /* unk8          */ 0x40,
+    /* Song Title    */ s_v_rat_race_seqName,
+    /* Song Number   */ 1977
+};
+
+extern const u8 s_v_tram_pauline_mid[];
+struct SongHeader s_v_tram_pauline_seqData = {
+    /* MIDI Sequence */ s_v_tram_pauline_mid,
+    /* Sound Player  */ SFX_PLAYER_4,
+    /* Bank Number   */ INST_BANK_TTS,
+    /* Volume        */ 127,
+    /* Priority      */ 127,
+    /* unk8          */ 0x40,
+    /* Song Title    */ s_v_tram_pauline_seqName,
+    /* Song Number   */ 1978
+};
+
+extern const u8 s_v_showtime_mid[];
+struct SongHeader s_v_showtime_seqData = {
+    /* MIDI Sequence */ s_v_showtime_mid,
+    /* Sound Player  */ SFX_PLAYER_4,
+    /* Bank Number   */ INST_BANK_TTS,
+    /* Volume        */ 127,
+    /* Priority      */ 127,
+    /* unk8          */ 0x40,
+    /* Song Title    */ s_v_showtime_seqName,
+    /* Song Number   */ 1979
+};
+
+extern const u8 s_v_space_dance_mid[];
+struct SongHeader s_v_space_dance_seqData = {
+    /* MIDI Sequence */ s_v_space_dance_mid,
+    /* Sound Player  */ SFX_PLAYER_4,
+    /* Bank Number   */ INST_BANK_TTS,
+    /* Volume        */ 127,
+    /* Priority      */ 127,
+    /* unk8          */ 0x40,
+    /* Song Title    */ s_v_space_dance_seqName,
+    /* Song Number   */ 1980
+};
+
+extern const u8 s_v_cosmic_dance_mid[];
+struct SongHeader s_v_cosmic_dance_seqData = {
+    /* MIDI Sequence */ s_v_cosmic_dance_mid,
+    /* Sound Player  */ SFX_PLAYER_4,
+    /* Bank Number   */ INST_BANK_TTS,
+    /* Volume        */ 127,
+    /* Priority      */ 127,
+    /* unk8          */ 0x40,
+    /* Song Title    */ s_v_cosmic_dance_seqName,
+    /* Song Number   */ 1981
+};
+
+extern const u8 s_v_rap_men_mid[];
+struct SongHeader s_v_rap_men_seqData = {
+    /* MIDI Sequence */ s_v_rap_men_mid,
+    /* Sound Player  */ SFX_PLAYER_4,
+    /* Bank Number   */ INST_BANK_TTS,
+    /* Volume        */ 127,
+    /* Priority      */ 127,
+    /* unk8          */ 0x40,
+    /* Song Title    */ s_v_rap_men_seqName,
+    /* Song Number   */ 1982
+};
+
+extern const u8 s_v_rap_women_mid[];
+struct SongHeader s_v_rap_women_seqData = {
+    /* MIDI Sequence */ s_v_rap_women_mid,
+    /* Sound Player  */ SFX_PLAYER_4,
+    /* Bank Number   */ INST_BANK_TTS,
+    /* Volume        */ 127,
+    /* Priority      */ 127,
+    /* unk8          */ 0x40,
+    /* Song Title    */ s_v_rap_women_seqName,
+    /* Song Number   */ 1983
+};
+
+extern const u8 s_v_quiz_show_mid[];
+struct SongHeader s_v_quiz_show_seqData = {
+    /* MIDI Sequence */ s_v_quiz_show_mid,
+    /* Sound Player  */ SFX_PLAYER_4,
+    /* Bank Number   */ INST_BANK_TTS,
+    /* Volume        */ 127,
+    /* Priority      */ 127,
+    /* unk8          */ 0x40,
+    /* Song Title    */ s_v_quiz_show_seqName,
+    /* Song Number   */ 1984
+};
+
+extern const u8 s_v_bon_odori_mid[];
+struct SongHeader s_v_bon_odori_seqData = {
+    /* MIDI Sequence */ s_v_bon_odori_mid,
+    /* Sound Player  */ SFX_PLAYER_4,
+    /* Bank Number   */ INST_BANK_TTS,
+    /* Volume        */ 127,
+    /* Priority      */ 127,
+    /* unk8          */ 0x40,
+    /* Song Title    */ s_v_bon_odori_seqName,
+    /* Song Number   */ 1985
+};
+
+extern const u8 s_v_bon_dance_mid[];
+struct SongHeader s_v_bon_dance_seqData = {
+    /* MIDI Sequence */ s_v_bon_dance_mid,
+    /* Sound Player  */ SFX_PLAYER_4,
+    /* Bank Number   */ INST_BANK_TTS,
+    /* Volume        */ 127,
+    /* Priority      */ 127,
+    /* unk8          */ 0x40,
+    /* Song Title    */ s_v_bon_dance_seqName,
+    /* Song Number   */ 1986
+};
+
+extern const u8 s_v_remix_2_mid[];
+struct SongHeader s_v_remix_2_seqData = {
+    /* MIDI Sequence */ s_v_remix_2_mid,
+    /* Sound Player  */ SFX_PLAYER_4,
+    /* Bank Number   */ INST_BANK_TTS,
+    /* Volume        */ 127,
+    /* Priority      */ 127,
+    /* unk8          */ 0x40,
+    /* Song Title    */ s_v_remix_2_seqName,
+    /* Song Number   */ 1987
+};
+
+extern const u8 s_v_remix_3_mid[];
+struct SongHeader s_v_remix_3_seqData = {
+    /* MIDI Sequence */ s_v_remix_3_mid,
+    /* Sound Player  */ SFX_PLAYER_4,
+    /* Bank Number   */ INST_BANK_TTS,
+    /* Volume        */ 127,
+    /* Priority      */ 127,
+    /* unk8          */ 0x40,
+    /* Song Title    */ s_v_remix_3_seqName,
+    /* Song Number   */ 1988
+};
+
+extern const u8 s_v_remix_4_mid[];
+struct SongHeader s_v_remix_4_seqData = {
+    /* MIDI Sequence */ s_v_remix_4_mid,
+    /* Sound Player  */ SFX_PLAYER_4,
+    /* Bank Number   */ INST_BANK_TTS,
+    /* Volume        */ 127,
+    /* Priority      */ 127,
+    /* unk8          */ 0x40,
+    /* Song Title    */ s_v_remix_4_seqName,
+    /* Song Number   */ 1989
+};
+
+extern const u8 s_v_remix_5_mid[];
+struct SongHeader s_v_remix_5_seqData = {
+    /* MIDI Sequence */ s_v_remix_5_mid,
+    /* Sound Player  */ SFX_PLAYER_4,
+    /* Bank Number   */ INST_BANK_TTS,
+    /* Volume        */ 127,
+    /* Priority      */ 127,
+    /* unk8          */ 0x40,
+    /* Song Title    */ s_v_remix_5_seqName,
+    /* Song Number   */ 1990
+};
+
+extern const u8 s_v_remix_6_mid[];
+struct SongHeader s_v_remix_6_seqData = {
+    /* MIDI Sequence */ s_v_remix_6_mid,
+    /* Sound Player  */ SFX_PLAYER_4,
+    /* Bank Number   */ INST_BANK_TTS,
+    /* Volume        */ 127,
+    /* Priority      */ 127,
+    /* unk8          */ 0x40,
+    /* Song Title    */ s_v_remix_6_seqName,
+    /* Song Number   */ 1991
+};
+
+extern const u8 s_v_remix_7_mid[];
+struct SongHeader s_v_remix_7_seqData = {
+    /* MIDI Sequence */ s_v_remix_7_mid,
+    /* Sound Player  */ SFX_PLAYER_4,
+    /* Bank Number   */ INST_BANK_TTS,
+    /* Volume        */ 127,
+    /* Priority      */ 127,
+    /* unk8          */ 0x40,
+    /* Song Title    */ s_v_remix_7_seqName,
+    /* Song Number   */ 1992
+};
+
+extern const u8 s_v_remix_8_mid[];
+struct SongHeader s_v_remix_8_seqData = {
+    /* MIDI Sequence */ s_v_remix_8_mid,
+    /* Sound Player  */ SFX_PLAYER_4,
+    /* Bank Number   */ INST_BANK_TTS,
+    /* Volume        */ 127,
+    /* Priority      */ 127,
+    /* unk8          */ 0x40,
+    /* Song Title    */ s_v_remix_8_seqName,
+    /* Song Number   */ 1993
+};
+
+extern const u8 s_v_cafe_mid[];
+struct SongHeader s_v_cafe_seqData = {
+    /* MIDI Sequence */ s_v_cafe_mid,
+    /* Sound Player  */ SFX_PLAYER_4,
+    /* Bank Number   */ INST_BANK_TTS,
+    /* Volume        */ 127,
+    /* Priority      */ 127,
+    /* unk8          */ 0x40,
+    /* Song Title    */ s_v_cafe_seqName,
+    /* Song Number   */ 1994
+};
+
+extern const u8 s_v_rhythm_toys_mid[];
+struct SongHeader s_v_rhythm_toys_seqData = {
+    /* MIDI Sequence */ s_v_rhythm_toys_mid,
+    /* Sound Player  */ SFX_PLAYER_4,
+    /* Bank Number   */ INST_BANK_TTS,
+    /* Volume        */ 127,
+    /* Priority      */ 127,
+    /* unk8          */ 0x40,
+    /* Song Title    */ s_v_rhythm_toys_seqName,
+    /* Song Number   */ 1995
+};
+
+extern const u8 s_v_endless_games_mid[];
+struct SongHeader s_v_endless_games_seqData = {
+    /* MIDI Sequence */ s_v_endless_games_mid,
+    /* Sound Player  */ SFX_PLAYER_4,
+    /* Bank Number   */ INST_BANK_TTS,
+    /* Volume        */ 127,
+    /* Priority      */ 127,
+    /* unk8          */ 0x40,
+    /* Song Title    */ s_v_endless_games_seqName,
+    /* Song Number   */ 1996
+};
+
+extern const u8 s_v_drum_lessons_mid[];
+struct SongHeader s_v_drum_lessons_seqData = {
+    /* MIDI Sequence */ s_v_drum_lessons_mid,
+    /* Sound Player  */ SFX_PLAYER_4,
+    /* Bank Number   */ INST_BANK_TTS,
+    /* Volume        */ 127,
+    /* Priority      */ 127,
+    /* unk8          */ 0x40,
+    /* Song Title    */ s_v_drum_lessons_seqName,
+    /* Song Number   */ 1997
+};
+
+extern const u8 s_v_staff_credit_mid[];
+struct SongHeader s_v_staff_credit_seqData = {
+    /* MIDI Sequence */ s_v_staff_credit_mid,
+    /* Sound Player  */ SFX_PLAYER_4,
+    /* Bank Number   */ INST_BANK_TTS,
+    /* Volume        */ 127,
+    /* Priority      */ 127,
+    /* unk8          */ 0x40,
+    /* Song Title    */ s_v_staff_credit_seqName,
+    /* Song Number   */ 1998
+};
+
+extern const u8 s_v_live_menu_mid[];
+struct SongHeader s_v_live_menu_seqData = {
+    /* MIDI Sequence */ s_v_live_menu_mid,
+    /* Sound Player  */ SFX_PLAYER_4,
+    /* Bank Number   */ INST_BANK_TTS,
+    /* Volume        */ 127,
+    /* Priority      */ 127,
+    /* unk8          */ 0x40,
+    /* Song Title    */ s_v_live_menu_seqName,
+    /* Song Number   */ 1999
+};
+
+extern const u8 s_v_karate_man_extra_mid[];
+struct SongHeader s_v_karate_man_extra_seqData = {
+    /* MIDI Sequence */ s_v_karate_man_extra_mid,
+    /* Sound Player  */ SFX_PLAYER_4,
+    /* Bank Number   */ INST_BANK_TTS,
+    /* Volume        */ 127,
+    /* Priority      */ 127,
+    /* unk8          */ 0x40,
+    /* Song Title    */ s_v_karate_man_extra_seqName,
+    /* Song Number   */ 2000
+};
+
+extern const u8 s_v_rhythm_tweezers_extra_mid[];
+struct SongHeader s_v_rhythm_tweezers_extra_seqData = {
+    /* MIDI Sequence */ s_v_rhythm_tweezers_extra_mid,
+    /* Sound Player  */ SFX_PLAYER_4,
+    /* Bank Number   */ INST_BANK_TTS,
+    /* Volume        */ 127,
+    /* Priority      */ 127,
+    /* unk8          */ 0x40,
+    /* Song Title    */ s_v_rhythm_tweezers_extra_seqName,
+    /* Song Number   */ 2001
+};
+
+extern const u8 s_v_marching_orders_extra_mid[];
+struct SongHeader s_v_marching_orders_extra_seqData = {
+    /* MIDI Sequence */ s_v_marching_orders_extra_mid,
+    /* Sound Player  */ SFX_PLAYER_4,
+    /* Bank Number   */ INST_BANK_TTS,
+    /* Volume        */ 127,
+    /* Priority      */ 127,
+    /* unk8          */ 0x40,
+    /* Song Title    */ s_v_marching_orders_extra_seqName,
+    /* Song Number   */ 2002
+};
+
+extern const u8 s_v_spaceball_extra_mid[];
+struct SongHeader s_v_spaceball_extra_seqData = {
+    /* MIDI Sequence */ s_v_spaceball_extra_mid,
+    /* Sound Player  */ SFX_PLAYER_4,
+    /* Bank Number   */ INST_BANK_TTS,
+    /* Volume        */ 127,
+    /* Priority      */ 127,
+    /* unk8          */ 0x40,
+    /* Song Title    */ s_v_spaceball_extra_seqName,
+    /* Song Number   */ 2003
+};
+
+extern const u8 s_v_clappy_trio_extra_mid[];
+struct SongHeader s_v_clappy_trio_extra_seqData = {
+    /* MIDI Sequence */ s_v_clappy_trio_extra_mid,
+    /* Sound Player  */ SFX_PLAYER_4,
+    /* Bank Number   */ INST_BANK_TTS,
+    /* Volume        */ 127,
+    /* Priority      */ 127,
+    /* unk8          */ 0x40,
+    /* Song Title    */ s_v_clappy_trio_extra_seqName,
+    /* Song Number   */ 2004
+};
+
+extern const u8 s_v_remix_1_extra_mid[];
+struct SongHeader s_v_remix_1_extra_seqData = {
+    /* MIDI Sequence */ s_v_remix_1_extra_mid,
+    /* Sound Player  */ SFX_PLAYER_4,
+    /* Bank Number   */ INST_BANK_TTS,
+    /* Volume        */ 127,
+    /* Priority      */ 127,
+    /* unk8          */ 0x40,
+    /* Song Title    */ s_v_remix_1_extra_seqName,
+    /* Song Number   */ 2005
+};
+
+extern const u8 s_v_karate_man_desc_mid[];
+struct SongHeader s_v_karate_man_desc_seqData = {
+    /* MIDI Sequence */ s_v_karate_man_desc_mid,
+    /* Sound Player  */ SFX_PLAYER_6,
+    /* Bank Number   */ INST_BANK_TTS_DESC,
+    /* Volume        */ 127,
+    /* Priority      */ 127,
+    /* unk8          */ 0x40,
+    /* Song Title    */ s_v_karate_man_desc_seqName,
+    /* Song Number   */ 2006
+};
+
+extern const u8 s_v_karate_man_try_again_mid[];
+struct SongHeader s_v_karate_man_try_again_seqData = {
+    /* MIDI Sequence */ s_v_karate_man_try_again_mid,
+    /* Sound Player  */ SFX_PLAYER_4,
+    /* Bank Number   */ INST_BANK_TTS_TRY_AGAIN,
+    /* Volume        */ 127,
+    /* Priority      */ 127,
+    /* unk8          */ 0x40,
+    /* Song Title    */ s_v_karate_man_try_again_seqName,
+    /* Song Number   */ 2007
+};
+
+extern const u8 s_v_karate_man_ok_mid[];
+struct SongHeader s_v_karate_man_ok_seqData = {
+    /* MIDI Sequence */ s_v_karate_man_ok_mid,
+    /* Sound Player  */ SFX_PLAYER_4,
+    /* Bank Number   */ INST_BANK_TTS_OK,
+    /* Volume        */ 127,
+    /* Priority      */ 127,
+    /* unk8          */ 0x40,
+    /* Song Title    */ s_v_karate_man_ok_seqName,
+    /* Song Number   */ 2008
+};
+
+extern const u8 s_v_karate_man_superb_mid[];
+struct SongHeader s_v_karate_man_superb_seqData = {
+    /* MIDI Sequence */ s_v_karate_man_superb_mid,
+    /* Sound Player  */ SFX_PLAYER_4,
+    /* Bank Number   */ INST_BANK_TTS_SUPERB,
+    /* Volume        */ 127,
+    /* Priority      */ 127,
+    /* unk8          */ 0x40,
+    /* Song Title    */ s_v_karate_man_superb_seqName,
+    /* Song Number   */ 2009
+};
+
+extern const u8 s_v_karate_man_2_desc_mid[];
+struct SongHeader s_v_karate_man_2_desc_seqData = {
+    /* MIDI Sequence */ s_v_karate_man_2_desc_mid,
+    /* Sound Player  */ SFX_PLAYER_6,
+    /* Bank Number   */ INST_BANK_TTS_DESC,
+    /* Volume        */ 127,
+    /* Priority      */ 127,
+    /* unk8          */ 0x40,
+    /* Song Title    */ s_v_karate_man_2_desc_seqName,
+    /* Song Number   */ 2010
+};
+
+extern const u8 s_v_karate_man_2_try_again_mid[];
+struct SongHeader s_v_karate_man_2_try_again_seqData = {
+    /* MIDI Sequence */ s_v_karate_man_2_try_again_mid,
+    /* Sound Player  */ SFX_PLAYER_4,
+    /* Bank Number   */ INST_BANK_TTS_TRY_AGAIN,
+    /* Volume        */ 127,
+    /* Priority      */ 127,
+    /* unk8          */ 0x40,
+    /* Song Title    */ s_v_karate_man_2_try_again_seqName,
+    /* Song Number   */ 2011
+};
+
+extern const u8 s_v_karate_man_2_ok_mid[];
+struct SongHeader s_v_karate_man_2_ok_seqData = {
+    /* MIDI Sequence */ s_v_karate_man_2_ok_mid,
+    /* Sound Player  */ SFX_PLAYER_4,
+    /* Bank Number   */ INST_BANK_TTS_OK,
+    /* Volume        */ 127,
+    /* Priority      */ 127,
+    /* unk8          */ 0x40,
+    /* Song Title    */ s_v_karate_man_2_ok_seqName,
+    /* Song Number   */ 2012
+};
+
+extern const u8 s_v_karate_man_2_superb_mid[];
+struct SongHeader s_v_karate_man_2_superb_seqData = {
+    /* MIDI Sequence */ s_v_karate_man_2_superb_mid,
+    /* Sound Player  */ SFX_PLAYER_4,
+    /* Bank Number   */ INST_BANK_TTS_SUPERB,
+    /* Volume        */ 127,
+    /* Priority      */ 127,
+    /* unk8          */ 0x40,
+    /* Song Title    */ s_v_karate_man_2_superb_seqName,
+    /* Song Number   */ 2013
+};
+
+extern const u8 s_v_clappy_trio_desc_mid[];
+struct SongHeader s_v_clappy_trio_desc_seqData = {
+    /* MIDI Sequence */ s_v_clappy_trio_desc_mid,
+    /* Sound Player  */ SFX_PLAYER_6,
+    /* Bank Number   */ INST_BANK_TTS_DESC,
+    /* Volume        */ 127,
+    /* Priority      */ 127,
+    /* unk8          */ 0x40,
+    /* Song Title    */ s_v_clappy_trio_desc_seqName,
+    /* Song Number   */ 2014
+};
+
+extern const u8 s_v_clappy_trio_try_again_mid[];
+struct SongHeader s_v_clappy_trio_try_again_seqData = {
+    /* MIDI Sequence */ s_v_clappy_trio_try_again_mid,
+    /* Sound Player  */ SFX_PLAYER_4,
+    /* Bank Number   */ INST_BANK_TTS_TRY_AGAIN,
+    /* Volume        */ 127,
+    /* Priority      */ 127,
+    /* unk8          */ 0x40,
+    /* Song Title    */ s_v_clappy_trio_try_again_seqName,
+    /* Song Number   */ 2015
+};
+
+extern const u8 s_v_clappy_trio_ok_mid[];
+struct SongHeader s_v_clappy_trio_ok_seqData = {
+    /* MIDI Sequence */ s_v_clappy_trio_ok_mid,
+    /* Sound Player  */ SFX_PLAYER_4,
+    /* Bank Number   */ INST_BANK_TTS_OK,
+    /* Volume        */ 127,
+    /* Priority      */ 127,
+    /* unk8          */ 0x40,
+    /* Song Title    */ s_v_clappy_trio_ok_seqName,
+    /* Song Number   */ 2016
+};
+
+extern const u8 s_v_clappy_trio_superb_mid[];
+struct SongHeader s_v_clappy_trio_superb_seqData = {
+    /* MIDI Sequence */ s_v_clappy_trio_superb_mid,
+    /* Sound Player  */ SFX_PLAYER_4,
+    /* Bank Number   */ INST_BANK_TTS_SUPERB,
+    /* Volume        */ 127,
+    /* Priority      */ 127,
+    /* unk8          */ 0x40,
+    /* Song Title    */ s_v_clappy_trio_superb_seqName,
+    /* Song Number   */ 2017
+};
+
+extern const u8 s_v_snappy_trio_desc_mid[];
+struct SongHeader s_v_snappy_trio_desc_seqData = {
+    /* MIDI Sequence */ s_v_snappy_trio_desc_mid,
+    /* Sound Player  */ SFX_PLAYER_6,
+    /* Bank Number   */ INST_BANK_TTS_DESC,
+    /* Volume        */ 127,
+    /* Priority      */ 127,
+    /* unk8          */ 0x40,
+    /* Song Title    */ s_v_snappy_trio_desc_seqName,
+    /* Song Number   */ 2018
+};
+
+extern const u8 s_v_snappy_trio_try_again_mid[];
+struct SongHeader s_v_snappy_trio_try_again_seqData = {
+    /* MIDI Sequence */ s_v_snappy_trio_try_again_mid,
+    /* Sound Player  */ SFX_PLAYER_4,
+    /* Bank Number   */ INST_BANK_TTS_TRY_AGAIN,
+    /* Volume        */ 127,
+    /* Priority      */ 127,
+    /* unk8          */ 0x40,
+    /* Song Title    */ s_v_snappy_trio_try_again_seqName,
+    /* Song Number   */ 2019
+};
+
+extern const u8 s_v_snappy_trio_ok_mid[];
+struct SongHeader s_v_snappy_trio_ok_seqData = {
+    /* MIDI Sequence */ s_v_snappy_trio_ok_mid,
+    /* Sound Player  */ SFX_PLAYER_4,
+    /* Bank Number   */ INST_BANK_TTS_OK,
+    /* Volume        */ 127,
+    /* Priority      */ 127,
+    /* unk8          */ 0x40,
+    /* Song Title    */ s_v_snappy_trio_ok_seqName,
+    /* Song Number   */ 2020
+};
+
+extern const u8 s_v_snappy_trio_superb_mid[];
+struct SongHeader s_v_snappy_trio_superb_seqData = {
+    /* MIDI Sequence */ s_v_snappy_trio_superb_mid,
+    /* Sound Player  */ SFX_PLAYER_4,
+    /* Bank Number   */ INST_BANK_TTS_SUPERB,
+    /* Volume        */ 127,
+    /* Priority      */ 127,
+    /* unk8          */ 0x40,
+    /* Song Title    */ s_v_snappy_trio_superb_seqName,
+    /* Song Number   */ 2021
+};
+
+extern const u8 s_v_polyrhythm_desc_mid[];
+struct SongHeader s_v_polyrhythm_desc_seqData = {
+    /* MIDI Sequence */ s_v_polyrhythm_desc_mid,
+    /* Sound Player  */ SFX_PLAYER_6,
+    /* Bank Number   */ INST_BANK_TTS_DESC,
+    /* Volume        */ 127,
+    /* Priority      */ 127,
+    /* unk8          */ 0x40,
+    /* Song Title    */ s_v_polyrhythm_desc_seqName,
+    /* Song Number   */ 2022
+};
+
+extern const u8 s_v_polyrhythm_try_again_mid[];
+struct SongHeader s_v_polyrhythm_try_again_seqData = {
+    /* MIDI Sequence */ s_v_polyrhythm_try_again_mid,
+    /* Sound Player  */ SFX_PLAYER_4,
+    /* Bank Number   */ INST_BANK_TTS_TRY_AGAIN,
+    /* Volume        */ 127,
+    /* Priority      */ 127,
+    /* unk8          */ 0x40,
+    /* Song Title    */ s_v_polyrhythm_try_again_seqName,
+    /* Song Number   */ 2023
+};
+
+extern const u8 s_v_polyrhythm_ok_mid[];
+struct SongHeader s_v_polyrhythm_ok_seqData = {
+    /* MIDI Sequence */ s_v_polyrhythm_ok_mid,
+    /* Sound Player  */ SFX_PLAYER_4,
+    /* Bank Number   */ INST_BANK_TTS_OK,
+    /* Volume        */ 127,
+    /* Priority      */ 127,
+    /* unk8          */ 0x40,
+    /* Song Title    */ s_v_polyrhythm_ok_seqName,
+    /* Song Number   */ 2024
+};
+
+extern const u8 s_v_polyrhythm_superb_mid[];
+struct SongHeader s_v_polyrhythm_superb_seqData = {
+    /* MIDI Sequence */ s_v_polyrhythm_superb_mid,
+    /* Sound Player  */ SFX_PLAYER_4,
+    /* Bank Number   */ INST_BANK_TTS_SUPERB,
+    /* Volume        */ 127,
+    /* Priority      */ 127,
+    /* unk8          */ 0x40,
+    /* Song Title    */ s_v_polyrhythm_superb_seqName,
+    /* Song Number   */ 2025
+};
+
+extern const u8 s_v_polyrhythm_2_desc_mid[];
+struct SongHeader s_v_polyrhythm_2_desc_seqData = {
+    /* MIDI Sequence */ s_v_polyrhythm_2_desc_mid,
+    /* Sound Player  */ SFX_PLAYER_6,
+    /* Bank Number   */ INST_BANK_TTS_DESC,
+    /* Volume        */ 127,
+    /* Priority      */ 127,
+    /* unk8          */ 0x40,
+    /* Song Title    */ s_v_polyrhythm_2_desc_seqName,
+    /* Song Number   */ 2026
+};
+
+extern const u8 s_v_polyrhythm_2_try_again_mid[];
+struct SongHeader s_v_polyrhythm_2_try_again_seqData = {
+    /* MIDI Sequence */ s_v_polyrhythm_2_try_again_mid,
+    /* Sound Player  */ SFX_PLAYER_4,
+    /* Bank Number   */ INST_BANK_TTS_TRY_AGAIN,
+    /* Volume        */ 127,
+    /* Priority      */ 127,
+    /* unk8          */ 0x40,
+    /* Song Title    */ s_v_polyrhythm_2_try_again_seqName,
+    /* Song Number   */ 2027
+};
+
+extern const u8 s_v_polyrhythm_2_ok_mid[];
+struct SongHeader s_v_polyrhythm_2_ok_seqData = {
+    /* MIDI Sequence */ s_v_polyrhythm_2_ok_mid,
+    /* Sound Player  */ SFX_PLAYER_4,
+    /* Bank Number   */ INST_BANK_TTS_OK,
+    /* Volume        */ 127,
+    /* Priority      */ 127,
+    /* unk8          */ 0x40,
+    /* Song Title    */ s_v_polyrhythm_2_ok_seqName,
+    /* Song Number   */ 2028
+};
+
+extern const u8 s_v_polyrhythm_2_superb_mid[];
+struct SongHeader s_v_polyrhythm_2_superb_seqData = {
+    /* MIDI Sequence */ s_v_polyrhythm_2_superb_mid,
+    /* Sound Player  */ SFX_PLAYER_4,
+    /* Bank Number   */ INST_BANK_TTS_SUPERB,
+    /* Volume        */ 127,
+    /* Priority      */ 127,
+    /* unk8          */ 0x40,
+    /* Song Title    */ s_v_polyrhythm_2_superb_seqName,
+    /* Song Number   */ 2029
+};
+
+extern const u8 s_v_night_walk_desc_mid[];
+struct SongHeader s_v_night_walk_desc_seqData = {
+    /* MIDI Sequence */ s_v_night_walk_desc_mid,
+    /* Sound Player  */ SFX_PLAYER_6,
+    /* Bank Number   */ INST_BANK_TTS_DESC,
+    /* Volume        */ 127,
+    /* Priority      */ 127,
+    /* unk8          */ 0x40,
+    /* Song Title    */ s_v_night_walk_desc_seqName,
+    /* Song Number   */ 2030
+};
+
+extern const u8 s_v_night_walk_try_again_mid[];
+struct SongHeader s_v_night_walk_try_again_seqData = {
+    /* MIDI Sequence */ s_v_night_walk_try_again_mid,
+    /* Sound Player  */ SFX_PLAYER_4,
+    /* Bank Number   */ INST_BANK_TTS_TRY_AGAIN,
+    /* Volume        */ 127,
+    /* Priority      */ 127,
+    /* unk8          */ 0x40,
+    /* Song Title    */ s_v_night_walk_try_again_seqName,
+    /* Song Number   */ 2031
+};
+
+extern const u8 s_v_night_walk_ok_mid[];
+struct SongHeader s_v_night_walk_ok_seqData = {
+    /* MIDI Sequence */ s_v_night_walk_ok_mid,
+    /* Sound Player  */ SFX_PLAYER_4,
+    /* Bank Number   */ INST_BANK_TTS_OK,
+    /* Volume        */ 127,
+    /* Priority      */ 127,
+    /* unk8          */ 0x40,
+    /* Song Title    */ s_v_night_walk_ok_seqName,
+    /* Song Number   */ 2032
+};
+
+extern const u8 s_v_night_walk_superb_mid[];
+struct SongHeader s_v_night_walk_superb_seqData = {
+    /* MIDI Sequence */ s_v_night_walk_superb_mid,
+    /* Sound Player  */ SFX_PLAYER_4,
+    /* Bank Number   */ INST_BANK_TTS_SUPERB,
+    /* Volume        */ 127,
+    /* Priority      */ 127,
+    /* unk8          */ 0x40,
+    /* Song Title    */ s_v_night_walk_superb_seqName,
+    /* Song Number   */ 2033
+};
+
+extern const u8 s_v_night_walk_2_desc_mid[];
+struct SongHeader s_v_night_walk_2_desc_seqData = {
+    /* MIDI Sequence */ s_v_night_walk_2_desc_mid,
+    /* Sound Player  */ SFX_PLAYER_6,
+    /* Bank Number   */ INST_BANK_TTS_DESC,
+    /* Volume        */ 127,
+    /* Priority      */ 127,
+    /* unk8          */ 0x40,
+    /* Song Title    */ s_v_night_walk_2_desc_seqName,
+    /* Song Number   */ 2034
+};
+
+extern const u8 s_v_night_walk_2_try_again_mid[];
+struct SongHeader s_v_night_walk_2_try_again_seqData = {
+    /* MIDI Sequence */ s_v_night_walk_2_try_again_mid,
+    /* Sound Player  */ SFX_PLAYER_4,
+    /* Bank Number   */ INST_BANK_TTS_TRY_AGAIN,
+    /* Volume        */ 127,
+    /* Priority      */ 127,
+    /* unk8          */ 0x40,
+    /* Song Title    */ s_v_night_walk_2_try_again_seqName,
+    /* Song Number   */ 2035
+};
+
+extern const u8 s_v_night_walk_2_ok_mid[];
+struct SongHeader s_v_night_walk_2_ok_seqData = {
+    /* MIDI Sequence */ s_v_night_walk_2_ok_mid,
+    /* Sound Player  */ SFX_PLAYER_4,
+    /* Bank Number   */ INST_BANK_TTS_OK,
+    /* Volume        */ 127,
+    /* Priority      */ 127,
+    /* unk8          */ 0x40,
+    /* Song Title    */ s_v_night_walk_2_ok_seqName,
+    /* Song Number   */ 2036
+};
+
+extern const u8 s_v_night_walk_2_superb_mid[];
+struct SongHeader s_v_night_walk_2_superb_seqData = {
+    /* MIDI Sequence */ s_v_night_walk_2_superb_mid,
+    /* Sound Player  */ SFX_PLAYER_4,
+    /* Bank Number   */ INST_BANK_TTS_SUPERB,
+    /* Volume        */ 127,
+    /* Priority      */ 127,
+    /* unk8          */ 0x40,
+    /* Song Title    */ s_v_night_walk_2_superb_seqName,
+    /* Song Number   */ 2037
+};
+
+extern const u8 s_v_rhythm_tweezers_desc_mid[];
+struct SongHeader s_v_rhythm_tweezers_desc_seqData = {
+    /* MIDI Sequence */ s_v_rhythm_tweezers_desc_mid,
+    /* Sound Player  */ SFX_PLAYER_6,
+    /* Bank Number   */ INST_BANK_TTS_DESC,
+    /* Volume        */ 127,
+    /* Priority      */ 127,
+    /* unk8          */ 0x40,
+    /* Song Title    */ s_v_rhythm_tweezers_desc_seqName,
+    /* Song Number   */ 2038
+};
+
+extern const u8 s_v_rhythm_tweezers_try_again_mid[];
+struct SongHeader s_v_rhythm_tweezers_try_again_seqData = {
+    /* MIDI Sequence */ s_v_rhythm_tweezers_try_again_mid,
+    /* Sound Player  */ SFX_PLAYER_4,
+    /* Bank Number   */ INST_BANK_TTS_TRY_AGAIN,
+    /* Volume        */ 127,
+    /* Priority      */ 127,
+    /* unk8          */ 0x40,
+    /* Song Title    */ s_v_rhythm_tweezers_try_again_seqName,
+    /* Song Number   */ 2039
+};
+
+extern const u8 s_v_rhythm_tweezers_ok_mid[];
+struct SongHeader s_v_rhythm_tweezers_ok_seqData = {
+    /* MIDI Sequence */ s_v_rhythm_tweezers_ok_mid,
+    /* Sound Player  */ SFX_PLAYER_4,
+    /* Bank Number   */ INST_BANK_TTS_OK,
+    /* Volume        */ 127,
+    /* Priority      */ 127,
+    /* unk8          */ 0x40,
+    /* Song Title    */ s_v_rhythm_tweezers_ok_seqName,
+    /* Song Number   */ 2040
+};
+
+extern const u8 s_v_rhythm_tweezers_superb_mid[];
+struct SongHeader s_v_rhythm_tweezers_superb_seqData = {
+    /* MIDI Sequence */ s_v_rhythm_tweezers_superb_mid,
+    /* Sound Player  */ SFX_PLAYER_4,
+    /* Bank Number   */ INST_BANK_TTS_SUPERB,
+    /* Volume        */ 127,
+    /* Priority      */ 127,
+    /* unk8          */ 0x40,
+    /* Song Title    */ s_v_rhythm_tweezers_superb_seqName,
+    /* Song Number   */ 2041
+};
+
+extern const u8 s_v_rhythm_tweezers_2_desc_mid[];
+struct SongHeader s_v_rhythm_tweezers_2_desc_seqData = {
+    /* MIDI Sequence */ s_v_rhythm_tweezers_2_desc_mid,
+    /* Sound Player  */ SFX_PLAYER_6,
+    /* Bank Number   */ INST_BANK_TTS_DESC,
+    /* Volume        */ 127,
+    /* Priority      */ 127,
+    /* unk8          */ 0x40,
+    /* Song Title    */ s_v_rhythm_tweezers_2_desc_seqName,
+    /* Song Number   */ 2042
+};
+
+extern const u8 s_v_rhythm_tweezers_2_try_again_mid[];
+struct SongHeader s_v_rhythm_tweezers_2_try_again_seqData = {
+    /* MIDI Sequence */ s_v_rhythm_tweezers_2_try_again_mid,
+    /* Sound Player  */ SFX_PLAYER_4,
+    /* Bank Number   */ INST_BANK_TTS_TRY_AGAIN,
+    /* Volume        */ 127,
+    /* Priority      */ 127,
+    /* unk8          */ 0x40,
+    /* Song Title    */ s_v_rhythm_tweezers_2_try_again_seqName,
+    /* Song Number   */ 2043
+};
+
+extern const u8 s_v_rhythm_tweezers_2_ok_mid[];
+struct SongHeader s_v_rhythm_tweezers_2_ok_seqData = {
+    /* MIDI Sequence */ s_v_rhythm_tweezers_2_ok_mid,
+    /* Sound Player  */ SFX_PLAYER_4,
+    /* Bank Number   */ INST_BANK_TTS_OK,
+    /* Volume        */ 127,
+    /* Priority      */ 127,
+    /* unk8          */ 0x40,
+    /* Song Title    */ s_v_rhythm_tweezers_2_ok_seqName,
+    /* Song Number   */ 2044
+};
+
+extern const u8 s_v_rhythm_tweezers_2_superb_mid[];
+struct SongHeader s_v_rhythm_tweezers_2_superb_seqData = {
+    /* MIDI Sequence */ s_v_rhythm_tweezers_2_superb_mid,
+    /* Sound Player  */ SFX_PLAYER_4,
+    /* Bank Number   */ INST_BANK_TTS_SUPERB,
+    /* Volume        */ 127,
+    /* Priority      */ 127,
+    /* unk8          */ 0x40,
+    /* Song Title    */ s_v_rhythm_tweezers_2_superb_seqName,
+    /* Song Number   */ 2045
+};
+
+extern const u8 s_v_sick_beats_desc_mid[];
+struct SongHeader s_v_sick_beats_desc_seqData = {
+    /* MIDI Sequence */ s_v_sick_beats_desc_mid,
+    /* Sound Player  */ SFX_PLAYER_6,
+    /* Bank Number   */ INST_BANK_TTS_DESC,
+    /* Volume        */ 127,
+    /* Priority      */ 127,
+    /* unk8          */ 0x40,
+    /* Song Title    */ s_v_sick_beats_desc_seqName,
+    /* Song Number   */ 2046
+};
+
+extern const u8 s_v_sick_beats_try_again_mid[];
+struct SongHeader s_v_sick_beats_try_again_seqData = {
+    /* MIDI Sequence */ s_v_sick_beats_try_again_mid,
+    /* Sound Player  */ SFX_PLAYER_4,
+    /* Bank Number   */ INST_BANK_TTS_TRY_AGAIN,
+    /* Volume        */ 127,
+    /* Priority      */ 127,
+    /* unk8          */ 0x40,
+    /* Song Title    */ s_v_sick_beats_try_again_seqName,
+    /* Song Number   */ 2047
+};
+
+extern const u8 s_v_sick_beats_ok_mid[];
+struct SongHeader s_v_sick_beats_ok_seqData = {
+    /* MIDI Sequence */ s_v_sick_beats_ok_mid,
+    /* Sound Player  */ SFX_PLAYER_4,
+    /* Bank Number   */ INST_BANK_TTS_OK,
+    /* Volume        */ 127,
+    /* Priority      */ 127,
+    /* unk8          */ 0x40,
+    /* Song Title    */ s_v_sick_beats_ok_seqName,
+    /* Song Number   */ 2048
+};
+
+extern const u8 s_v_sick_beats_superb_mid[];
+struct SongHeader s_v_sick_beats_superb_seqData = {
+    /* MIDI Sequence */ s_v_sick_beats_superb_mid,
+    /* Sound Player  */ SFX_PLAYER_4,
+    /* Bank Number   */ INST_BANK_TTS_SUPERB,
+    /* Volume        */ 127,
+    /* Priority      */ 127,
+    /* unk8          */ 0x40,
+    /* Song Title    */ s_v_sick_beats_superb_seqName,
+    /* Song Number   */ 2049
+};
+
+extern const u8 s_v_bouncy_road_desc_mid[];
+struct SongHeader s_v_bouncy_road_desc_seqData = {
+    /* MIDI Sequence */ s_v_bouncy_road_desc_mid,
+    /* Sound Player  */ SFX_PLAYER_6,
+    /* Bank Number   */ INST_BANK_TTS_DESC,
+    /* Volume        */ 127,
+    /* Priority      */ 127,
+    /* unk8          */ 0x40,
+    /* Song Title    */ s_v_bouncy_road_desc_seqName,
+    /* Song Number   */ 2050
+};
+
+extern const u8 s_v_bouncy_road_try_again_mid[];
+struct SongHeader s_v_bouncy_road_try_again_seqData = {
+    /* MIDI Sequence */ s_v_bouncy_road_try_again_mid,
+    /* Sound Player  */ SFX_PLAYER_4,
+    /* Bank Number   */ INST_BANK_TTS_TRY_AGAIN,
+    /* Volume        */ 127,
+    /* Priority      */ 127,
+    /* unk8          */ 0x40,
+    /* Song Title    */ s_v_bouncy_road_try_again_seqName,
+    /* Song Number   */ 2051
+};
+
+extern const u8 s_v_bouncy_road_ok_mid[];
+struct SongHeader s_v_bouncy_road_ok_seqData = {
+    /* MIDI Sequence */ s_v_bouncy_road_ok_mid,
+    /* Sound Player  */ SFX_PLAYER_4,
+    /* Bank Number   */ INST_BANK_TTS_OK,
+    /* Volume        */ 127,
+    /* Priority      */ 127,
+    /* unk8          */ 0x40,
+    /* Song Title    */ s_v_bouncy_road_ok_seqName,
+    /* Song Number   */ 2052
+};
+
+extern const u8 s_v_bouncy_road_superb_mid[];
+struct SongHeader s_v_bouncy_road_superb_seqData = {
+    /* MIDI Sequence */ s_v_bouncy_road_superb_mid,
+    /* Sound Player  */ SFX_PLAYER_4,
+    /* Bank Number   */ INST_BANK_TTS_SUPERB,
+    /* Volume        */ 127,
+    /* Priority      */ 127,
+    /* unk8          */ 0x40,
+    /* Song Title    */ s_v_bouncy_road_superb_seqName,
+    /* Song Number   */ 2053
+};
+
+extern const u8 s_v_bouncy_road_2_desc_mid[];
+struct SongHeader s_v_bouncy_road_2_desc_seqData = {
+    /* MIDI Sequence */ s_v_bouncy_road_2_desc_mid,
+    /* Sound Player  */ SFX_PLAYER_6,
+    /* Bank Number   */ INST_BANK_TTS_DESC,
+    /* Volume        */ 127,
+    /* Priority      */ 127,
+    /* unk8          */ 0x40,
+    /* Song Title    */ s_v_bouncy_road_2_desc_seqName,
+    /* Song Number   */ 2054
+};
+
+extern const u8 s_v_bouncy_road_2_try_again_mid[];
+struct SongHeader s_v_bouncy_road_2_try_again_seqData = {
+    /* MIDI Sequence */ s_v_bouncy_road_2_try_again_mid,
+    /* Sound Player  */ SFX_PLAYER_4,
+    /* Bank Number   */ INST_BANK_TTS_TRY_AGAIN,
+    /* Volume        */ 127,
+    /* Priority      */ 127,
+    /* unk8          */ 0x40,
+    /* Song Title    */ s_v_bouncy_road_2_try_again_seqName,
+    /* Song Number   */ 2055
+};
+
+extern const u8 s_v_bouncy_road_2_ok_mid[];
+struct SongHeader s_v_bouncy_road_2_ok_seqData = {
+    /* MIDI Sequence */ s_v_bouncy_road_2_ok_mid,
+    /* Sound Player  */ SFX_PLAYER_4,
+    /* Bank Number   */ INST_BANK_TTS_OK,
+    /* Volume        */ 127,
+    /* Priority      */ 127,
+    /* unk8          */ 0x40,
+    /* Song Title    */ s_v_bouncy_road_2_ok_seqName,
+    /* Song Number   */ 2056
+};
+
+extern const u8 s_v_bouncy_road_2_superb_mid[];
+struct SongHeader s_v_bouncy_road_2_superb_seqData = {
+    /* MIDI Sequence */ s_v_bouncy_road_2_superb_mid,
+    /* Sound Player  */ SFX_PLAYER_4,
+    /* Bank Number   */ INST_BANK_TTS_SUPERB,
+    /* Volume        */ 127,
+    /* Priority      */ 127,
+    /* unk8          */ 0x40,
+    /* Song Title    */ s_v_bouncy_road_2_superb_seqName,
+    /* Song Number   */ 2057
+};
+
+extern const u8 s_v_ninja_bodyguard_desc_mid[];
+struct SongHeader s_v_ninja_bodyguard_desc_seqData = {
+    /* MIDI Sequence */ s_v_ninja_bodyguard_desc_mid,
+    /* Sound Player  */ SFX_PLAYER_6,
+    /* Bank Number   */ INST_BANK_TTS_DESC,
+    /* Volume        */ 127,
+    /* Priority      */ 127,
+    /* unk8          */ 0x40,
+    /* Song Title    */ s_v_ninja_bodyguard_desc_seqName,
+    /* Song Number   */ 2058
+};
+
+extern const u8 s_v_ninja_bodyguard_try_again_mid[];
+struct SongHeader s_v_ninja_bodyguard_try_again_seqData = {
+    /* MIDI Sequence */ s_v_ninja_bodyguard_try_again_mid,
+    /* Sound Player  */ SFX_PLAYER_4,
+    /* Bank Number   */ INST_BANK_TTS_TRY_AGAIN,
+    /* Volume        */ 127,
+    /* Priority      */ 127,
+    /* unk8          */ 0x40,
+    /* Song Title    */ s_v_ninja_bodyguard_try_again_seqName,
+    /* Song Number   */ 2059
+};
+
+extern const u8 s_v_ninja_bodyguard_ok_mid[];
+struct SongHeader s_v_ninja_bodyguard_ok_seqData = {
+    /* MIDI Sequence */ s_v_ninja_bodyguard_ok_mid,
+    /* Sound Player  */ SFX_PLAYER_4,
+    /* Bank Number   */ INST_BANK_TTS_OK,
+    /* Volume        */ 127,
+    /* Priority      */ 127,
+    /* unk8          */ 0x40,
+    /* Song Title    */ s_v_ninja_bodyguard_ok_seqName,
+    /* Song Number   */ 2060
+};
+
+extern const u8 s_v_ninja_bodyguard_superb_mid[];
+struct SongHeader s_v_ninja_bodyguard_superb_seqData = {
+    /* MIDI Sequence */ s_v_ninja_bodyguard_superb_mid,
+    /* Sound Player  */ SFX_PLAYER_4,
+    /* Bank Number   */ INST_BANK_TTS_SUPERB,
+    /* Volume        */ 127,
+    /* Priority      */ 127,
+    /* unk8          */ 0x40,
+    /* Song Title    */ s_v_ninja_bodyguard_superb_seqName,
+    /* Song Number   */ 2061
+};
+
+extern const u8 s_v_ninja_reincarnate_desc_mid[];
+struct SongHeader s_v_ninja_reincarnate_desc_seqData = {
+    /* MIDI Sequence */ s_v_ninja_reincarnate_desc_mid,
+    /* Sound Player  */ SFX_PLAYER_6,
+    /* Bank Number   */ INST_BANK_TTS_DESC,
+    /* Volume        */ 127,
+    /* Priority      */ 127,
+    /* unk8          */ 0x40,
+    /* Song Title    */ s_v_ninja_reincarnate_desc_seqName,
+    /* Song Number   */ 2062
+};
+
+extern const u8 s_v_ninja_reincarnate_try_again_mid[];
+struct SongHeader s_v_ninja_reincarnate_try_again_seqData = {
+    /* MIDI Sequence */ s_v_ninja_reincarnate_try_again_mid,
+    /* Sound Player  */ SFX_PLAYER_4,
+    /* Bank Number   */ INST_BANK_TTS_TRY_AGAIN,
+    /* Volume        */ 127,
+    /* Priority      */ 127,
+    /* unk8          */ 0x40,
+    /* Song Title    */ s_v_ninja_reincarnate_try_again_seqName,
+    /* Song Number   */ 2063
+};
+
+extern const u8 s_v_ninja_reincarnate_ok_mid[];
+struct SongHeader s_v_ninja_reincarnate_ok_seqData = {
+    /* MIDI Sequence */ s_v_ninja_reincarnate_ok_mid,
+    /* Sound Player  */ SFX_PLAYER_4,
+    /* Bank Number   */ INST_BANK_TTS_OK,
+    /* Volume        */ 127,
+    /* Priority      */ 127,
+    /* unk8          */ 0x40,
+    /* Song Title    */ s_v_ninja_reincarnate_ok_seqName,
+    /* Song Number   */ 2064
+};
+
+extern const u8 s_v_ninja_reincarnate_superb_mid[];
+struct SongHeader s_v_ninja_reincarnate_superb_seqData = {
+    /* MIDI Sequence */ s_v_ninja_reincarnate_superb_mid,
+    /* Sound Player  */ SFX_PLAYER_4,
+    /* Bank Number   */ INST_BANK_TTS_SUPERB,
+    /* Volume        */ 127,
+    /* Priority      */ 127,
+    /* unk8          */ 0x40,
+    /* Song Title    */ s_v_ninja_reincarnate_superb_seqName,
+    /* Song Number   */ 2065
+};
+
+extern const u8 s_v_sneaky_spirits_desc_mid[];
+struct SongHeader s_v_sneaky_spirits_desc_seqData = {
+    /* MIDI Sequence */ s_v_sneaky_spirits_desc_mid,
+    /* Sound Player  */ SFX_PLAYER_6,
+    /* Bank Number   */ INST_BANK_TTS_DESC,
+    /* Volume        */ 127,
+    /* Priority      */ 127,
+    /* unk8          */ 0x40,
+    /* Song Title    */ s_v_sneaky_spirits_desc_seqName,
+    /* Song Number   */ 2066
+};
+
+extern const u8 s_v_sneaky_spirits_try_again_mid[];
+struct SongHeader s_v_sneaky_spirits_try_again_seqData = {
+    /* MIDI Sequence */ s_v_sneaky_spirits_try_again_mid,
+    /* Sound Player  */ SFX_PLAYER_4,
+    /* Bank Number   */ INST_BANK_TTS_TRY_AGAIN,
+    /* Volume        */ 127,
+    /* Priority      */ 127,
+    /* unk8          */ 0x40,
+    /* Song Title    */ s_v_sneaky_spirits_try_again_seqName,
+    /* Song Number   */ 2067
+};
+
+extern const u8 s_v_sneaky_spirits_ok_mid[];
+struct SongHeader s_v_sneaky_spirits_ok_seqData = {
+    /* MIDI Sequence */ s_v_sneaky_spirits_ok_mid,
+    /* Sound Player  */ SFX_PLAYER_4,
+    /* Bank Number   */ INST_BANK_TTS_OK,
+    /* Volume        */ 127,
+    /* Priority      */ 127,
+    /* unk8          */ 0x40,
+    /* Song Title    */ s_v_sneaky_spirits_ok_seqName,
+    /* Song Number   */ 2068
+};
+
+extern const u8 s_v_sneaky_spirits_superb_mid[];
+struct SongHeader s_v_sneaky_spirits_superb_seqData = {
+    /* MIDI Sequence */ s_v_sneaky_spirits_superb_mid,
+    /* Sound Player  */ SFX_PLAYER_4,
+    /* Bank Number   */ INST_BANK_TTS_SUPERB,
+    /* Volume        */ 127,
+    /* Priority      */ 127,
+    /* unk8          */ 0x40,
+    /* Song Title    */ s_v_sneaky_spirits_superb_seqName,
+    /* Song Number   */ 2069
+};
+
+extern const u8 s_v_sneaky_spirits_2_desc_mid[];
+struct SongHeader s_v_sneaky_spirits_2_desc_seqData = {
+    /* MIDI Sequence */ s_v_sneaky_spirits_2_desc_mid,
+    /* Sound Player  */ SFX_PLAYER_6,
+    /* Bank Number   */ INST_BANK_TTS_DESC,
+    /* Volume        */ 127,
+    /* Priority      */ 127,
+    /* unk8          */ 0x40,
+    /* Song Title    */ s_v_sneaky_spirits_2_desc_seqName,
+    /* Song Number   */ 2070
+};
+
+extern const u8 s_v_sneaky_spirits_2_try_again_mid[];
+struct SongHeader s_v_sneaky_spirits_2_try_again_seqData = {
+    /* MIDI Sequence */ s_v_sneaky_spirits_2_try_again_mid,
+    /* Sound Player  */ SFX_PLAYER_4,
+    /* Bank Number   */ INST_BANK_TTS_TRY_AGAIN,
+    /* Volume        */ 127,
+    /* Priority      */ 127,
+    /* unk8          */ 0x40,
+    /* Song Title    */ s_v_sneaky_spirits_2_try_again_seqName,
+    /* Song Number   */ 2071
+};
+
+extern const u8 s_v_sneaky_spirits_2_ok_mid[];
+struct SongHeader s_v_sneaky_spirits_2_ok_seqData = {
+    /* MIDI Sequence */ s_v_sneaky_spirits_2_ok_mid,
+    /* Sound Player  */ SFX_PLAYER_4,
+    /* Bank Number   */ INST_BANK_TTS_OK,
+    /* Volume        */ 127,
+    /* Priority      */ 127,
+    /* unk8          */ 0x40,
+    /* Song Title    */ s_v_sneaky_spirits_2_ok_seqName,
+    /* Song Number   */ 2072
+};
+
+extern const u8 s_v_sneaky_spirits_2_superb_mid[];
+struct SongHeader s_v_sneaky_spirits_2_superb_seqData = {
+    /* MIDI Sequence */ s_v_sneaky_spirits_2_superb_mid,
+    /* Sound Player  */ SFX_PLAYER_4,
+    /* Bank Number   */ INST_BANK_TTS_SUPERB,
+    /* Volume        */ 127,
+    /* Priority      */ 127,
+    /* unk8          */ 0x40,
+    /* Song Title    */ s_v_sneaky_spirits_2_superb_seqName,
+    /* Song Number   */ 2073
+};
+
+extern const u8 s_v_samurai_slice_desc_mid[];
+struct SongHeader s_v_samurai_slice_desc_seqData = {
+    /* MIDI Sequence */ s_v_samurai_slice_desc_mid,
+    /* Sound Player  */ SFX_PLAYER_6,
+    /* Bank Number   */ INST_BANK_TTS_DESC,
+    /* Volume        */ 127,
+    /* Priority      */ 127,
+    /* unk8          */ 0x40,
+    /* Song Title    */ s_v_samurai_slice_desc_seqName,
+    /* Song Number   */ 2074
+};
+
+extern const u8 s_v_samurai_slice_try_again_mid[];
+struct SongHeader s_v_samurai_slice_try_again_seqData = {
+    /* MIDI Sequence */ s_v_samurai_slice_try_again_mid,
+    /* Sound Player  */ SFX_PLAYER_4,
+    /* Bank Number   */ INST_BANK_TTS_TRY_AGAIN,
+    /* Volume        */ 127,
+    /* Priority      */ 127,
+    /* unk8          */ 0x40,
+    /* Song Title    */ s_v_samurai_slice_try_again_seqName,
+    /* Song Number   */ 2075
+};
+
+extern const u8 s_v_samurai_slice_ok_mid[];
+struct SongHeader s_v_samurai_slice_ok_seqData = {
+    /* MIDI Sequence */ s_v_samurai_slice_ok_mid,
+    /* Sound Player  */ SFX_PLAYER_4,
+    /* Bank Number   */ INST_BANK_TTS_OK,
+    /* Volume        */ 127,
+    /* Priority      */ 127,
+    /* unk8          */ 0x40,
+    /* Song Title    */ s_v_samurai_slice_ok_seqName,
+    /* Song Number   */ 2076
+};
+
+extern const u8 s_v_samurai_slice_superb_mid[];
+struct SongHeader s_v_samurai_slice_superb_seqData = {
+    /* MIDI Sequence */ s_v_samurai_slice_superb_mid,
+    /* Sound Player  */ SFX_PLAYER_4,
+    /* Bank Number   */ INST_BANK_TTS_SUPERB,
+    /* Volume        */ 127,
+    /* Priority      */ 127,
+    /* unk8          */ 0x40,
+    /* Song Title    */ s_v_samurai_slice_superb_seqName,
+    /* Song Number   */ 2077
+};
+
+extern const u8 s_v_spaceball_desc_mid[];
+struct SongHeader s_v_spaceball_desc_seqData = {
+    /* MIDI Sequence */ s_v_spaceball_desc_mid,
+    /* Sound Player  */ SFX_PLAYER_6,
+    /* Bank Number   */ INST_BANK_TTS_DESC,
+    /* Volume        */ 127,
+    /* Priority      */ 127,
+    /* unk8          */ 0x40,
+    /* Song Title    */ s_v_spaceball_desc_seqName,
+    /* Song Number   */ 2078
+};
+
+extern const u8 s_v_spaceball_try_again_mid[];
+struct SongHeader s_v_spaceball_try_again_seqData = {
+    /* MIDI Sequence */ s_v_spaceball_try_again_mid,
+    /* Sound Player  */ SFX_PLAYER_4,
+    /* Bank Number   */ INST_BANK_TTS_TRY_AGAIN,
+    /* Volume        */ 127,
+    /* Priority      */ 127,
+    /* unk8          */ 0x40,
+    /* Song Title    */ s_v_spaceball_try_again_seqName,
+    /* Song Number   */ 2079
+};
+
+extern const u8 s_v_spaceball_ok_mid[];
+struct SongHeader s_v_spaceball_ok_seqData = {
+    /* MIDI Sequence */ s_v_spaceball_ok_mid,
+    /* Sound Player  */ SFX_PLAYER_4,
+    /* Bank Number   */ INST_BANK_TTS_OK,
+    /* Volume        */ 127,
+    /* Priority      */ 127,
+    /* unk8          */ 0x40,
+    /* Song Title    */ s_v_spaceball_ok_seqName,
+    /* Song Number   */ 2080
+};
+
+extern const u8 s_v_spaceball_superb_mid[];
+struct SongHeader s_v_spaceball_superb_seqData = {
+    /* MIDI Sequence */ s_v_spaceball_superb_mid,
+    /* Sound Player  */ SFX_PLAYER_4,
+    /* Bank Number   */ INST_BANK_TTS_SUPERB,
+    /* Volume        */ 127,
+    /* Priority      */ 127,
+    /* unk8          */ 0x40,
+    /* Song Title    */ s_v_spaceball_superb_seqName,
+    /* Song Number   */ 2081
+};
+
+extern const u8 s_v_spaceball_2_desc_mid[];
+struct SongHeader s_v_spaceball_2_desc_seqData = {
+    /* MIDI Sequence */ s_v_spaceball_2_desc_mid,
+    /* Sound Player  */ SFX_PLAYER_6,
+    /* Bank Number   */ INST_BANK_TTS_DESC,
+    /* Volume        */ 127,
+    /* Priority      */ 127,
+    /* unk8          */ 0x40,
+    /* Song Title    */ s_v_spaceball_2_desc_seqName,
+    /* Song Number   */ 2082
+};
+
+extern const u8 s_v_spaceball_2_try_again_mid[];
+struct SongHeader s_v_spaceball_2_try_again_seqData = {
+    /* MIDI Sequence */ s_v_spaceball_2_try_again_mid,
+    /* Sound Player  */ SFX_PLAYER_4,
+    /* Bank Number   */ INST_BANK_TTS_TRY_AGAIN,
+    /* Volume        */ 127,
+    /* Priority      */ 127,
+    /* unk8          */ 0x40,
+    /* Song Title    */ s_v_spaceball_2_try_again_seqName,
+    /* Song Number   */ 2083
+};
+
+extern const u8 s_v_spaceball_2_ok_mid[];
+struct SongHeader s_v_spaceball_2_ok_seqData = {
+    /* MIDI Sequence */ s_v_spaceball_2_ok_mid,
+    /* Sound Player  */ SFX_PLAYER_4,
+    /* Bank Number   */ INST_BANK_TTS_OK,
+    /* Volume        */ 127,
+    /* Priority      */ 127,
+    /* unk8          */ 0x40,
+    /* Song Title    */ s_v_spaceball_2_ok_seqName,
+    /* Song Number   */ 2084
+};
+
+extern const u8 s_v_spaceball_2_superb_mid[];
+struct SongHeader s_v_spaceball_2_superb_seqData = {
+    /* MIDI Sequence */ s_v_spaceball_2_superb_mid,
+    /* Sound Player  */ SFX_PLAYER_4,
+    /* Bank Number   */ INST_BANK_TTS_SUPERB,
+    /* Volume        */ 127,
+    /* Priority      */ 127,
+    /* unk8          */ 0x40,
+    /* Song Title    */ s_v_spaceball_2_superb_seqName,
+    /* Song Number   */ 2085
+};
+
+extern const u8 s_v_tap_trial_desc_mid[];
+struct SongHeader s_v_tap_trial_desc_seqData = {
+    /* MIDI Sequence */ s_v_tap_trial_desc_mid,
+    /* Sound Player  */ SFX_PLAYER_6,
+    /* Bank Number   */ INST_BANK_TTS_DESC,
+    /* Volume        */ 127,
+    /* Priority      */ 127,
+    /* unk8          */ 0x40,
+    /* Song Title    */ s_v_tap_trial_desc_seqName,
+    /* Song Number   */ 2086
+};
+
+extern const u8 s_v_tap_trial_try_again_mid[];
+struct SongHeader s_v_tap_trial_try_again_seqData = {
+    /* MIDI Sequence */ s_v_tap_trial_try_again_mid,
+    /* Sound Player  */ SFX_PLAYER_4,
+    /* Bank Number   */ INST_BANK_TTS_TRY_AGAIN,
+    /* Volume        */ 127,
+    /* Priority      */ 127,
+    /* unk8          */ 0x40,
+    /* Song Title    */ s_v_tap_trial_try_again_seqName,
+    /* Song Number   */ 2087
+};
+
+extern const u8 s_v_tap_trial_ok_mid[];
+struct SongHeader s_v_tap_trial_ok_seqData = {
+    /* MIDI Sequence */ s_v_tap_trial_ok_mid,
+    /* Sound Player  */ SFX_PLAYER_4,
+    /* Bank Number   */ INST_BANK_TTS_OK,
+    /* Volume        */ 127,
+    /* Priority      */ 127,
+    /* unk8          */ 0x40,
+    /* Song Title    */ s_v_tap_trial_ok_seqName,
+    /* Song Number   */ 2088
+};
+
+extern const u8 s_v_tap_trial_superb_mid[];
+struct SongHeader s_v_tap_trial_superb_seqData = {
+    /* MIDI Sequence */ s_v_tap_trial_superb_mid,
+    /* Sound Player  */ SFX_PLAYER_4,
+    /* Bank Number   */ INST_BANK_TTS_SUPERB,
+    /* Volume        */ 127,
+    /* Priority      */ 127,
+    /* unk8          */ 0x40,
+    /* Song Title    */ s_v_tap_trial_superb_seqName,
+    /* Song Number   */ 2089
+};
+
+extern const u8 s_v_tap_trial_2_desc_mid[];
+struct SongHeader s_v_tap_trial_2_desc_seqData = {
+    /* MIDI Sequence */ s_v_tap_trial_2_desc_mid,
+    /* Sound Player  */ SFX_PLAYER_6,
+    /* Bank Number   */ INST_BANK_TTS_DESC,
+    /* Volume        */ 127,
+    /* Priority      */ 127,
+    /* unk8          */ 0x40,
+    /* Song Title    */ s_v_tap_trial_2_desc_seqName,
+    /* Song Number   */ 2090
+};
+
+extern const u8 s_v_tap_trial_2_try_again_mid[];
+struct SongHeader s_v_tap_trial_2_try_again_seqData = {
+    /* MIDI Sequence */ s_v_tap_trial_2_try_again_mid,
+    /* Sound Player  */ SFX_PLAYER_4,
+    /* Bank Number   */ INST_BANK_TTS_TRY_AGAIN,
+    /* Volume        */ 127,
+    /* Priority      */ 127,
+    /* unk8          */ 0x40,
+    /* Song Title    */ s_v_tap_trial_2_try_again_seqName,
+    /* Song Number   */ 2091
+};
+
+extern const u8 s_v_tap_trial_2_ok_mid[];
+struct SongHeader s_v_tap_trial_2_ok_seqData = {
+    /* MIDI Sequence */ s_v_tap_trial_2_ok_mid,
+    /* Sound Player  */ SFX_PLAYER_4,
+    /* Bank Number   */ INST_BANK_TTS_OK,
+    /* Volume        */ 127,
+    /* Priority      */ 127,
+    /* unk8          */ 0x40,
+    /* Song Title    */ s_v_tap_trial_2_ok_seqName,
+    /* Song Number   */ 2092
+};
+
+extern const u8 s_v_tap_trial_2_superb_mid[];
+struct SongHeader s_v_tap_trial_2_superb_seqData = {
+    /* MIDI Sequence */ s_v_tap_trial_2_superb_mid,
+    /* Sound Player  */ SFX_PLAYER_4,
+    /* Bank Number   */ INST_BANK_TTS_SUPERB,
+    /* Volume        */ 127,
+    /* Priority      */ 127,
+    /* unk8          */ 0x40,
+    /* Song Title    */ s_v_tap_trial_2_superb_seqName,
+    /* Song Number   */ 2093
+};
+
+extern const u8 s_v_marching_orders_desc_mid[];
+struct SongHeader s_v_marching_orders_desc_seqData = {
+    /* MIDI Sequence */ s_v_marching_orders_desc_mid,
+    /* Sound Player  */ SFX_PLAYER_6,
+    /* Bank Number   */ INST_BANK_TTS_DESC,
+    /* Volume        */ 127,
+    /* Priority      */ 127,
+    /* unk8          */ 0x40,
+    /* Song Title    */ s_v_marching_orders_desc_seqName,
+    /* Song Number   */ 2094
+};
+
+extern const u8 s_v_marching_orders_try_again_mid[];
+struct SongHeader s_v_marching_orders_try_again_seqData = {
+    /* MIDI Sequence */ s_v_marching_orders_try_again_mid,
+    /* Sound Player  */ SFX_PLAYER_4,
+    /* Bank Number   */ INST_BANK_TTS_TRY_AGAIN,
+    /* Volume        */ 127,
+    /* Priority      */ 127,
+    /* unk8          */ 0x40,
+    /* Song Title    */ s_v_marching_orders_try_again_seqName,
+    /* Song Number   */ 2095
+};
+
+extern const u8 s_v_marching_orders_ok_mid[];
+struct SongHeader s_v_marching_orders_ok_seqData = {
+    /* MIDI Sequence */ s_v_marching_orders_ok_mid,
+    /* Sound Player  */ SFX_PLAYER_4,
+    /* Bank Number   */ INST_BANK_TTS_OK,
+    /* Volume        */ 127,
+    /* Priority      */ 127,
+    /* unk8          */ 0x40,
+    /* Song Title    */ s_v_marching_orders_ok_seqName,
+    /* Song Number   */ 2096
+};
+
+extern const u8 s_v_marching_orders_superb_mid[];
+struct SongHeader s_v_marching_orders_superb_seqData = {
+    /* MIDI Sequence */ s_v_marching_orders_superb_mid,
+    /* Sound Player  */ SFX_PLAYER_4,
+    /* Bank Number   */ INST_BANK_TTS_SUPERB,
+    /* Volume        */ 127,
+    /* Priority      */ 127,
+    /* unk8          */ 0x40,
+    /* Song Title    */ s_v_marching_orders_superb_seqName,
+    /* Song Number   */ 2097
+};
+
+extern const u8 s_v_marching_orders_2_desc_mid[];
+struct SongHeader s_v_marching_orders_2_desc_seqData = {
+    /* MIDI Sequence */ s_v_marching_orders_2_desc_mid,
+    /* Sound Player  */ SFX_PLAYER_6,
+    /* Bank Number   */ INST_BANK_TTS_DESC,
+    /* Volume        */ 127,
+    /* Priority      */ 127,
+    /* unk8          */ 0x40,
+    /* Song Title    */ s_v_marching_orders_2_desc_seqName,
+    /* Song Number   */ 2098
+};
+
+extern const u8 s_v_marching_orders_2_try_again_mid[];
+struct SongHeader s_v_marching_orders_2_try_again_seqData = {
+    /* MIDI Sequence */ s_v_marching_orders_2_try_again_mid,
+    /* Sound Player  */ SFX_PLAYER_4,
+    /* Bank Number   */ INST_BANK_TTS_TRY_AGAIN,
+    /* Volume        */ 127,
+    /* Priority      */ 127,
+    /* unk8          */ 0x40,
+    /* Song Title    */ s_v_marching_orders_2_try_again_seqName,
+    /* Song Number   */ 2099
+};
+
+extern const u8 s_v_marching_orders_2_ok_mid[];
+struct SongHeader s_v_marching_orders_2_ok_seqData = {
+    /* MIDI Sequence */ s_v_marching_orders_2_ok_mid,
+    /* Sound Player  */ SFX_PLAYER_4,
+    /* Bank Number   */ INST_BANK_TTS_OK,
+    /* Volume        */ 127,
+    /* Priority      */ 127,
+    /* unk8          */ 0x40,
+    /* Song Title    */ s_v_marching_orders_2_ok_seqName,
+    /* Song Number   */ 2100
+};
+
+extern const u8 s_v_marching_orders_2_superb_mid[];
+struct SongHeader s_v_marching_orders_2_superb_seqData = {
+    /* MIDI Sequence */ s_v_marching_orders_2_superb_mid,
+    /* Sound Player  */ SFX_PLAYER_4,
+    /* Bank Number   */ INST_BANK_TTS_SUPERB,
+    /* Volume        */ 127,
+    /* Priority      */ 127,
+    /* unk8          */ 0x40,
+    /* Song Title    */ s_v_marching_orders_2_superb_seqName,
+    /* Song Number   */ 2101
+};
+
+extern const u8 s_v_wizards_waltz_desc_mid[];
+struct SongHeader s_v_wizards_waltz_desc_seqData = {
+    /* MIDI Sequence */ s_v_wizards_waltz_desc_mid,
+    /* Sound Player  */ SFX_PLAYER_6,
+    /* Bank Number   */ INST_BANK_TTS_DESC,
+    /* Volume        */ 127,
+    /* Priority      */ 127,
+    /* unk8          */ 0x40,
+    /* Song Title    */ s_v_wizards_waltz_desc_seqName,
+    /* Song Number   */ 2102
+};
+
+extern const u8 s_v_wizards_waltz_try_again_mid[];
+struct SongHeader s_v_wizards_waltz_try_again_seqData = {
+    /* MIDI Sequence */ s_v_wizards_waltz_try_again_mid,
+    /* Sound Player  */ SFX_PLAYER_4,
+    /* Bank Number   */ INST_BANK_TTS_TRY_AGAIN,
+    /* Volume        */ 127,
+    /* Priority      */ 127,
+    /* unk8          */ 0x40,
+    /* Song Title    */ s_v_wizards_waltz_try_again_seqName,
+    /* Song Number   */ 2103
+};
+
+extern const u8 s_v_wizards_waltz_ok_mid[];
+struct SongHeader s_v_wizards_waltz_ok_seqData = {
+    /* MIDI Sequence */ s_v_wizards_waltz_ok_mid,
+    /* Sound Player  */ SFX_PLAYER_4,
+    /* Bank Number   */ INST_BANK_TTS_OK,
+    /* Volume        */ 127,
+    /* Priority      */ 127,
+    /* unk8          */ 0x40,
+    /* Song Title    */ s_v_wizards_waltz_ok_seqName,
+    /* Song Number   */ 2104
+};
+
+extern const u8 s_v_wizards_waltz_superb_mid[];
+struct SongHeader s_v_wizards_waltz_superb_seqData = {
+    /* MIDI Sequence */ s_v_wizards_waltz_superb_mid,
+    /* Sound Player  */ SFX_PLAYER_4,
+    /* Bank Number   */ INST_BANK_TTS_SUPERB,
+    /* Volume        */ 127,
+    /* Priority      */ 127,
+    /* unk8          */ 0x40,
+    /* Song Title    */ s_v_wizards_waltz_superb_seqName,
+    /* Song Number   */ 2105
+};
+
+extern const u8 s_v_bunny_hop_desc_mid[];
+struct SongHeader s_v_bunny_hop_desc_seqData = {
+    /* MIDI Sequence */ s_v_bunny_hop_desc_mid,
+    /* Sound Player  */ SFX_PLAYER_6,
+    /* Bank Number   */ INST_BANK_TTS_DESC,
+    /* Volume        */ 127,
+    /* Priority      */ 127,
+    /* unk8          */ 0x40,
+    /* Song Title    */ s_v_bunny_hop_desc_seqName,
+    /* Song Number   */ 2106
+};
+
+extern const u8 s_v_bunny_hop_try_again_mid[];
+struct SongHeader s_v_bunny_hop_try_again_seqData = {
+    /* MIDI Sequence */ s_v_bunny_hop_try_again_mid,
+    /* Sound Player  */ SFX_PLAYER_4,
+    /* Bank Number   */ INST_BANK_TTS_TRY_AGAIN,
+    /* Volume        */ 127,
+    /* Priority      */ 127,
+    /* unk8          */ 0x40,
+    /* Song Title    */ s_v_bunny_hop_try_again_seqName,
+    /* Song Number   */ 2107
+};
+
+extern const u8 s_v_bunny_hop_ok_mid[];
+struct SongHeader s_v_bunny_hop_ok_seqData = {
+    /* MIDI Sequence */ s_v_bunny_hop_ok_mid,
+    /* Sound Player  */ SFX_PLAYER_4,
+    /* Bank Number   */ INST_BANK_TTS_OK,
+    /* Volume        */ 127,
+    /* Priority      */ 127,
+    /* unk8          */ 0x40,
+    /* Song Title    */ s_v_bunny_hop_ok_seqName,
+    /* Song Number   */ 2108
+};
+
+extern const u8 s_v_bunny_hop_superb_mid[];
+struct SongHeader s_v_bunny_hop_superb_seqData = {
+    /* MIDI Sequence */ s_v_bunny_hop_superb_mid,
+    /* Sound Player  */ SFX_PLAYER_4,
+    /* Bank Number   */ INST_BANK_TTS_SUPERB,
+    /* Volume        */ 127,
+    /* Priority      */ 127,
+    /* unk8          */ 0x40,
+    /* Song Title    */ s_v_bunny_hop_superb_seqName,
+    /* Song Number   */ 2109
+};
+
+extern const u8 s_v_fireworks_desc_mid[];
+struct SongHeader s_v_fireworks_desc_seqData = {
+    /* MIDI Sequence */ s_v_fireworks_desc_mid,
+    /* Sound Player  */ SFX_PLAYER_6,
+    /* Bank Number   */ INST_BANK_TTS_DESC,
+    /* Volume        */ 127,
+    /* Priority      */ 127,
+    /* unk8          */ 0x40,
+    /* Song Title    */ s_v_fireworks_desc_seqName,
+    /* Song Number   */ 2110
+};
+
+extern const u8 s_v_fireworks_try_again_mid[];
+struct SongHeader s_v_fireworks_try_again_seqData = {
+    /* MIDI Sequence */ s_v_fireworks_try_again_mid,
+    /* Sound Player  */ SFX_PLAYER_4,
+    /* Bank Number   */ INST_BANK_TTS_TRY_AGAIN,
+    /* Volume        */ 127,
+    /* Priority      */ 127,
+    /* unk8          */ 0x40,
+    /* Song Title    */ s_v_fireworks_try_again_seqName,
+    /* Song Number   */ 2111
+};
+
+extern const u8 s_v_fireworks_ok_mid[];
+struct SongHeader s_v_fireworks_ok_seqData = {
+    /* MIDI Sequence */ s_v_fireworks_ok_mid,
+    /* Sound Player  */ SFX_PLAYER_4,
+    /* Bank Number   */ INST_BANK_TTS_OK,
+    /* Volume        */ 127,
+    /* Priority      */ 127,
+    /* unk8          */ 0x40,
+    /* Song Title    */ s_v_fireworks_ok_seqName,
+    /* Song Number   */ 2112
+};
+
+extern const u8 s_v_fireworks_superb_mid[];
+struct SongHeader s_v_fireworks_superb_seqData = {
+    /* MIDI Sequence */ s_v_fireworks_superb_mid,
+    /* Sound Player  */ SFX_PLAYER_4,
+    /* Bank Number   */ INST_BANK_TTS_SUPERB,
+    /* Volume        */ 127,
+    /* Priority      */ 127,
+    /* unk8          */ 0x40,
+    /* Song Title    */ s_v_fireworks_superb_seqName,
+    /* Song Number   */ 2113
+};
+
+extern const u8 s_v_power_calligraphy_desc_mid[];
+struct SongHeader s_v_power_calligraphy_desc_seqData = {
+    /* MIDI Sequence */ s_v_power_calligraphy_desc_mid,
+    /* Sound Player  */ SFX_PLAYER_6,
+    /* Bank Number   */ INST_BANK_TTS_DESC,
+    /* Volume        */ 127,
+    /* Priority      */ 127,
+    /* unk8          */ 0x40,
+    /* Song Title    */ s_v_power_calligraphy_desc_seqName,
+    /* Song Number   */ 2114
+};
+
+extern const u8 s_v_power_calligraphy_try_again_mid[];
+struct SongHeader s_v_power_calligraphy_try_again_seqData = {
+    /* MIDI Sequence */ s_v_power_calligraphy_try_again_mid,
+    /* Sound Player  */ SFX_PLAYER_4,
+    /* Bank Number   */ INST_BANK_TTS_TRY_AGAIN,
+    /* Volume        */ 127,
+    /* Priority      */ 127,
+    /* unk8          */ 0x40,
+    /* Song Title    */ s_v_power_calligraphy_try_again_seqName,
+    /* Song Number   */ 2115
+};
+
+extern const u8 s_v_power_calligraphy_ok_mid[];
+struct SongHeader s_v_power_calligraphy_ok_seqData = {
+    /* MIDI Sequence */ s_v_power_calligraphy_ok_mid,
+    /* Sound Player  */ SFX_PLAYER_4,
+    /* Bank Number   */ INST_BANK_TTS_OK,
+    /* Volume        */ 127,
+    /* Priority      */ 127,
+    /* unk8          */ 0x40,
+    /* Song Title    */ s_v_power_calligraphy_ok_seqName,
+    /* Song Number   */ 2116
+};
+
+extern const u8 s_v_power_calligraphy_superb_mid[];
+struct SongHeader s_v_power_calligraphy_superb_seqData = {
+    /* MIDI Sequence */ s_v_power_calligraphy_superb_mid,
+    /* Sound Player  */ SFX_PLAYER_4,
+    /* Bank Number   */ INST_BANK_TTS_SUPERB,
+    /* Volume        */ 127,
+    /* Priority      */ 127,
+    /* unk8          */ 0x40,
+    /* Song Title    */ s_v_power_calligraphy_superb_seqName,
+    /* Song Number   */ 2117
+};
+
+extern const u8 s_v_power_calligraphy_2_desc_mid[];
+struct SongHeader s_v_power_calligraphy_2_desc_seqData = {
+    /* MIDI Sequence */ s_v_power_calligraphy_2_desc_mid,
+    /* Sound Player  */ SFX_PLAYER_6,
+    /* Bank Number   */ INST_BANK_TTS_DESC,
+    /* Volume        */ 127,
+    /* Priority      */ 127,
+    /* unk8          */ 0x40,
+    /* Song Title    */ s_v_power_calligraphy_2_desc_seqName,
+    /* Song Number   */ 2118
+};
+
+extern const u8 s_v_power_calligraphy_2_try_again_mid[];
+struct SongHeader s_v_power_calligraphy_2_try_again_seqData = {
+    /* MIDI Sequence */ s_v_power_calligraphy_2_try_again_mid,
+    /* Sound Player  */ SFX_PLAYER_4,
+    /* Bank Number   */ INST_BANK_TTS_TRY_AGAIN,
+    /* Volume        */ 127,
+    /* Priority      */ 127,
+    /* unk8          */ 0x40,
+    /* Song Title    */ s_v_power_calligraphy_2_try_again_seqName,
+    /* Song Number   */ 2119
+};
+
+extern const u8 s_v_power_calligraphy_2_ok_mid[];
+struct SongHeader s_v_power_calligraphy_2_ok_seqData = {
+    /* MIDI Sequence */ s_v_power_calligraphy_2_ok_mid,
+    /* Sound Player  */ SFX_PLAYER_4,
+    /* Bank Number   */ INST_BANK_TTS_OK,
+    /* Volume        */ 127,
+    /* Priority      */ 127,
+    /* unk8          */ 0x40,
+    /* Song Title    */ s_v_power_calligraphy_2_ok_seqName,
+    /* Song Number   */ 2120
+};
+
+extern const u8 s_v_power_calligraphy_2_superb_mid[];
+struct SongHeader s_v_power_calligraphy_2_superb_seqData = {
+    /* MIDI Sequence */ s_v_power_calligraphy_2_superb_mid,
+    /* Sound Player  */ SFX_PLAYER_4,
+    /* Bank Number   */ INST_BANK_TTS_SUPERB,
+    /* Volume        */ 127,
+    /* Priority      */ 127,
+    /* unk8          */ 0x40,
+    /* Song Title    */ s_v_power_calligraphy_2_superb_seqName,
+    /* Song Number   */ 2121
+};
+
+extern const u8 s_v_toss_boys_desc_mid[];
+struct SongHeader s_v_toss_boys_desc_seqData = {
+    /* MIDI Sequence */ s_v_toss_boys_desc_mid,
+    /* Sound Player  */ SFX_PLAYER_6,
+    /* Bank Number   */ INST_BANK_TTS_DESC,
+    /* Volume        */ 127,
+    /* Priority      */ 127,
+    /* unk8          */ 0x40,
+    /* Song Title    */ s_v_toss_boys_desc_seqName,
+    /* Song Number   */ 2122
+};
+
+extern const u8 s_v_toss_boys_try_again_mid[];
+struct SongHeader s_v_toss_boys_try_again_seqData = {
+    /* MIDI Sequence */ s_v_toss_boys_try_again_mid,
+    /* Sound Player  */ SFX_PLAYER_4,
+    /* Bank Number   */ INST_BANK_TTS_TRY_AGAIN,
+    /* Volume        */ 127,
+    /* Priority      */ 127,
+    /* unk8          */ 0x40,
+    /* Song Title    */ s_v_toss_boys_try_again_seqName,
+    /* Song Number   */ 2123
+};
+
+extern const u8 s_v_toss_boys_ok_mid[];
+struct SongHeader s_v_toss_boys_ok_seqData = {
+    /* MIDI Sequence */ s_v_toss_boys_ok_mid,
+    /* Sound Player  */ SFX_PLAYER_4,
+    /* Bank Number   */ INST_BANK_TTS_OK,
+    /* Volume        */ 127,
+    /* Priority      */ 127,
+    /* unk8          */ 0x40,
+    /* Song Title    */ s_v_toss_boys_ok_seqName,
+    /* Song Number   */ 2124
+};
+
+extern const u8 s_v_toss_boys_superb_mid[];
+struct SongHeader s_v_toss_boys_superb_seqData = {
+    /* MIDI Sequence */ s_v_toss_boys_superb_mid,
+    /* Sound Player  */ SFX_PLAYER_4,
+    /* Bank Number   */ INST_BANK_TTS_SUPERB,
+    /* Volume        */ 127,
+    /* Priority      */ 127,
+    /* unk8          */ 0x40,
+    /* Song Title    */ s_v_toss_boys_superb_seqName,
+    /* Song Number   */ 2125
+};
+
+extern const u8 s_v_toss_boys_2_desc_mid[];
+struct SongHeader s_v_toss_boys_2_desc_seqData = {
+    /* MIDI Sequence */ s_v_toss_boys_2_desc_mid,
+    /* Sound Player  */ SFX_PLAYER_6,
+    /* Bank Number   */ INST_BANK_TTS_DESC,
+    /* Volume        */ 127,
+    /* Priority      */ 127,
+    /* unk8          */ 0x40,
+    /* Song Title    */ s_v_toss_boys_2_desc_seqName,
+    /* Song Number   */ 2126
+};
+
+extern const u8 s_v_toss_boys_2_try_again_mid[];
+struct SongHeader s_v_toss_boys_2_try_again_seqData = {
+    /* MIDI Sequence */ s_v_toss_boys_2_try_again_mid,
+    /* Sound Player  */ SFX_PLAYER_4,
+    /* Bank Number   */ INST_BANK_TTS_TRY_AGAIN,
+    /* Volume        */ 127,
+    /* Priority      */ 127,
+    /* unk8          */ 0x40,
+    /* Song Title    */ s_v_toss_boys_2_try_again_seqName,
+    /* Song Number   */ 2127
+};
+
+extern const u8 s_v_toss_boys_2_ok_mid[];
+struct SongHeader s_v_toss_boys_2_ok_seqData = {
+    /* MIDI Sequence */ s_v_toss_boys_2_ok_mid,
+    /* Sound Player  */ SFX_PLAYER_4,
+    /* Bank Number   */ INST_BANK_TTS_OK,
+    /* Volume        */ 127,
+    /* Priority      */ 127,
+    /* unk8          */ 0x40,
+    /* Song Title    */ s_v_toss_boys_2_ok_seqName,
+    /* Song Number   */ 2128
+};
+
+extern const u8 s_v_toss_boys_2_superb_mid[];
+struct SongHeader s_v_toss_boys_2_superb_seqData = {
+    /* MIDI Sequence */ s_v_toss_boys_2_superb_mid,
+    /* Sound Player  */ SFX_PLAYER_4,
+    /* Bank Number   */ INST_BANK_TTS_SUPERB,
+    /* Volume        */ 127,
+    /* Priority      */ 127,
+    /* unk8          */ 0x40,
+    /* Song Title    */ s_v_toss_boys_2_superb_seqName,
+    /* Song Number   */ 2129
+};
+
+extern const u8 s_v_rat_race_desc_mid[];
+struct SongHeader s_v_rat_race_desc_seqData = {
+    /* MIDI Sequence */ s_v_rat_race_desc_mid,
+    /* Sound Player  */ SFX_PLAYER_6,
+    /* Bank Number   */ INST_BANK_TTS_DESC,
+    /* Volume        */ 127,
+    /* Priority      */ 127,
+    /* unk8          */ 0x40,
+    /* Song Title    */ s_v_rat_race_desc_seqName,
+    /* Song Number   */ 2130
+};
+
+extern const u8 s_v_rat_race_try_again_mid[];
+struct SongHeader s_v_rat_race_try_again_seqData = {
+    /* MIDI Sequence */ s_v_rat_race_try_again_mid,
+    /* Sound Player  */ SFX_PLAYER_4,
+    /* Bank Number   */ INST_BANK_TTS_TRY_AGAIN,
+    /* Volume        */ 127,
+    /* Priority      */ 127,
+    /* unk8          */ 0x40,
+    /* Song Title    */ s_v_rat_race_try_again_seqName,
+    /* Song Number   */ 2131
+};
+
+extern const u8 s_v_rat_race_ok_mid[];
+struct SongHeader s_v_rat_race_ok_seqData = {
+    /* MIDI Sequence */ s_v_rat_race_ok_mid,
+    /* Sound Player  */ SFX_PLAYER_4,
+    /* Bank Number   */ INST_BANK_TTS_OK,
+    /* Volume        */ 127,
+    /* Priority      */ 127,
+    /* unk8          */ 0x40,
+    /* Song Title    */ s_v_rat_race_ok_seqName,
+    /* Song Number   */ 2132
+};
+
+extern const u8 s_v_rat_race_superb_mid[];
+struct SongHeader s_v_rat_race_superb_seqData = {
+    /* MIDI Sequence */ s_v_rat_race_superb_mid,
+    /* Sound Player  */ SFX_PLAYER_4,
+    /* Bank Number   */ INST_BANK_TTS_SUPERB,
+    /* Volume        */ 127,
+    /* Priority      */ 127,
+    /* unk8          */ 0x40,
+    /* Song Title    */ s_v_rat_race_superb_seqName,
+    /* Song Number   */ 2133
+};
+
+extern const u8 s_v_tram_pauline_desc_mid[];
+struct SongHeader s_v_tram_pauline_desc_seqData = {
+    /* MIDI Sequence */ s_v_tram_pauline_desc_mid,
+    /* Sound Player  */ SFX_PLAYER_6,
+    /* Bank Number   */ INST_BANK_TTS_DESC,
+    /* Volume        */ 127,
+    /* Priority      */ 127,
+    /* unk8          */ 0x40,
+    /* Song Title    */ s_v_tram_pauline_desc_seqName,
+    /* Song Number   */ 2134
+};
+
+extern const u8 s_v_tram_pauline_try_again_mid[];
+struct SongHeader s_v_tram_pauline_try_again_seqData = {
+    /* MIDI Sequence */ s_v_tram_pauline_try_again_mid,
+    /* Sound Player  */ SFX_PLAYER_4,
+    /* Bank Number   */ INST_BANK_TTS_TRY_AGAIN,
+    /* Volume        */ 127,
+    /* Priority      */ 127,
+    /* unk8          */ 0x40,
+    /* Song Title    */ s_v_tram_pauline_try_again_seqName,
+    /* Song Number   */ 2135
+};
+
+extern const u8 s_v_tram_pauline_ok_mid[];
+struct SongHeader s_v_tram_pauline_ok_seqData = {
+    /* MIDI Sequence */ s_v_tram_pauline_ok_mid,
+    /* Sound Player  */ SFX_PLAYER_4,
+    /* Bank Number   */ INST_BANK_TTS_OK,
+    /* Volume        */ 127,
+    /* Priority      */ 127,
+    /* unk8          */ 0x40,
+    /* Song Title    */ s_v_tram_pauline_ok_seqName,
+    /* Song Number   */ 2136
+};
+
+extern const u8 s_v_tram_pauline_superb_mid[];
+struct SongHeader s_v_tram_pauline_superb_seqData = {
+    /* MIDI Sequence */ s_v_tram_pauline_superb_mid,
+    /* Sound Player  */ SFX_PLAYER_4,
+    /* Bank Number   */ INST_BANK_TTS_SUPERB,
+    /* Volume        */ 127,
+    /* Priority      */ 127,
+    /* unk8          */ 0x40,
+    /* Song Title    */ s_v_tram_pauline_superb_seqName,
+    /* Song Number   */ 2137
+};
+
+extern const u8 s_v_showtime_desc_mid[];
+struct SongHeader s_v_showtime_desc_seqData = {
+    /* MIDI Sequence */ s_v_showtime_desc_mid,
+    /* Sound Player  */ SFX_PLAYER_6,
+    /* Bank Number   */ INST_BANK_TTS_DESC,
+    /* Volume        */ 127,
+    /* Priority      */ 127,
+    /* unk8          */ 0x40,
+    /* Song Title    */ s_v_showtime_desc_seqName,
+    /* Song Number   */ 2138
+};
+
+extern const u8 s_v_showtime_try_again_mid[];
+struct SongHeader s_v_showtime_try_again_seqData = {
+    /* MIDI Sequence */ s_v_showtime_try_again_mid,
+    /* Sound Player  */ SFX_PLAYER_4,
+    /* Bank Number   */ INST_BANK_TTS_TRY_AGAIN,
+    /* Volume        */ 127,
+    /* Priority      */ 127,
+    /* unk8          */ 0x40,
+    /* Song Title    */ s_v_showtime_try_again_seqName,
+    /* Song Number   */ 2139
+};
+
+extern const u8 s_v_showtime_ok_mid[];
+struct SongHeader s_v_showtime_ok_seqData = {
+    /* MIDI Sequence */ s_v_showtime_ok_mid,
+    /* Sound Player  */ SFX_PLAYER_4,
+    /* Bank Number   */ INST_BANK_TTS_OK,
+    /* Volume        */ 127,
+    /* Priority      */ 127,
+    /* unk8          */ 0x40,
+    /* Song Title    */ s_v_showtime_ok_seqName,
+    /* Song Number   */ 2140
+};
+
+extern const u8 s_v_showtime_superb_mid[];
+struct SongHeader s_v_showtime_superb_seqData = {
+    /* MIDI Sequence */ s_v_showtime_superb_mid,
+    /* Sound Player  */ SFX_PLAYER_4,
+    /* Bank Number   */ INST_BANK_TTS_SUPERB,
+    /* Volume        */ 127,
+    /* Priority      */ 127,
+    /* unk8          */ 0x40,
+    /* Song Title    */ s_v_showtime_superb_seqName,
+    /* Song Number   */ 2141
+};
+
+extern const u8 s_v_space_dance_desc_mid[];
+struct SongHeader s_v_space_dance_desc_seqData = {
+    /* MIDI Sequence */ s_v_space_dance_desc_mid,
+    /* Sound Player  */ SFX_PLAYER_6,
+    /* Bank Number   */ INST_BANK_TTS_DESC,
+    /* Volume        */ 127,
+    /* Priority      */ 127,
+    /* unk8          */ 0x40,
+    /* Song Title    */ s_v_space_dance_desc_seqName,
+    /* Song Number   */ 2142
+};
+
+extern const u8 s_v_space_dance_try_again_mid[];
+struct SongHeader s_v_space_dance_try_again_seqData = {
+    /* MIDI Sequence */ s_v_space_dance_try_again_mid,
+    /* Sound Player  */ SFX_PLAYER_4,
+    /* Bank Number   */ INST_BANK_TTS_TRY_AGAIN,
+    /* Volume        */ 127,
+    /* Priority      */ 127,
+    /* unk8          */ 0x40,
+    /* Song Title    */ s_v_space_dance_try_again_seqName,
+    /* Song Number   */ 2143
+};
+
+extern const u8 s_v_space_dance_ok_mid[];
+struct SongHeader s_v_space_dance_ok_seqData = {
+    /* MIDI Sequence */ s_v_space_dance_ok_mid,
+    /* Sound Player  */ SFX_PLAYER_4,
+    /* Bank Number   */ INST_BANK_TTS_OK,
+    /* Volume        */ 127,
+    /* Priority      */ 127,
+    /* unk8          */ 0x40,
+    /* Song Title    */ s_v_space_dance_ok_seqName,
+    /* Song Number   */ 2144
+};
+
+extern const u8 s_v_space_dance_superb_mid[];
+struct SongHeader s_v_space_dance_superb_seqData = {
+    /* MIDI Sequence */ s_v_space_dance_superb_mid,
+    /* Sound Player  */ SFX_PLAYER_4,
+    /* Bank Number   */ INST_BANK_TTS_SUPERB,
+    /* Volume        */ 127,
+    /* Priority      */ 127,
+    /* unk8          */ 0x40,
+    /* Song Title    */ s_v_space_dance_superb_seqName,
+    /* Song Number   */ 2145
+};
+
+extern const u8 s_v_cosmic_dance_desc_mid[];
+struct SongHeader s_v_cosmic_dance_desc_seqData = {
+    /* MIDI Sequence */ s_v_cosmic_dance_desc_mid,
+    /* Sound Player  */ SFX_PLAYER_6,
+    /* Bank Number   */ INST_BANK_TTS_DESC,
+    /* Volume        */ 127,
+    /* Priority      */ 127,
+    /* unk8          */ 0x40,
+    /* Song Title    */ s_v_cosmic_dance_desc_seqName,
+    /* Song Number   */ 2146
+};
+
+extern const u8 s_v_cosmic_dance_try_again_mid[];
+struct SongHeader s_v_cosmic_dance_try_again_seqData = {
+    /* MIDI Sequence */ s_v_cosmic_dance_try_again_mid,
+    /* Sound Player  */ SFX_PLAYER_4,
+    /* Bank Number   */ INST_BANK_TTS_TRY_AGAIN,
+    /* Volume        */ 127,
+    /* Priority      */ 127,
+    /* unk8          */ 0x40,
+    /* Song Title    */ s_v_cosmic_dance_try_again_seqName,
+    /* Song Number   */ 2147
+};
+
+extern const u8 s_v_cosmic_dance_ok_mid[];
+struct SongHeader s_v_cosmic_dance_ok_seqData = {
+    /* MIDI Sequence */ s_v_cosmic_dance_ok_mid,
+    /* Sound Player  */ SFX_PLAYER_4,
+    /* Bank Number   */ INST_BANK_TTS_OK,
+    /* Volume        */ 127,
+    /* Priority      */ 127,
+    /* unk8          */ 0x40,
+    /* Song Title    */ s_v_cosmic_dance_ok_seqName,
+    /* Song Number   */ 2148
+};
+
+extern const u8 s_v_cosmic_dance_superb_mid[];
+struct SongHeader s_v_cosmic_dance_superb_seqData = {
+    /* MIDI Sequence */ s_v_cosmic_dance_superb_mid,
+    /* Sound Player  */ SFX_PLAYER_4,
+    /* Bank Number   */ INST_BANK_TTS_SUPERB,
+    /* Volume        */ 127,
+    /* Priority      */ 127,
+    /* unk8          */ 0x40,
+    /* Song Title    */ s_v_cosmic_dance_superb_seqName,
+    /* Song Number   */ 2149
+};
+
+extern const u8 s_v_rap_men_desc_mid[];
+struct SongHeader s_v_rap_men_desc_seqData = {
+    /* MIDI Sequence */ s_v_rap_men_desc_mid,
+    /* Sound Player  */ SFX_PLAYER_6,
+    /* Bank Number   */ INST_BANK_TTS_DESC,
+    /* Volume        */ 127,
+    /* Priority      */ 127,
+    /* unk8          */ 0x40,
+    /* Song Title    */ s_v_rap_men_desc_seqName,
+    /* Song Number   */ 2150
+};
+
+extern const u8 s_v_rap_men_try_again_mid[];
+struct SongHeader s_v_rap_men_try_again_seqData = {
+    /* MIDI Sequence */ s_v_rap_men_try_again_mid,
+    /* Sound Player  */ SFX_PLAYER_4,
+    /* Bank Number   */ INST_BANK_TTS_TRY_AGAIN,
+    /* Volume        */ 127,
+    /* Priority      */ 127,
+    /* unk8          */ 0x40,
+    /* Song Title    */ s_v_rap_men_try_again_seqName,
+    /* Song Number   */ 2151
+};
+
+extern const u8 s_v_rap_men_ok_mid[];
+struct SongHeader s_v_rap_men_ok_seqData = {
+    /* MIDI Sequence */ s_v_rap_men_ok_mid,
+    /* Sound Player  */ SFX_PLAYER_4,
+    /* Bank Number   */ INST_BANK_TTS_OK,
+    /* Volume        */ 127,
+    /* Priority      */ 127,
+    /* unk8          */ 0x40,
+    /* Song Title    */ s_v_rap_men_ok_seqName,
+    /* Song Number   */ 2152
+};
+
+extern const u8 s_v_rap_men_superb_mid[];
+struct SongHeader s_v_rap_men_superb_seqData = {
+    /* MIDI Sequence */ s_v_rap_men_superb_mid,
+    /* Sound Player  */ SFX_PLAYER_4,
+    /* Bank Number   */ INST_BANK_TTS_SUPERB,
+    /* Volume        */ 127,
+    /* Priority      */ 127,
+    /* unk8          */ 0x40,
+    /* Song Title    */ s_v_rap_men_superb_seqName,
+    /* Song Number   */ 2153
+};
+
+extern const u8 s_v_rap_women_desc_mid[];
+struct SongHeader s_v_rap_women_desc_seqData = {
+    /* MIDI Sequence */ s_v_rap_women_desc_mid,
+    /* Sound Player  */ SFX_PLAYER_6,
+    /* Bank Number   */ INST_BANK_TTS_DESC,
+    /* Volume        */ 127,
+    /* Priority      */ 127,
+    /* unk8          */ 0x40,
+    /* Song Title    */ s_v_rap_women_desc_seqName,
+    /* Song Number   */ 2154
+};
+
+extern const u8 s_v_rap_women_try_again_mid[];
+struct SongHeader s_v_rap_women_try_again_seqData = {
+    /* MIDI Sequence */ s_v_rap_women_try_again_mid,
+    /* Sound Player  */ SFX_PLAYER_4,
+    /* Bank Number   */ INST_BANK_TTS_TRY_AGAIN,
+    /* Volume        */ 127,
+    /* Priority      */ 127,
+    /* unk8          */ 0x40,
+    /* Song Title    */ s_v_rap_women_try_again_seqName,
+    /* Song Number   */ 2155
+};
+
+extern const u8 s_v_rap_women_ok_mid[];
+struct SongHeader s_v_rap_women_ok_seqData = {
+    /* MIDI Sequence */ s_v_rap_women_ok_mid,
+    /* Sound Player  */ SFX_PLAYER_4,
+    /* Bank Number   */ INST_BANK_TTS_OK,
+    /* Volume        */ 127,
+    /* Priority      */ 127,
+    /* unk8          */ 0x40,
+    /* Song Title    */ s_v_rap_women_ok_seqName,
+    /* Song Number   */ 2156
+};
+
+extern const u8 s_v_rap_women_superb_mid[];
+struct SongHeader s_v_rap_women_superb_seqData = {
+    /* MIDI Sequence */ s_v_rap_women_superb_mid,
+    /* Sound Player  */ SFX_PLAYER_4,
+    /* Bank Number   */ INST_BANK_TTS_SUPERB,
+    /* Volume        */ 127,
+    /* Priority      */ 127,
+    /* unk8          */ 0x40,
+    /* Song Title    */ s_v_rap_women_superb_seqName,
+    /* Song Number   */ 2157
+};
+
+extern const u8 s_v_quiz_show_desc_mid[];
+struct SongHeader s_v_quiz_show_desc_seqData = {
+    /* MIDI Sequence */ s_v_quiz_show_desc_mid,
+    /* Sound Player  */ SFX_PLAYER_6,
+    /* Bank Number   */ INST_BANK_TTS_DESC,
+    /* Volume        */ 127,
+    /* Priority      */ 127,
+    /* unk8          */ 0x40,
+    /* Song Title    */ s_v_quiz_show_desc_seqName,
+    /* Song Number   */ 2158
+};
+
+extern const u8 s_v_quiz_show_try_again_mid[];
+struct SongHeader s_v_quiz_show_try_again_seqData = {
+    /* MIDI Sequence */ s_v_quiz_show_try_again_mid,
+    /* Sound Player  */ SFX_PLAYER_4,
+    /* Bank Number   */ INST_BANK_TTS_TRY_AGAIN,
+    /* Volume        */ 127,
+    /* Priority      */ 127,
+    /* unk8          */ 0x40,
+    /* Song Title    */ s_v_quiz_show_try_again_seqName,
+    /* Song Number   */ 2159
+};
+
+extern const u8 s_v_quiz_show_ok_mid[];
+struct SongHeader s_v_quiz_show_ok_seqData = {
+    /* MIDI Sequence */ s_v_quiz_show_ok_mid,
+    /* Sound Player  */ SFX_PLAYER_4,
+    /* Bank Number   */ INST_BANK_TTS_OK,
+    /* Volume        */ 127,
+    /* Priority      */ 127,
+    /* unk8          */ 0x40,
+    /* Song Title    */ s_v_quiz_show_ok_seqName,
+    /* Song Number   */ 2160
+};
+
+extern const u8 s_v_quiz_show_superb_mid[];
+struct SongHeader s_v_quiz_show_superb_seqData = {
+    /* MIDI Sequence */ s_v_quiz_show_superb_mid,
+    /* Sound Player  */ SFX_PLAYER_4,
+    /* Bank Number   */ INST_BANK_TTS_SUPERB,
+    /* Volume        */ 127,
+    /* Priority      */ 127,
+    /* unk8          */ 0x40,
+    /* Song Title    */ s_v_quiz_show_superb_seqName,
+    /* Song Number   */ 2161
+};
+
+extern const u8 s_v_bon_odori_desc_mid[];
+struct SongHeader s_v_bon_odori_desc_seqData = {
+    /* MIDI Sequence */ s_v_bon_odori_desc_mid,
+    /* Sound Player  */ SFX_PLAYER_6,
+    /* Bank Number   */ INST_BANK_TTS_DESC,
+    /* Volume        */ 127,
+    /* Priority      */ 127,
+    /* unk8          */ 0x40,
+    /* Song Title    */ s_v_bon_odori_desc_seqName,
+    /* Song Number   */ 2162
+};
+
+extern const u8 s_v_bon_odori_try_again_mid[];
+struct SongHeader s_v_bon_odori_try_again_seqData = {
+    /* MIDI Sequence */ s_v_bon_odori_try_again_mid,
+    /* Sound Player  */ SFX_PLAYER_4,
+    /* Bank Number   */ INST_BANK_TTS_TRY_AGAIN,
+    /* Volume        */ 127,
+    /* Priority      */ 127,
+    /* unk8          */ 0x40,
+    /* Song Title    */ s_v_bon_odori_try_again_seqName,
+    /* Song Number   */ 2163
+};
+
+extern const u8 s_v_bon_odori_ok_mid[];
+struct SongHeader s_v_bon_odori_ok_seqData = {
+    /* MIDI Sequence */ s_v_bon_odori_ok_mid,
+    /* Sound Player  */ SFX_PLAYER_4,
+    /* Bank Number   */ INST_BANK_TTS_OK,
+    /* Volume        */ 127,
+    /* Priority      */ 127,
+    /* unk8          */ 0x40,
+    /* Song Title    */ s_v_bon_odori_ok_seqName,
+    /* Song Number   */ 2164
+};
+
+extern const u8 s_v_bon_odori_superb_mid[];
+struct SongHeader s_v_bon_odori_superb_seqData = {
+    /* MIDI Sequence */ s_v_bon_odori_superb_mid,
+    /* Sound Player  */ SFX_PLAYER_4,
+    /* Bank Number   */ INST_BANK_TTS_SUPERB,
+    /* Volume        */ 127,
+    /* Priority      */ 127,
+    /* unk8          */ 0x40,
+    /* Song Title    */ s_v_bon_odori_superb_seqName,
+    /* Song Number   */ 2165
+};
+
+extern const u8 s_v_bon_dance_desc_mid[];
+struct SongHeader s_v_bon_dance_desc_seqData = {
+    /* MIDI Sequence */ s_v_bon_dance_desc_mid,
+    /* Sound Player  */ SFX_PLAYER_6,
+    /* Bank Number   */ INST_BANK_TTS_DESC,
+    /* Volume        */ 127,
+    /* Priority      */ 127,
+    /* unk8          */ 0x40,
+    /* Song Title    */ s_v_bon_dance_desc_seqName,
+    /* Song Number   */ 2166
+};
+
+extern const u8 s_v_bon_dance_try_again_mid[];
+struct SongHeader s_v_bon_dance_try_again_seqData = {
+    /* MIDI Sequence */ s_v_bon_dance_try_again_mid,
+    /* Sound Player  */ SFX_PLAYER_4,
+    /* Bank Number   */ INST_BANK_TTS_TRY_AGAIN,
+    /* Volume        */ 127,
+    /* Priority      */ 127,
+    /* unk8          */ 0x40,
+    /* Song Title    */ s_v_bon_dance_try_again_seqName,
+    /* Song Number   */ 2167
+};
+
+extern const u8 s_v_bon_dance_ok_mid[];
+struct SongHeader s_v_bon_dance_ok_seqData = {
+    /* MIDI Sequence */ s_v_bon_dance_ok_mid,
+    /* Sound Player  */ SFX_PLAYER_4,
+    /* Bank Number   */ INST_BANK_TTS_OK,
+    /* Volume        */ 127,
+    /* Priority      */ 127,
+    /* unk8          */ 0x40,
+    /* Song Title    */ s_v_bon_dance_ok_seqName,
+    /* Song Number   */ 2168
+};
+
+extern const u8 s_v_bon_dance_superb_mid[];
+struct SongHeader s_v_bon_dance_superb_seqData = {
+    /* MIDI Sequence */ s_v_bon_dance_superb_mid,
+    /* Sound Player  */ SFX_PLAYER_4,
+    /* Bank Number   */ INST_BANK_TTS_SUPERB,
+    /* Volume        */ 127,
+    /* Priority      */ 127,
+    /* unk8          */ 0x40,
+    /* Song Title    */ s_v_bon_dance_superb_seqName,
+    /* Song Number   */ 2169
+};
+
+extern const u8 s_v_remix_1_desc_mid[];
+struct SongHeader s_v_remix_1_desc_seqData = {
+    /* MIDI Sequence */ s_v_remix_1_desc_mid,
+    /* Sound Player  */ SFX_PLAYER_6,
+    /* Bank Number   */ INST_BANK_TTS_DESC,
+    /* Volume        */ 127,
+    /* Priority      */ 127,
+    /* unk8          */ 0x40,
+    /* Song Title    */ s_v_remix_1_desc_seqName,
+    /* Song Number   */ 2170
+};
+
+extern const u8 s_v_remix_1_try_again_mid[];
+struct SongHeader s_v_remix_1_try_again_seqData = {
+    /* MIDI Sequence */ s_v_remix_1_try_again_mid,
+    /* Sound Player  */ SFX_PLAYER_4,
+    /* Bank Number   */ INST_BANK_TTS_TRY_AGAIN,
+    /* Volume        */ 127,
+    /* Priority      */ 127,
+    /* unk8          */ 0x40,
+    /* Song Title    */ s_v_remix_1_try_again_seqName,
+    /* Song Number   */ 2171
+};
+
+extern const u8 s_v_remix_1_ok_mid[];
+struct SongHeader s_v_remix_1_ok_seqData = {
+    /* MIDI Sequence */ s_v_remix_1_ok_mid,
+    /* Sound Player  */ SFX_PLAYER_4,
+    /* Bank Number   */ INST_BANK_TTS_OK,
+    /* Volume        */ 127,
+    /* Priority      */ 127,
+    /* unk8          */ 0x40,
+    /* Song Title    */ s_v_remix_1_ok_seqName,
+    /* Song Number   */ 2172
+};
+
+extern const u8 s_v_remix_1_superb_mid[];
+struct SongHeader s_v_remix_1_superb_seqData = {
+    /* MIDI Sequence */ s_v_remix_1_superb_mid,
+    /* Sound Player  */ SFX_PLAYER_4,
+    /* Bank Number   */ INST_BANK_TTS_SUPERB,
+    /* Volume        */ 127,
+    /* Priority      */ 127,
+    /* unk8          */ 0x40,
+    /* Song Title    */ s_v_remix_1_superb_seqName,
+    /* Song Number   */ 2173
+};
+
+extern const u8 s_v_remix_2_desc_mid[];
+struct SongHeader s_v_remix_2_desc_seqData = {
+    /* MIDI Sequence */ s_v_remix_2_desc_mid,
+    /* Sound Player  */ SFX_PLAYER_6,
+    /* Bank Number   */ INST_BANK_TTS_DESC,
+    /* Volume        */ 127,
+    /* Priority      */ 127,
+    /* unk8          */ 0x40,
+    /* Song Title    */ s_v_remix_2_desc_seqName,
+    /* Song Number   */ 2174
+};
+
+extern const u8 s_v_remix_2_try_again_mid[];
+struct SongHeader s_v_remix_2_try_again_seqData = {
+    /* MIDI Sequence */ s_v_remix_2_try_again_mid,
+    /* Sound Player  */ SFX_PLAYER_4,
+    /* Bank Number   */ INST_BANK_TTS_TRY_AGAIN,
+    /* Volume        */ 127,
+    /* Priority      */ 127,
+    /* unk8          */ 0x40,
+    /* Song Title    */ s_v_remix_2_try_again_seqName,
+    /* Song Number   */ 2175
+};
+
+extern const u8 s_v_remix_2_ok_mid[];
+struct SongHeader s_v_remix_2_ok_seqData = {
+    /* MIDI Sequence */ s_v_remix_2_ok_mid,
+    /* Sound Player  */ SFX_PLAYER_4,
+    /* Bank Number   */ INST_BANK_TTS_OK,
+    /* Volume        */ 127,
+    /* Priority      */ 127,
+    /* unk8          */ 0x40,
+    /* Song Title    */ s_v_remix_2_ok_seqName,
+    /* Song Number   */ 2176
+};
+
+extern const u8 s_v_remix_2_superb_mid[];
+struct SongHeader s_v_remix_2_superb_seqData = {
+    /* MIDI Sequence */ s_v_remix_2_superb_mid,
+    /* Sound Player  */ SFX_PLAYER_4,
+    /* Bank Number   */ INST_BANK_TTS_SUPERB,
+    /* Volume        */ 127,
+    /* Priority      */ 127,
+    /* unk8          */ 0x40,
+    /* Song Title    */ s_v_remix_2_superb_seqName,
+    /* Song Number   */ 2177
+};
+
+extern const u8 s_v_remix_3_desc_mid[];
+struct SongHeader s_v_remix_3_desc_seqData = {
+    /* MIDI Sequence */ s_v_remix_3_desc_mid,
+    /* Sound Player  */ SFX_PLAYER_6,
+    /* Bank Number   */ INST_BANK_TTS_DESC,
+    /* Volume        */ 127,
+    /* Priority      */ 127,
+    /* unk8          */ 0x40,
+    /* Song Title    */ s_v_remix_3_desc_seqName,
+    /* Song Number   */ 2178
+};
+
+extern const u8 s_v_remix_3_try_again_mid[];
+struct SongHeader s_v_remix_3_try_again_seqData = {
+    /* MIDI Sequence */ s_v_remix_3_try_again_mid,
+    /* Sound Player  */ SFX_PLAYER_4,
+    /* Bank Number   */ INST_BANK_TTS_TRY_AGAIN,
+    /* Volume        */ 127,
+    /* Priority      */ 127,
+    /* unk8          */ 0x40,
+    /* Song Title    */ s_v_remix_3_try_again_seqName,
+    /* Song Number   */ 2179
+};
+
+extern const u8 s_v_remix_3_ok_mid[];
+struct SongHeader s_v_remix_3_ok_seqData = {
+    /* MIDI Sequence */ s_v_remix_3_ok_mid,
+    /* Sound Player  */ SFX_PLAYER_4,
+    /* Bank Number   */ INST_BANK_TTS_OK,
+    /* Volume        */ 127,
+    /* Priority      */ 127,
+    /* unk8          */ 0x40,
+    /* Song Title    */ s_v_remix_3_ok_seqName,
+    /* Song Number   */ 2180
+};
+
+extern const u8 s_v_remix_3_superb_mid[];
+struct SongHeader s_v_remix_3_superb_seqData = {
+    /* MIDI Sequence */ s_v_remix_3_superb_mid,
+    /* Sound Player  */ SFX_PLAYER_4,
+    /* Bank Number   */ INST_BANK_TTS_SUPERB,
+    /* Volume        */ 127,
+    /* Priority      */ 127,
+    /* unk8          */ 0x40,
+    /* Song Title    */ s_v_remix_3_superb_seqName,
+    /* Song Number   */ 2181
+};
+
+extern const u8 s_v_remix_4_desc_mid[];
+struct SongHeader s_v_remix_4_desc_seqData = {
+    /* MIDI Sequence */ s_v_remix_4_desc_mid,
+    /* Sound Player  */ SFX_PLAYER_6,
+    /* Bank Number   */ INST_BANK_TTS_DESC,
+    /* Volume        */ 127,
+    /* Priority      */ 127,
+    /* unk8          */ 0x40,
+    /* Song Title    */ s_v_remix_4_desc_seqName,
+    /* Song Number   */ 2182
+};
+
+extern const u8 s_v_remix_4_try_again_mid[];
+struct SongHeader s_v_remix_4_try_again_seqData = {
+    /* MIDI Sequence */ s_v_remix_4_try_again_mid,
+    /* Sound Player  */ SFX_PLAYER_4,
+    /* Bank Number   */ INST_BANK_TTS_TRY_AGAIN,
+    /* Volume        */ 127,
+    /* Priority      */ 127,
+    /* unk8          */ 0x40,
+    /* Song Title    */ s_v_remix_4_try_again_seqName,
+    /* Song Number   */ 2183
+};
+
+extern const u8 s_v_remix_4_ok_mid[];
+struct SongHeader s_v_remix_4_ok_seqData = {
+    /* MIDI Sequence */ s_v_remix_4_ok_mid,
+    /* Sound Player  */ SFX_PLAYER_4,
+    /* Bank Number   */ INST_BANK_TTS_OK,
+    /* Volume        */ 127,
+    /* Priority      */ 127,
+    /* unk8          */ 0x40,
+    /* Song Title    */ s_v_remix_4_ok_seqName,
+    /* Song Number   */ 2184
+};
+
+extern const u8 s_v_remix_4_superb_mid[];
+struct SongHeader s_v_remix_4_superb_seqData = {
+    /* MIDI Sequence */ s_v_remix_4_superb_mid,
+    /* Sound Player  */ SFX_PLAYER_4,
+    /* Bank Number   */ INST_BANK_TTS_SUPERB,
+    /* Volume        */ 127,
+    /* Priority      */ 127,
+    /* unk8          */ 0x40,
+    /* Song Title    */ s_v_remix_4_superb_seqName,
+    /* Song Number   */ 2185
+};
+
+extern const u8 s_v_remix_5_desc_mid[];
+struct SongHeader s_v_remix_5_desc_seqData = {
+    /* MIDI Sequence */ s_v_remix_5_desc_mid,
+    /* Sound Player  */ SFX_PLAYER_6,
+    /* Bank Number   */ INST_BANK_TTS_DESC,
+    /* Volume        */ 127,
+    /* Priority      */ 127,
+    /* unk8          */ 0x40,
+    /* Song Title    */ s_v_remix_5_desc_seqName,
+    /* Song Number   */ 2186
+};
+
+extern const u8 s_v_remix_5_try_again_mid[];
+struct SongHeader s_v_remix_5_try_again_seqData = {
+    /* MIDI Sequence */ s_v_remix_5_try_again_mid,
+    /* Sound Player  */ SFX_PLAYER_4,
+    /* Bank Number   */ INST_BANK_TTS_TRY_AGAIN,
+    /* Volume        */ 127,
+    /* Priority      */ 127,
+    /* unk8          */ 0x40,
+    /* Song Title    */ s_v_remix_5_try_again_seqName,
+    /* Song Number   */ 2187
+};
+
+extern const u8 s_v_remix_5_ok_mid[];
+struct SongHeader s_v_remix_5_ok_seqData = {
+    /* MIDI Sequence */ s_v_remix_5_ok_mid,
+    /* Sound Player  */ SFX_PLAYER_4,
+    /* Bank Number   */ INST_BANK_TTS_OK,
+    /* Volume        */ 127,
+    /* Priority      */ 127,
+    /* unk8          */ 0x40,
+    /* Song Title    */ s_v_remix_5_ok_seqName,
+    /* Song Number   */ 2188
+};
+
+extern const u8 s_v_remix_5_superb_mid[];
+struct SongHeader s_v_remix_5_superb_seqData = {
+    /* MIDI Sequence */ s_v_remix_5_superb_mid,
+    /* Sound Player  */ SFX_PLAYER_4,
+    /* Bank Number   */ INST_BANK_TTS_SUPERB,
+    /* Volume        */ 127,
+    /* Priority      */ 127,
+    /* unk8          */ 0x40,
+    /* Song Title    */ s_v_remix_5_superb_seqName,
+    /* Song Number   */ 2189
+};
+
+extern const u8 s_v_remix_6_desc_mid[];
+struct SongHeader s_v_remix_6_desc_seqData = {
+    /* MIDI Sequence */ s_v_remix_6_desc_mid,
+    /* Sound Player  */ SFX_PLAYER_6,
+    /* Bank Number   */ INST_BANK_TTS_DESC,
+    /* Volume        */ 127,
+    /* Priority      */ 127,
+    /* unk8          */ 0x40,
+    /* Song Title    */ s_v_remix_6_desc_seqName,
+    /* Song Number   */ 2190
+};
+
+extern const u8 s_v_remix_6_try_again_mid[];
+struct SongHeader s_v_remix_6_try_again_seqData = {
+    /* MIDI Sequence */ s_v_remix_6_try_again_mid,
+    /* Sound Player  */ SFX_PLAYER_4,
+    /* Bank Number   */ INST_BANK_TTS_TRY_AGAIN,
+    /* Volume        */ 127,
+    /* Priority      */ 127,
+    /* unk8          */ 0x40,
+    /* Song Title    */ s_v_remix_6_try_again_seqName,
+    /* Song Number   */ 2191
+};
+
+extern const u8 s_v_remix_6_ok_mid[];
+struct SongHeader s_v_remix_6_ok_seqData = {
+    /* MIDI Sequence */ s_v_remix_6_ok_mid,
+    /* Sound Player  */ SFX_PLAYER_4,
+    /* Bank Number   */ INST_BANK_TTS_OK,
+    /* Volume        */ 127,
+    /* Priority      */ 127,
+    /* unk8          */ 0x40,
+    /* Song Title    */ s_v_remix_6_ok_seqName,
+    /* Song Number   */ 2192
+};
+
+extern const u8 s_v_remix_6_superb_mid[];
+struct SongHeader s_v_remix_6_superb_seqData = {
+    /* MIDI Sequence */ s_v_remix_6_superb_mid,
+    /* Sound Player  */ SFX_PLAYER_4,
+    /* Bank Number   */ INST_BANK_TTS_SUPERB,
+    /* Volume        */ 127,
+    /* Priority      */ 127,
+    /* unk8          */ 0x40,
+    /* Song Title    */ s_v_remix_6_superb_seqName,
+    /* Song Number   */ 2193
+};
+
+extern const u8 s_v_remix_7_desc_mid[];
+struct SongHeader s_v_remix_7_desc_seqData = {
+    /* MIDI Sequence */ s_v_remix_7_desc_mid,
+    /* Sound Player  */ SFX_PLAYER_6,
+    /* Bank Number   */ INST_BANK_TTS_DESC,
+    /* Volume        */ 127,
+    /* Priority      */ 127,
+    /* unk8          */ 0x40,
+    /* Song Title    */ s_v_remix_7_desc_seqName,
+    /* Song Number   */ 2194
+};
+
+extern const u8 s_v_remix_7_try_again_mid[];
+struct SongHeader s_v_remix_7_try_again_seqData = {
+    /* MIDI Sequence */ s_v_remix_7_try_again_mid,
+    /* Sound Player  */ SFX_PLAYER_4,
+    /* Bank Number   */ INST_BANK_TTS_TRY_AGAIN,
+    /* Volume        */ 127,
+    /* Priority      */ 127,
+    /* unk8          */ 0x40,
+    /* Song Title    */ s_v_remix_7_try_again_seqName,
+    /* Song Number   */ 2195
+};
+
+extern const u8 s_v_remix_7_ok_mid[];
+struct SongHeader s_v_remix_7_ok_seqData = {
+    /* MIDI Sequence */ s_v_remix_7_ok_mid,
+    /* Sound Player  */ SFX_PLAYER_4,
+    /* Bank Number   */ INST_BANK_TTS_OK,
+    /* Volume        */ 127,
+    /* Priority      */ 127,
+    /* unk8          */ 0x40,
+    /* Song Title    */ s_v_remix_7_ok_seqName,
+    /* Song Number   */ 2196
+};
+
+extern const u8 s_v_remix_7_superb_mid[];
+struct SongHeader s_v_remix_7_superb_seqData = {
+    /* MIDI Sequence */ s_v_remix_7_superb_mid,
+    /* Sound Player  */ SFX_PLAYER_4,
+    /* Bank Number   */ INST_BANK_TTS_SUPERB,
+    /* Volume        */ 127,
+    /* Priority      */ 127,
+    /* unk8          */ 0x40,
+    /* Song Title    */ s_v_remix_7_superb_seqName,
+    /* Song Number   */ 2197
+};
+
+extern const u8 s_v_remix_8_desc_mid[];
+struct SongHeader s_v_remix_8_desc_seqData = {
+    /* MIDI Sequence */ s_v_remix_8_desc_mid,
+    /* Sound Player  */ SFX_PLAYER_6,
+    /* Bank Number   */ INST_BANK_TTS_DESC,
+    /* Volume        */ 127,
+    /* Priority      */ 127,
+    /* unk8          */ 0x40,
+    /* Song Title    */ s_v_remix_8_desc_seqName,
+    /* Song Number   */ 2198
+};
+
+extern const u8 s_v_remix_8_try_again_mid[];
+struct SongHeader s_v_remix_8_try_again_seqData = {
+    /* MIDI Sequence */ s_v_remix_8_try_again_mid,
+    /* Sound Player  */ SFX_PLAYER_4,
+    /* Bank Number   */ INST_BANK_TTS_TRY_AGAIN,
+    /* Volume        */ 127,
+    /* Priority      */ 127,
+    /* unk8          */ 0x40,
+    /* Song Title    */ s_v_remix_8_try_again_seqName,
+    /* Song Number   */ 2199
+};
+
+extern const u8 s_v_remix_8_ok_mid[];
+struct SongHeader s_v_remix_8_ok_seqData = {
+    /* MIDI Sequence */ s_v_remix_8_ok_mid,
+    /* Sound Player  */ SFX_PLAYER_4,
+    /* Bank Number   */ INST_BANK_TTS_OK,
+    /* Volume        */ 127,
+    /* Priority      */ 127,
+    /* unk8          */ 0x40,
+    /* Song Title    */ s_v_remix_8_ok_seqName,
+    /* Song Number   */ 2200
+};
+
+extern const u8 s_v_remix_8_superb_mid[];
+struct SongHeader s_v_remix_8_superb_seqData = {
+    /* MIDI Sequence */ s_v_remix_8_superb_mid,
+    /* Sound Player  */ SFX_PLAYER_4,
+    /* Bank Number   */ INST_BANK_TTS_SUPERB,
+    /* Volume        */ 127,
+    /* Priority      */ 127,
+    /* unk8          */ 0x40,
+    /* Song Title    */ s_v_remix_8_superb_seqName,
+    /* Song Number   */ 2201
+};
+
+extern const u8 s_v_cafe_desc_mid[];
+struct SongHeader s_v_cafe_desc_seqData = {
+    /* MIDI Sequence */ s_v_cafe_desc_mid,
+    /* Sound Player  */ SFX_PLAYER_6,
+    /* Bank Number   */ INST_BANK_TTS_DESC,
+    /* Volume        */ 127,
+    /* Priority      */ 127,
+    /* unk8          */ 0x40,
+    /* Song Title    */ s_v_cafe_desc_seqName,
+    /* Song Number   */ 2202
+};
+
+extern const u8 s_v_rhythm_toys_desc_mid[];
+struct SongHeader s_v_rhythm_toys_desc_seqData = {
+    /* MIDI Sequence */ s_v_rhythm_toys_desc_mid,
+    /* Sound Player  */ SFX_PLAYER_6,
+    /* Bank Number   */ INST_BANK_TTS_DESC,
+    /* Volume        */ 127,
+    /* Priority      */ 127,
+    /* unk8          */ 0x40,
+    /* Song Title    */ s_v_rhythm_toys_desc_seqName,
+    /* Song Number   */ 2203
+};
+
+extern const u8 s_v_endless_games_desc_mid[];
+struct SongHeader s_v_endless_games_desc_seqData = {
+    /* MIDI Sequence */ s_v_endless_games_desc_mid,
+    /* Sound Player  */ SFX_PLAYER_6,
+    /* Bank Number   */ INST_BANK_TTS_DESC,
+    /* Volume        */ 127,
+    /* Priority      */ 127,
+    /* unk8          */ 0x40,
+    /* Song Title    */ s_v_endless_games_desc_seqName,
+    /* Song Number   */ 2204
+};
+
+extern const u8 s_v_drum_lessons_desc_mid[];
+struct SongHeader s_v_drum_lessons_desc_seqData = {
+    /* MIDI Sequence */ s_v_drum_lessons_desc_mid,
+    /* Sound Player  */ SFX_PLAYER_6,
+    /* Bank Number   */ INST_BANK_TTS_DESC,
+    /* Volume        */ 127,
+    /* Priority      */ 127,
+    /* unk8          */ 0x40,
+    /* Song Title    */ s_v_drum_lessons_desc_seqName,
+    /* Song Number   */ 2205
+};
+
+extern const u8 s_v_staff_credit_desc_mid[];
+struct SongHeader s_v_staff_credit_desc_seqData = {
+    /* MIDI Sequence */ s_v_staff_credit_desc_mid,
+    /* Sound Player  */ SFX_PLAYER_6,
+    /* Bank Number   */ INST_BANK_TTS_DESC,
+    /* Volume        */ 127,
+    /* Priority      */ 127,
+    /* unk8          */ 0x40,
+    /* Song Title    */ s_v_staff_credit_desc_seqName,
+    /* Song Number   */ 2206
+};
+
+extern const u8 s_v_live_menu_desc_mid[];
+struct SongHeader s_v_live_menu_desc_seqData = {
+    /* MIDI Sequence */ s_v_live_menu_desc_mid,
+    /* Sound Player  */ SFX_PLAYER_6,
+    /* Bank Number   */ INST_BANK_TTS_DESC,
+    /* Volume        */ 127,
+    /* Priority      */ 127,
+    /* unk8          */ 0x40,
+    /* Song Title    */ s_v_live_menu_desc_seqName,
+    /* Song Number   */ 2207
+};
+
+extern const u8 s_v_live_menu_try_again_mid[];
+struct SongHeader s_v_live_menu_try_again_seqData = {
+    /* MIDI Sequence */ s_v_live_menu_try_again_mid,
+    /* Sound Player  */ SFX_PLAYER_4,
+    /* Bank Number   */ INST_BANK_TTS_TRY_AGAIN,
+    /* Volume        */ 127,
+    /* Priority      */ 127,
+    /* unk8          */ 0x40,
+    /* Song Title    */ s_v_live_menu_try_again_seqName,
+    /* Song Number   */ 2208
+};
+
+extern const u8 s_v_live_menu_ok_mid[];
+struct SongHeader s_v_live_menu_ok_seqData = {
+    /* MIDI Sequence */ s_v_live_menu_ok_mid,
+    /* Sound Player  */ SFX_PLAYER_4,
+    /* Bank Number   */ INST_BANK_TTS_OK,
+    /* Volume        */ 127,
+    /* Priority      */ 127,
+    /* unk8          */ 0x40,
+    /* Song Title    */ s_v_live_menu_ok_seqName,
+    /* Song Number   */ 2209
+};
+
+extern const u8 s_v_live_menu_superb_mid[];
+struct SongHeader s_v_live_menu_superb_seqData = {
+    /* MIDI Sequence */ s_v_live_menu_superb_mid,
+    /* Sound Player  */ SFX_PLAYER_4,
+    /* Bank Number   */ INST_BANK_TTS_SUPERB,
+    /* Volume        */ 127,
+    /* Priority      */ 127,
+    /* unk8          */ 0x40,
+    /* Song Title    */ s_v_live_menu_superb_seqName,
+    /* Song Number   */ 2210
+};
+
+extern const u8 s_v_karate_man_extra_desc_mid[];
+struct SongHeader s_v_karate_man_extra_desc_seqData = {
+    /* MIDI Sequence */ s_v_karate_man_extra_desc_mid,
+    /* Sound Player  */ SFX_PLAYER_6,
+    /* Bank Number   */ INST_BANK_TTS_DESC,
+    /* Volume        */ 127,
+    /* Priority      */ 127,
+    /* unk8          */ 0x40,
+    /* Song Title    */ s_v_karate_man_extra_desc_seqName,
+    /* Song Number   */ 2211
+};
+
+extern const u8 s_v_karate_man_extra_try_again_mid[];
+struct SongHeader s_v_karate_man_extra_try_again_seqData = {
+    /* MIDI Sequence */ s_v_karate_man_extra_try_again_mid,
+    /* Sound Player  */ SFX_PLAYER_4,
+    /* Bank Number   */ INST_BANK_TTS_TRY_AGAIN,
+    /* Volume        */ 127,
+    /* Priority      */ 127,
+    /* unk8          */ 0x40,
+    /* Song Title    */ s_v_karate_man_extra_try_again_seqName,
+    /* Song Number   */ 2212
+};
+
+extern const u8 s_v_karate_man_extra_ok_mid[];
+struct SongHeader s_v_karate_man_extra_ok_seqData = {
+    /* MIDI Sequence */ s_v_karate_man_extra_ok_mid,
+    /* Sound Player  */ SFX_PLAYER_4,
+    /* Bank Number   */ INST_BANK_TTS_OK,
+    /* Volume        */ 127,
+    /* Priority      */ 127,
+    /* unk8          */ 0x40,
+    /* Song Title    */ s_v_karate_man_extra_ok_seqName,
+    /* Song Number   */ 2213
+};
+
+extern const u8 s_v_karate_man_extra_superb_mid[];
+struct SongHeader s_v_karate_man_extra_superb_seqData = {
+    /* MIDI Sequence */ s_v_karate_man_extra_superb_mid,
+    /* Sound Player  */ SFX_PLAYER_4,
+    /* Bank Number   */ INST_BANK_TTS_SUPERB,
+    /* Volume        */ 127,
+    /* Priority      */ 127,
+    /* unk8          */ 0x40,
+    /* Song Title    */ s_v_karate_man_extra_superb_seqName,
+    /* Song Number   */ 2214
+};
+
+extern const u8 s_v_rhythm_tweezers_extra_desc_mid[];
+struct SongHeader s_v_rhythm_tweezers_extra_desc_seqData = {
+    /* MIDI Sequence */ s_v_rhythm_tweezers_extra_desc_mid,
+    /* Sound Player  */ SFX_PLAYER_6,
+    /* Bank Number   */ INST_BANK_TTS_DESC,
+    /* Volume        */ 127,
+    /* Priority      */ 127,
+    /* unk8          */ 0x40,
+    /* Song Title    */ s_v_rhythm_tweezers_extra_desc_seqName,
+    /* Song Number   */ 2215
+};
+
+extern const u8 s_v_rhythm_tweezers_extra_try_again_mid[];
+struct SongHeader s_v_rhythm_tweezers_extra_try_again_seqData = {
+    /* MIDI Sequence */ s_v_rhythm_tweezers_extra_try_again_mid,
+    /* Sound Player  */ SFX_PLAYER_4,
+    /* Bank Number   */ INST_BANK_TTS_TRY_AGAIN,
+    /* Volume        */ 127,
+    /* Priority      */ 127,
+    /* unk8          */ 0x40,
+    /* Song Title    */ s_v_rhythm_tweezers_extra_try_again_seqName,
+    /* Song Number   */ 2216
+};
+
+extern const u8 s_v_rhythm_tweezers_extra_ok_mid[];
+struct SongHeader s_v_rhythm_tweezers_extra_ok_seqData = {
+    /* MIDI Sequence */ s_v_rhythm_tweezers_extra_ok_mid,
+    /* Sound Player  */ SFX_PLAYER_4,
+    /* Bank Number   */ INST_BANK_TTS_OK,
+    /* Volume        */ 127,
+    /* Priority      */ 127,
+    /* unk8          */ 0x40,
+    /* Song Title    */ s_v_rhythm_tweezers_extra_ok_seqName,
+    /* Song Number   */ 2217
+};
+
+extern const u8 s_v_rhythm_tweezers_extra_superb_mid[];
+struct SongHeader s_v_rhythm_tweezers_extra_superb_seqData = {
+    /* MIDI Sequence */ s_v_rhythm_tweezers_extra_superb_mid,
+    /* Sound Player  */ SFX_PLAYER_4,
+    /* Bank Number   */ INST_BANK_TTS_SUPERB,
+    /* Volume        */ 127,
+    /* Priority      */ 127,
+    /* unk8          */ 0x40,
+    /* Song Title    */ s_v_rhythm_tweezers_extra_superb_seqName,
+    /* Song Number   */ 2218
+};
+
+extern const u8 s_v_marching_orders_extra_desc_mid[];
+struct SongHeader s_v_marching_orders_extra_desc_seqData = {
+    /* MIDI Sequence */ s_v_marching_orders_extra_desc_mid,
+    /* Sound Player  */ SFX_PLAYER_6,
+    /* Bank Number   */ INST_BANK_TTS_DESC,
+    /* Volume        */ 127,
+    /* Priority      */ 127,
+    /* unk8          */ 0x40,
+    /* Song Title    */ s_v_marching_orders_extra_desc_seqName,
+    /* Song Number   */ 2219
+};
+
+extern const u8 s_v_marching_orders_extra_try_again_mid[];
+struct SongHeader s_v_marching_orders_extra_try_again_seqData = {
+    /* MIDI Sequence */ s_v_marching_orders_extra_try_again_mid,
+    /* Sound Player  */ SFX_PLAYER_4,
+    /* Bank Number   */ INST_BANK_TTS_TRY_AGAIN,
+    /* Volume        */ 127,
+    /* Priority      */ 127,
+    /* unk8          */ 0x40,
+    /* Song Title    */ s_v_marching_orders_extra_try_again_seqName,
+    /* Song Number   */ 2220
+};
+
+extern const u8 s_v_marching_orders_extra_ok_mid[];
+struct SongHeader s_v_marching_orders_extra_ok_seqData = {
+    /* MIDI Sequence */ s_v_marching_orders_extra_ok_mid,
+    /* Sound Player  */ SFX_PLAYER_4,
+    /* Bank Number   */ INST_BANK_TTS_OK,
+    /* Volume        */ 127,
+    /* Priority      */ 127,
+    /* unk8          */ 0x40,
+    /* Song Title    */ s_v_marching_orders_extra_ok_seqName,
+    /* Song Number   */ 2221
+};
+
+extern const u8 s_v_marching_orders_extra_superb_mid[];
+struct SongHeader s_v_marching_orders_extra_superb_seqData = {
+    /* MIDI Sequence */ s_v_marching_orders_extra_superb_mid,
+    /* Sound Player  */ SFX_PLAYER_4,
+    /* Bank Number   */ INST_BANK_TTS_SUPERB,
+    /* Volume        */ 127,
+    /* Priority      */ 127,
+    /* unk8          */ 0x40,
+    /* Song Title    */ s_v_marching_orders_extra_superb_seqName,
+    /* Song Number   */ 2222
+};
+
+extern const u8 s_v_spaceball_extra_desc_mid[];
+struct SongHeader s_v_spaceball_extra_desc_seqData = {
+    /* MIDI Sequence */ s_v_spaceball_extra_desc_mid,
+    /* Sound Player  */ SFX_PLAYER_6,
+    /* Bank Number   */ INST_BANK_TTS_DESC,
+    /* Volume        */ 127,
+    /* Priority      */ 127,
+    /* unk8          */ 0x40,
+    /* Song Title    */ s_v_spaceball_extra_desc_seqName,
+    /* Song Number   */ 2223
+};
+
+extern const u8 s_v_spaceball_extra_try_again_mid[];
+struct SongHeader s_v_spaceball_extra_try_again_seqData = {
+    /* MIDI Sequence */ s_v_spaceball_extra_try_again_mid,
+    /* Sound Player  */ SFX_PLAYER_4,
+    /* Bank Number   */ INST_BANK_TTS_TRY_AGAIN,
+    /* Volume        */ 127,
+    /* Priority      */ 127,
+    /* unk8          */ 0x40,
+    /* Song Title    */ s_v_spaceball_extra_try_again_seqName,
+    /* Song Number   */ 2224
+};
+
+extern const u8 s_v_spaceball_extra_ok_mid[];
+struct SongHeader s_v_spaceball_extra_ok_seqData = {
+    /* MIDI Sequence */ s_v_spaceball_extra_ok_mid,
+    /* Sound Player  */ SFX_PLAYER_4,
+    /* Bank Number   */ INST_BANK_TTS_OK,
+    /* Volume        */ 127,
+    /* Priority      */ 127,
+    /* unk8          */ 0x40,
+    /* Song Title    */ s_v_spaceball_extra_ok_seqName,
+    /* Song Number   */ 2225
+};
+
+extern const u8 s_v_spaceball_extra_superb_mid[];
+struct SongHeader s_v_spaceball_extra_superb_seqData = {
+    /* MIDI Sequence */ s_v_spaceball_extra_superb_mid,
+    /* Sound Player  */ SFX_PLAYER_4,
+    /* Bank Number   */ INST_BANK_TTS_SUPERB,
+    /* Volume        */ 127,
+    /* Priority      */ 127,
+    /* unk8          */ 0x40,
+    /* Song Title    */ s_v_spaceball_extra_superb_seqName,
+    /* Song Number   */ 2226
+};
+
+extern const u8 s_v_clappy_trio_extra_desc_mid[];
+struct SongHeader s_v_clappy_trio_extra_desc_seqData = {
+    /* MIDI Sequence */ s_v_clappy_trio_extra_desc_mid,
+    /* Sound Player  */ SFX_PLAYER_6,
+    /* Bank Number   */ INST_BANK_TTS_DESC,
+    /* Volume        */ 127,
+    /* Priority      */ 127,
+    /* unk8          */ 0x40,
+    /* Song Title    */ s_v_clappy_trio_extra_desc_seqName,
+    /* Song Number   */ 2227
+};
+
+extern const u8 s_v_clappy_trio_extra_try_again_mid[];
+struct SongHeader s_v_clappy_trio_extra_try_again_seqData = {
+    /* MIDI Sequence */ s_v_clappy_trio_extra_try_again_mid,
+    /* Sound Player  */ SFX_PLAYER_4,
+    /* Bank Number   */ INST_BANK_TTS_TRY_AGAIN,
+    /* Volume        */ 127,
+    /* Priority      */ 127,
+    /* unk8          */ 0x40,
+    /* Song Title    */ s_v_clappy_trio_extra_try_again_seqName,
+    /* Song Number   */ 2228
+};
+
+extern const u8 s_v_clappy_trio_extra_ok_mid[];
+struct SongHeader s_v_clappy_trio_extra_ok_seqData = {
+    /* MIDI Sequence */ s_v_clappy_trio_extra_ok_mid,
+    /* Sound Player  */ SFX_PLAYER_4,
+    /* Bank Number   */ INST_BANK_TTS_OK,
+    /* Volume        */ 127,
+    /* Priority      */ 127,
+    /* unk8          */ 0x40,
+    /* Song Title    */ s_v_clappy_trio_extra_ok_seqName,
+    /* Song Number   */ 2229
+};
+
+extern const u8 s_v_clappy_trio_extra_superb_mid[];
+struct SongHeader s_v_clappy_trio_extra_superb_seqData = {
+    /* MIDI Sequence */ s_v_clappy_trio_extra_superb_mid,
+    /* Sound Player  */ SFX_PLAYER_4,
+    /* Bank Number   */ INST_BANK_TTS_SUPERB,
+    /* Volume        */ 127,
+    /* Priority      */ 127,
+    /* unk8          */ 0x40,
+    /* Song Title    */ s_v_clappy_trio_extra_superb_seqName,
+    /* Song Number   */ 2230
+};
+
+extern const u8 s_v_remix_1_extra_desc_mid[];
+struct SongHeader s_v_remix_1_extra_desc_seqData = {
+    /* MIDI Sequence */ s_v_remix_1_extra_desc_mid,
+    /* Sound Player  */ SFX_PLAYER_6,
+    /* Bank Number   */ INST_BANK_TTS_DESC,
+    /* Volume        */ 127,
+    /* Priority      */ 127,
+    /* unk8          */ 0x40,
+    /* Song Title    */ s_v_remix_1_extra_desc_seqName,
+    /* Song Number   */ 2231
+};
+
+extern const u8 s_v_remix_1_extra_try_again_mid[];
+struct SongHeader s_v_remix_1_extra_try_again_seqData = {
+    /* MIDI Sequence */ s_v_remix_1_extra_try_again_mid,
+    /* Sound Player  */ SFX_PLAYER_4,
+    /* Bank Number   */ INST_BANK_TTS_TRY_AGAIN,
+    /* Volume        */ 127,
+    /* Priority      */ 127,
+    /* unk8          */ 0x40,
+    /* Song Title    */ s_v_remix_1_extra_try_again_seqName,
+    /* Song Number   */ 2232
+};
+
+extern const u8 s_v_remix_1_extra_ok_mid[];
+struct SongHeader s_v_remix_1_extra_ok_seqData = {
+    /* MIDI Sequence */ s_v_remix_1_extra_ok_mid,
+    /* Sound Player  */ SFX_PLAYER_4,
+    /* Bank Number   */ INST_BANK_TTS_OK,
+    /* Volume        */ 127,
+    /* Priority      */ 127,
+    /* unk8          */ 0x40,
+    /* Song Title    */ s_v_remix_1_extra_ok_seqName,
+    /* Song Number   */ 2233
+};
+
+extern const u8 s_v_remix_1_extra_superb_mid[];
+struct SongHeader s_v_remix_1_extra_superb_seqData = {
+    /* MIDI Sequence */ s_v_remix_1_extra_superb_mid,
+    /* Sound Player  */ SFX_PLAYER_4,
+    /* Bank Number   */ INST_BANK_TTS_SUPERB,
+    /* Volume        */ 127,
+    /* Priority      */ 127,
+    /* unk8          */ 0x40,
+    /* Song Title    */ s_v_remix_1_extra_superb_seqName,
+    /* Song Number   */ 2234
 };

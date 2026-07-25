@@ -11,6 +11,23 @@
 /* EPILOGUE SCENE */
 
 
+#include "data/scenes/game_select/tts_voices.inc.c"
+
+static struct SongHeader *epilogue_tts_for(s32 levelID, u32 rank) {
+    u32 i;
+    for (i = 0; i < TTS_EPILOGUE_TABLE_LEN; i++) {
+        if (tts_epilogue_table[i].levelID == levelID) {
+            switch (rank) {
+                case RESULTS_RANK_TRY_AGAIN: return tts_epilogue_table[i].tryAgain;
+                case RESULTS_RANK_OK:        return tts_epilogue_table[i].ok;
+                case RESULTS_RANK_SUPERB:    return tts_epilogue_table[i].superb;
+            }
+        }
+    }
+    return NULL;
+}
+
+
 // Init. Static Variables
 void epilogue_scene_init_memory(void) {
 }
@@ -78,6 +95,14 @@ void epilogue_scene_start(void *sVar, s32 dArg) {
             text = levelData->epilogueText[rank];
         }
         gEpilogue->jingle = epilogue_jingles[rank];
+
+        {
+            s32 levelID = levelData - level_data_table;
+            struct SongHeader *voice = epilogue_tts_for(levelID, rank);
+            if (voice != NULL) {
+                play_sound(voice);
+            }
+        }
     }
 
     if (gEpilogue->gfxTable == NULL) {
