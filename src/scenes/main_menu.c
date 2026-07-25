@@ -18,6 +18,20 @@ enum MainMenuButtonsEnum {
 };
 
 
+#include "data/scenes/main_menu/tts_voices.inc.c"
+
+// Tracks the previous frame's input state so the initial selection can be
+// announced once the beatscript hands control to the player.
+static u8 sTtsInputsWereEnabled;
+
+// Speak the highlighted button's name.
+static void main_menu_speak_button(s32 button) {
+    if ((button >= 0) && ((u32)button < TTS_MAIN_MENU_TABLE_LEN)) {
+        play_sound(tts_main_menu_table[button]);
+    }
+}
+
+
 extern s8 sMainMenuButton;
 
 
@@ -101,6 +115,12 @@ void main_menu_scene_update(void *sVar, s32 dArg) {
     scene_set_bg_layer_pos(BG_LAYER_1, gMainMenu->bgX >> 2, gMainMenu->bgY >> 2);
 
     if (main_menu_scene_inputs_enabled()) {
+        // Announce the starting selection the moment the menu becomes interactive.
+        if (!sTtsInputsWereEnabled) {
+            sTtsInputsWereEnabled = TRUE;
+            main_menu_speak_button(sMainMenuButton);
+        }
+
         prevButton = sMainMenuButton;
         if (D_030053b8 & DPAD_UP) {
             sMainMenuButton -= 1;
@@ -112,6 +132,7 @@ void main_menu_scene_update(void *sVar, s32 dArg) {
 
         if (prevButton != sMainMenuButton) {
             play_sound(&s_menu_cursor2_seqData);
+            main_menu_speak_button(sMainMenuButton);
             sprite_set_anim(gSpriteHandler, gMainMenu->buttons[prevButton], main_menu_button_off_anim[prevButton], 0, 1, 0, 0);
             sprite_set_anim(gSpriteHandler, gMainMenu->buttons[sMainMenuButton], main_menu_button_on_anim[sMainMenuButton], 0, 1, 0, 0);
         }
@@ -159,6 +180,8 @@ void main_menu_scene_update(void *sVar, s32 dArg) {
             gMainMenu->inputsEnabled = FALSE;
             play_sound(&s_menu_kettei1_seqData);
         }
+    } else {
+        sTtsInputsWereEnabled = FALSE;
     }
 }
 

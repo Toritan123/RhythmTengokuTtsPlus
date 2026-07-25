@@ -169,6 +169,7 @@ enum InstrumentBanksEnum {
     /* 115 */ INST_BANK_TTS_TRY_AGAIN,
     /* 116 */ INST_BANK_TTS_OK,
     /* 117 */ INST_BANK_TTS_SUPERB,
+    /* 118 */ INST_BANK_TTS_MENU,
 };
 
 

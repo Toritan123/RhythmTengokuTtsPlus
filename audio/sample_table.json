@@ -6746,6 +6746,26 @@
         {
             "sample": "v_remix_1_extra_superb.wav",
             "pitch": "C5"
+        },
+        {
+            "sample": "v_menu_game_select.wav",
+            "pitch": "C5"
+        },
+        {
+            "sample": "v_menu_rhythm_test.wav",
+            "pitch": "C5"
+        },
+        {
+            "sample": "v_menu_rhythm_data_room.wav",
+            "pitch": "C5"
+        },
+        {
+            "sample": "v_menu_studio.wav",
+            "pitch": "C5"
+        },
+        {
+            "sample": "v_menu_options_menu.wav",
+            "pitch": "C5"
         }
     ]
 }

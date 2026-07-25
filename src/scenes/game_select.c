@@ -42,6 +42,36 @@ static const struct TtsDescEntry *game_select_tts_desc_entry(s32 levelID) {
 static s32 sTtsDescCountdown;
 static struct SongHeader *sTtsPendingDesc;
 static struct SongHeader *sTtsPlayingDesc;  // currently-sounding description (to stop on move)
+static u8 sTtsInputsWereEnabled;  // to announce the starting selection on entry
+
+// Announce the level under the cursor and arm its description countdown.
+// Shared by cursor movement and by entering the screen.
+static void game_select_speak_cursor_target(s32 x, s32 y) {
+    s32 levelID = get_level_id_from_grid_xy(x, y);
+    struct SongHeader *voice = game_select_tts_voice_for_level(levelID);
+    const struct TtsDescEntry *desc;
+
+    // Stop any description still sounding from the previous cell.
+    if (sTtsPlayingDesc != NULL) {
+        stop_sound(sTtsPlayingDesc);
+        sTtsPlayingDesc = NULL;
+    }
+
+    if (voice != NULL) {
+        play_sound(voice);
+    }
+
+    // Arm the description countdown: play the level's description
+    // `delayFrames` from now (name duration + ~1s).
+    desc = game_select_tts_desc_entry(levelID);
+    if (desc != NULL) {
+        sTtsDescCountdown = desc->delayFrames;
+        sTtsPendingDesc = desc->song;
+    } else {
+        sTtsDescCountdown = 0;
+        sTtsPendingDesc = NULL;
+    }
+}
 
 
 #define COLOR_MOD_MAX_WAIT_TIME 60
@@ -1086,31 +1116,7 @@ void game_select_read_dpad_inputs(void) {
         play_sound(&s_menu_cursor1_seqData);
     }
 
-    {
-        s32 levelID = get_level_id_from_grid_xy(x, y);
-        struct SongHeader *voice = game_select_tts_voice_for_level(levelID);
-        const struct TtsDescEntry *desc;
-
-        // Stop any description still sounding from the previous cell.
-        if (sTtsPlayingDesc != NULL) {
-            stop_sound(sTtsPlayingDesc);
-            sTtsPlayingDesc = NULL;
-        }
-
-        if (voice != NULL) {
-            play_sound(voice);
-        }
-        // Arm the description countdown: play the level's description
-        // `delayFrames` after this move (name duration + ~1s).
-        desc = game_select_tts_desc_entry(levelID);
-        if (desc != NULL) {
-            sTtsDescCountdown = desc->delayFrames;
-            sTtsPendingDesc = desc->song;
-        } else {
-            sTtsDescCountdown = 0;
-            sTtsPendingDesc = NULL;
-        }
-    }
+    game_select_speak_cursor_target(x, y);
 }
 
 
@@ -1349,6 +1355,12 @@ void game_select_scene_update(void *sVar, s32 dArg) {
 
     // TTS description countdown (armed on cursor move in read_dpad_inputs).
     if (gGameSelect->sceneState == GS_STATE_MAIN) {
+        // Announce the starting selection once the screen becomes interactive.
+        if (!sTtsInputsWereEnabled && game_select_scene_inputs_enabled()) {
+            sTtsInputsWereEnabled = TRUE;
+            game_select_speak_cursor_target(gGameSelect->cursorX, gGameSelect->cursorY);
+        }
+
         if (sTtsDescCountdown > 0) {
             sTtsDescCountdown--;
             if (sTtsDescCountdown == 0 && sTtsPendingDesc != NULL) {
@@ -1360,6 +1372,7 @@ void game_select_scene_update(void *sVar, s32 dArg) {
     } else {
         sTtsDescCountdown = 0;
         sTtsPendingDesc = NULL;
+        sTtsInputsWereEnabled = FALSE;
     }
 
     game_select_update_bg_colors();

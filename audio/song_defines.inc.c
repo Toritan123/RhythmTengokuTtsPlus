@@ -2235,3 +2235,8 @@
 /* 2232 */ DEFINE_SONG( &s_v_remix_1_extra_try_again_seqData, SFX_PLAYER_4 )
 /* 2233 */ DEFINE_SONG( &s_v_remix_1_extra_ok_seqData, SFX_PLAYER_4 )
 /* 2234 */ DEFINE_SONG( &s_v_remix_1_extra_superb_seqData, SFX_PLAYER_4 )
+/* 2235 */ DEFINE_SONG( &s_v_menu_game_select_seqData, SFX_PLAYER_4 )
+/* 2236 */ DEFINE_SONG( &s_v_menu_rhythm_test_seqData, SFX_PLAYER_4 )
+/* 2237 */ DEFINE_SONG( &s_v_menu_rhythm_data_room_seqData, SFX_PLAYER_4 )
+/* 2238 */ DEFINE_SONG( &s_v_menu_studio_seqData, SFX_PLAYER_4 )
+/* 2239 */ DEFINE_SONG( &s_v_menu_options_menu_seqData, SFX_PLAYER_4 )

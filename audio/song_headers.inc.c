@@ -12681,3 +12681,63 @@ struct SongHeader s_v_remix_1_extra_superb_seqData = {
     /* Song Title    */ s_v_remix_1_extra_superb_seqName,
     /* Song Number   */ 2234
 };
+
+extern const u8 s_v_menu_game_select_mid[];
+struct SongHeader s_v_menu_game_select_seqData = {
+    /* MIDI Sequence */ s_v_menu_game_select_mid,
+    /* Sound Player  */ SFX_PLAYER_4,
+    /* Bank Number   */ INST_BANK_TTS_MENU,
+    /* Volume        */ 127,
+    /* Priority      */ 127,
+    /* unk8          */ 0x40,
+    /* Song Title    */ s_v_menu_game_select_seqName,
+    /* Song Number   */ 2235
+};
+
+extern const u8 s_v_menu_rhythm_test_mid[];
+struct SongHeader s_v_menu_rhythm_test_seqData = {
+    /* MIDI Sequence */ s_v_menu_rhythm_test_mid,
+    /* Sound Player  */ SFX_PLAYER_4,
+    /* Bank Number   */ INST_BANK_TTS_MENU,
+    /* Volume        */ 127,
+    /* Priority      */ 127,
+    /* unk8          */ 0x40,
+    /* Song Title    */ s_v_menu_rhythm_test_seqName,
+    /* Song Number   */ 2236
+};
+
+extern const u8 s_v_menu_rhythm_data_room_mid[];
+struct SongHeader s_v_menu_rhythm_data_room_seqData = {
+    /* MIDI Sequence */ s_v_menu_rhythm_data_room_mid,
+    /* Sound Player  */ SFX_PLAYER_4,
+    /* Bank Number   */ INST_BANK_TTS_MENU,
+    /* Volume        */ 127,
+    /* Priority      */ 127,
+    /* unk8          */ 0x40,
+    /* Song Title    */ s_v_menu_rhythm_data_room_seqName,
+    /* Song Number   */ 2237
+};
+
+extern const u8 s_v_menu_studio_mid[];
+struct SongHeader s_v_menu_studio_seqData = {
+    /* MIDI Sequence */ s_v_menu_studio_mid,
+    /* Sound Player  */ SFX_PLAYER_4,
+    /* Bank Number   */ INST_BANK_TTS_MENU,
+    /* Volume        */ 127,
+    /* Priority      */ 127,
+    /* unk8          */ 0x40,
+    /* Song Title    */ s_v_menu_studio_seqName,
+    /* Song Number   */ 2238
+};
+
+extern const u8 s_v_menu_options_menu_mid[];
+struct SongHeader s_v_menu_options_menu_seqData = {
+    /* MIDI Sequence */ s_v_menu_options_menu_mid,
+    /* Sound Player  */ SFX_PLAYER_4,
+    /* Bank Number   */ INST_BANK_TTS_MENU,
+    /* Volume        */ 127,
+    /* Priority      */ 127,
+    /* unk8          */ 0x40,
+    /* Song Title    */ s_v_menu_options_menu_seqName,
+    /* Song Number   */ 2239
+};

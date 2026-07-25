@@ -2430,3 +2430,14 @@ union Instrument inst_bank_tts_superb[] = {
     /* 048 */ { .pcm = &instrument_pcm_5256 } , { .pcm = &instrument_pcm_5265 } , { .pcm = &instrument_pcm_5269 } , { .pcm = &instrument_pcm_5273 },
     /* 052 */ { .pcm = &instrument_pcm_5277 } , { .pcm = &instrument_pcm_5281 } , { .pcm = &instrument_pcm_5285 } , { .pcm = &instrument_pcm_5289 }
 };
+
+// 1 Instruments
+// 1 Instruments
+// 2 Instruments
+// 3 Instruments
+// 4 Instruments
+// 5 Instruments
+union Instrument inst_bank_tts_menu[] = {
+    /* 000 */ { .pcm = &instrument_pcm_5290 } , { .pcm = &instrument_pcm_5291 } , { .pcm = &instrument_pcm_5292 } , { .pcm = &instrument_pcm_5293 },
+    /* 004 */ { .pcm = &instrument_pcm_5294 }
+};

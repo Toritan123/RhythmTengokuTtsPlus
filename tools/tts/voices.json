@@ -1987,6 +1987,41 @@
       "kind": "superb",
       "display": "りっぱに成長したネ！リリしい！！",
       "reading": "りっぱに成長したネ！リリしい！！"
+    },
+    {
+      "id": "v_menu_game_select",
+      "kind": "menu_main",
+      "index": 0,
+      "display": "ゲームセレクト",
+      "reading": "ゲームセレクト"
+    },
+    {
+      "id": "v_menu_rhythm_test",
+      "kind": "menu_main",
+      "index": 1,
+      "display": "リズムかん チェック",
+      "reading": "リズムかんチェック"
+    },
+    {
+      "id": "v_menu_rhythm_data_room",
+      "kind": "menu_main",
+      "index": 2,
+      "display": "リズム資料室",
+      "reading": "リズム資料室"
+    },
+    {
+      "id": "v_menu_studio",
+      "kind": "menu_main",
+      "index": 3,
+      "display": "スタジオ",
+      "reading": "スタジオ"
+    },
+    {
+      "id": "v_menu_options_menu",
+      "kind": "menu_main",
+      "index": 4,
+      "display": "オプション",
+      "reading": "オプション"
     }
   ]
 }
