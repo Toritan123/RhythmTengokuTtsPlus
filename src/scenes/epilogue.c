@@ -13,6 +13,12 @@
 
 #include "data/scenes/game_select/tts_voices.inc.c"
 
+// Short pause before speaking, so the line doesn't collide with the scene's
+// opening jingle. Matches the delay used by the menus.
+#define TTS_NAME_DELAY_FRAMES 18  // ~0.3s at 60fps
+static s32 sTtsNameCountdown;
+static struct SongHeader *sTtsPendingName;
+
 static struct SongHeader *epilogue_tts_for(s32 levelID, u32 rank) {
     u32 i;
     for (i = 0; i < TTS_EPILOGUE_TABLE_LEN; i++) {
@@ -98,10 +104,8 @@ void epilogue_scene_start(void *sVar, s32 dArg) {
 
         {
             s32 levelID = levelData - level_data_table;
-            struct SongHeader *voice = epilogue_tts_for(levelID, rank);
-            if (voice != NULL) {
-                play_sound(voice);
-            }
+            sTtsPendingName = epilogue_tts_for(levelID, rank);
+            sTtsNameCountdown = (sTtsPendingName != NULL) ? TTS_NAME_DELAY_FRAMES : 0;
         }
     }
 
@@ -138,6 +142,14 @@ void epilogue_scene_paused(void *sVar, s32 dArg) {
 
 // Scene Update (Active)
 void epilogue_scene_update(void *sVar, s32 dArg) {
+    if (sTtsNameCountdown > 0) {
+        sTtsNameCountdown--;
+        if (sTtsNameCountdown == 0 && sTtsPendingName != NULL) {
+            play_sound(sTtsPendingName);
+            sTtsPendingName = NULL;
+        }
+    }
+
     if (epilogue_scene_inputs_enabled()) {
         if (D_03004afc & A_BUTTON) {
             set_pause_beatscript_scene(FALSE);

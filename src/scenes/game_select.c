@@ -44,33 +44,39 @@ static struct SongHeader *sTtsPendingDesc;
 static struct SongHeader *sTtsPlayingDesc;  // currently-sounding description (to stop on move)
 static u8 sTtsInputsWereEnabled;  // to announce the starting selection on entry
 
-// Announce the level under the cursor and arm its description countdown.
+// Short pause before the name is spoken, so scrolling quickly through the grid
+// doesn't fire a voice on every cell passed through.
+#define TTS_NAME_DELAY_FRAMES 18  // ~0.3s at 60fps
+static s32 sTtsNameCountdown;
+static struct SongHeader *sTtsPendingName;
+static const struct TtsDescEntry *sTtsPendingDescEntry;
+
+// Arm the announcement for the level under the cursor: the name after a short
+// pause, then its description. Locked levels are skipped, matching the info
+// pane, which shows nothing for hidden/closed cells.
 // Shared by cursor movement and by entering the screen.
 static void game_select_speak_cursor_target(s32 x, s32 y) {
     s32 levelID = get_level_id_from_grid_xy(x, y);
-    struct SongHeader *voice = game_select_tts_voice_for_level(levelID);
-    const struct TtsDescEntry *desc;
+    s32 levelState = get_level_state_from_grid_xy(x, y);
 
-    // Stop any description still sounding from the previous cell.
+    // Stop anything still sounding from the previous cell.
     if (sTtsPlayingDesc != NULL) {
         stop_sound(sTtsPlayingDesc);
         sTtsPlayingDesc = NULL;
     }
+    sTtsDescCountdown = 0;
+    sTtsPendingDesc = NULL;
 
-    if (voice != NULL) {
-        play_sound(voice);
+    if (levelState < LEVEL_STATE_OPEN) {
+        sTtsNameCountdown = 0;
+        sTtsPendingName = NULL;
+        sTtsPendingDescEntry = NULL;
+        return;
     }
 
-    // Arm the description countdown: play the level's description
-    // `delayFrames` from now (name duration + ~1s).
-    desc = game_select_tts_desc_entry(levelID);
-    if (desc != NULL) {
-        sTtsDescCountdown = desc->delayFrames;
-        sTtsPendingDesc = desc->song;
-    } else {
-        sTtsDescCountdown = 0;
-        sTtsPendingDesc = NULL;
-    }
+    sTtsPendingName = game_select_tts_voice_for_level(levelID);
+    sTtsPendingDescEntry = game_select_tts_desc_entry(levelID);
+    sTtsNameCountdown = (sTtsPendingName != NULL) ? TTS_NAME_DELAY_FRAMES : 0;
 }
 
 
@@ -1353,7 +1359,8 @@ void game_select_scene_update(void *sVar, s32 dArg) {
             break;
     }
 
-    // TTS description countdown (armed on cursor move in read_dpad_inputs).
+    // TTS countdowns (armed on cursor move in read_dpad_inputs): the name fires
+    // after a short pause, then the description follows it.
     if (gGameSelect->sceneState == GS_STATE_MAIN) {
         // Announce the starting selection once the screen becomes interactive.
         if (!sTtsInputsWereEnabled && game_select_scene_inputs_enabled()) {
@@ -1361,7 +1368,20 @@ void game_select_scene_update(void *sVar, s32 dArg) {
             game_select_speak_cursor_target(gGameSelect->cursorX, gGameSelect->cursorY);
         }
 
-        if (sTtsDescCountdown > 0) {
+        if (sTtsNameCountdown > 0) {
+            sTtsNameCountdown--;
+            if (sTtsNameCountdown == 0) {
+                if (sTtsPendingName != NULL) {
+                    play_sound(sTtsPendingName);
+                    sTtsPendingName = NULL;
+                }
+                if (sTtsPendingDescEntry != NULL) {
+                    sTtsDescCountdown = sTtsPendingDescEntry->delayFrames;
+                    sTtsPendingDesc = sTtsPendingDescEntry->song;
+                    sTtsPendingDescEntry = NULL;
+                }
+            }
+        } else if (sTtsDescCountdown > 0) {
             sTtsDescCountdown--;
             if (sTtsDescCountdown == 0 && sTtsPendingDesc != NULL) {
                 play_sound(sTtsPendingDesc);
@@ -1370,6 +1390,9 @@ void game_select_scene_update(void *sVar, s32 dArg) {
             }
         }
     } else {
+        sTtsNameCountdown = 0;
+        sTtsPendingName = NULL;
+        sTtsPendingDescEntry = NULL;
         sTtsDescCountdown = 0;
         sTtsPendingDesc = NULL;
         sTtsInputsWereEnabled = FALSE;
