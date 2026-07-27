@@ -6774,6 +6774,606 @@
         {
             "sample": "v_p_extra.wav",
             "pitch": "C5"
+        },
+        {
+            "sample": "v_cafe_000.wav",
+            "pitch": "C5"
+        },
+        {
+            "sample": "v_cafe_001.wav",
+            "pitch": "C5"
+        },
+        {
+            "sample": "v_cafe_002.wav",
+            "pitch": "C5"
+        },
+        {
+            "sample": "v_cafe_003.wav",
+            "pitch": "C5"
+        },
+        {
+            "sample": "v_cafe_004.wav",
+            "pitch": "C5"
+        },
+        {
+            "sample": "v_cafe_005.wav",
+            "pitch": "C5"
+        },
+        {
+            "sample": "v_cafe_006.wav",
+            "pitch": "C5"
+        },
+        {
+            "sample": "v_cafe_007.wav",
+            "pitch": "C5"
+        },
+        {
+            "sample": "v_cafe_008.wav",
+            "pitch": "C5"
+        },
+        {
+            "sample": "v_cafe_009.wav",
+            "pitch": "C5"
+        },
+        {
+            "sample": "v_cafe_010.wav",
+            "pitch": "C5"
+        },
+        {
+            "sample": "v_cafe_011.wav",
+            "pitch": "C5"
+        },
+        {
+            "sample": "v_cafe_012.wav",
+            "pitch": "C5"
+        },
+        {
+            "sample": "v_cafe_013.wav",
+            "pitch": "C5"
+        },
+        {
+            "sample": "v_cafe_014.wav",
+            "pitch": "C5"
+        },
+        {
+            "sample": "v_cafe_015.wav",
+            "pitch": "C5"
+        },
+        {
+            "sample": "v_cafe_016.wav",
+            "pitch": "C5"
+        },
+        {
+            "sample": "v_cafe_017.wav",
+            "pitch": "C5"
+        },
+        {
+            "sample": "v_cafe_018.wav",
+            "pitch": "C5"
+        },
+        {
+            "sample": "v_cafe_019.wav",
+            "pitch": "C5"
+        },
+        {
+            "sample": "v_cafe_020.wav",
+            "pitch": "C5"
+        },
+        {
+            "sample": "v_cafe_021.wav",
+            "pitch": "C5"
+        },
+        {
+            "sample": "v_cafe_022.wav",
+            "pitch": "C5"
+        },
+        {
+            "sample": "v_cafe_023.wav",
+            "pitch": "C5"
+        },
+        {
+            "sample": "v_cafe_024.wav",
+            "pitch": "C5"
+        },
+        {
+            "sample": "v_cafe_025.wav",
+            "pitch": "C5"
+        },
+        {
+            "sample": "v_cafe_026.wav",
+            "pitch": "C5"
+        },
+        {
+            "sample": "v_cafe_027.wav",
+            "pitch": "C5"
+        },
+        {
+            "sample": "v_cafe_028.wav",
+            "pitch": "C5"
+        },
+        {
+            "sample": "v_cafe_029.wav",
+            "pitch": "C5"
+        },
+        {
+            "sample": "v_cafe_030.wav",
+            "pitch": "C5"
+        },
+        {
+            "sample": "v_cafe_031.wav",
+            "pitch": "C5"
+        },
+        {
+            "sample": "v_cafe_032.wav",
+            "pitch": "C5"
+        },
+        {
+            "sample": "v_cafe_033.wav",
+            "pitch": "C5"
+        },
+        {
+            "sample": "v_cafe_034.wav",
+            "pitch": "C5"
+        },
+        {
+            "sample": "v_cafe_035.wav",
+            "pitch": "C5"
+        },
+        {
+            "sample": "v_cafe_036.wav",
+            "pitch": "C5"
+        },
+        {
+            "sample": "v_cafe_037.wav",
+            "pitch": "C5"
+        },
+        {
+            "sample": "v_cafe_038.wav",
+            "pitch": "C5"
+        },
+        {
+            "sample": "v_cafe_039.wav",
+            "pitch": "C5"
+        },
+        {
+            "sample": "v_cafe_040.wav",
+            "pitch": "C5"
+        },
+        {
+            "sample": "v_cafe_041.wav",
+            "pitch": "C5"
+        },
+        {
+            "sample": "v_cafe_042.wav",
+            "pitch": "C5"
+        },
+        {
+            "sample": "v_cafe_043.wav",
+            "pitch": "C5"
+        },
+        {
+            "sample": "v_cafe_044.wav",
+            "pitch": "C5"
+        },
+        {
+            "sample": "v_cafe_045.wav",
+            "pitch": "C5"
+        },
+        {
+            "sample": "v_cafe_046.wav",
+            "pitch": "C5"
+        },
+        {
+            "sample": "v_cafe_047.wav",
+            "pitch": "C5"
+        },
+        {
+            "sample": "v_cafe_048.wav",
+            "pitch": "C5"
+        },
+        {
+            "sample": "v_cafe_049.wav",
+            "pitch": "C5"
+        },
+        {
+            "sample": "v_cafe_050.wav",
+            "pitch": "C5"
+        },
+        {
+            "sample": "v_cafe_051.wav",
+            "pitch": "C5"
+        },
+        {
+            "sample": "v_cafe_052.wav",
+            "pitch": "C5"
+        },
+        {
+            "sample": "v_cafe_053.wav",
+            "pitch": "C5"
+        },
+        {
+            "sample": "v_cafe_054.wav",
+            "pitch": "C5"
+        },
+        {
+            "sample": "v_cafe_055.wav",
+            "pitch": "C5"
+        },
+        {
+            "sample": "v_cafe_056.wav",
+            "pitch": "C5"
+        },
+        {
+            "sample": "v_cafe_057.wav",
+            "pitch": "C5"
+        },
+        {
+            "sample": "v_cafe_058.wav",
+            "pitch": "C5"
+        },
+        {
+            "sample": "v_cafe_059.wav",
+            "pitch": "C5"
+        },
+        {
+            "sample": "v_cafe_060.wav",
+            "pitch": "C5"
+        },
+        {
+            "sample": "v_cafe_061.wav",
+            "pitch": "C5"
+        },
+        {
+            "sample": "v_cafe_062.wav",
+            "pitch": "C5"
+        },
+        {
+            "sample": "v_cafe_063.wav",
+            "pitch": "C5"
+        },
+        {
+            "sample": "v_cafe_064.wav",
+            "pitch": "C5"
+        },
+        {
+            "sample": "v_cafe_065.wav",
+            "pitch": "C5"
+        },
+        {
+            "sample": "v_cafe_066.wav",
+            "pitch": "C5"
+        },
+        {
+            "sample": "v_cafe_067.wav",
+            "pitch": "C5"
+        },
+        {
+            "sample": "v_cafe_068.wav",
+            "pitch": "C5"
+        },
+        {
+            "sample": "v_cafe_069.wav",
+            "pitch": "C5"
+        },
+        {
+            "sample": "v_cafe_070.wav",
+            "pitch": "C5"
+        },
+        {
+            "sample": "v_cafe_071.wav",
+            "pitch": "C5"
+        },
+        {
+            "sample": "v_cafe_072.wav",
+            "pitch": "C5"
+        },
+        {
+            "sample": "v_cafe_073.wav",
+            "pitch": "C5"
+        },
+        {
+            "sample": "v_cafe_074.wav",
+            "pitch": "C5"
+        },
+        {
+            "sample": "v_cafe_075.wav",
+            "pitch": "C5"
+        },
+        {
+            "sample": "v_cafe_076.wav",
+            "pitch": "C5"
+        },
+        {
+            "sample": "v_cafe_077.wav",
+            "pitch": "C5"
+        },
+        {
+            "sample": "v_cafe_078.wav",
+            "pitch": "C5"
+        },
+        {
+            "sample": "v_cafe_079.wav",
+            "pitch": "C5"
+        },
+        {
+            "sample": "v_cafe_080.wav",
+            "pitch": "C5"
+        },
+        {
+            "sample": "v_cafe_081.wav",
+            "pitch": "C5"
+        },
+        {
+            "sample": "v_cafe_082.wav",
+            "pitch": "C5"
+        },
+        {
+            "sample": "v_cafe_083.wav",
+            "pitch": "C5"
+        },
+        {
+            "sample": "v_cafe_084.wav",
+            "pitch": "C5"
+        },
+        {
+            "sample": "v_cafe_085.wav",
+            "pitch": "C5"
+        },
+        {
+            "sample": "v_cafe_086.wav",
+            "pitch": "C5"
+        },
+        {
+            "sample": "v_cafe_087.wav",
+            "pitch": "C5"
+        },
+        {
+            "sample": "v_cafe_088.wav",
+            "pitch": "C5"
+        },
+        {
+            "sample": "v_cafe_089.wav",
+            "pitch": "C5"
+        },
+        {
+            "sample": "v_cafe_090.wav",
+            "pitch": "C5"
+        },
+        {
+            "sample": "v_cafe_091.wav",
+            "pitch": "C5"
+        },
+        {
+            "sample": "v_cafe_092.wav",
+            "pitch": "C5"
+        },
+        {
+            "sample": "v_cafe_093.wav",
+            "pitch": "C5"
+        },
+        {
+            "sample": "v_cafe_094.wav",
+            "pitch": "C5"
+        },
+        {
+            "sample": "v_cafe_095.wav",
+            "pitch": "C5"
+        },
+        {
+            "sample": "v_cafe_096.wav",
+            "pitch": "C5"
+        },
+        {
+            "sample": "v_cafe_097.wav",
+            "pitch": "C5"
+        },
+        {
+            "sample": "v_cafe_098.wav",
+            "pitch": "C5"
+        },
+        {
+            "sample": "v_cafe_099.wav",
+            "pitch": "C5"
+        },
+        {
+            "sample": "v_cafe_100.wav",
+            "pitch": "C5"
+        },
+        {
+            "sample": "v_cafe_101.wav",
+            "pitch": "C5"
+        },
+        {
+            "sample": "v_cafe_102.wav",
+            "pitch": "C5"
+        },
+        {
+            "sample": "v_cafe_103.wav",
+            "pitch": "C5"
+        },
+        {
+            "sample": "v_cafe_104.wav",
+            "pitch": "C5"
+        },
+        {
+            "sample": "v_cafe_105.wav",
+            "pitch": "C5"
+        },
+        {
+            "sample": "v_cafe_106.wav",
+            "pitch": "C5"
+        },
+        {
+            "sample": "v_cafe_107.wav",
+            "pitch": "C5"
+        },
+        {
+            "sample": "v_cafe_108.wav",
+            "pitch": "C5"
+        },
+        {
+            "sample": "v_cafe_109.wav",
+            "pitch": "C5"
+        },
+        {
+            "sample": "v_cafe_110.wav",
+            "pitch": "C5"
+        },
+        {
+            "sample": "v_cafe_111.wav",
+            "pitch": "C5"
+        },
+        {
+            "sample": "v_cafe_112.wav",
+            "pitch": "C5"
+        },
+        {
+            "sample": "v_cafe_113.wav",
+            "pitch": "C5"
+        },
+        {
+            "sample": "v_cafe_114.wav",
+            "pitch": "C5"
+        },
+        {
+            "sample": "v_cafe_115.wav",
+            "pitch": "C5"
+        },
+        {
+            "sample": "v_cafe_116.wav",
+            "pitch": "C5"
+        },
+        {
+            "sample": "v_cafe_117.wav",
+            "pitch": "C5"
+        },
+        {
+            "sample": "v_cafe_118.wav",
+            "pitch": "C5"
+        },
+        {
+            "sample": "v_cafe_119.wav",
+            "pitch": "C5"
+        },
+        {
+            "sample": "v_cafe_120.wav",
+            "pitch": "C5"
+        },
+        {
+            "sample": "v_cafe_121.wav",
+            "pitch": "C5"
+        },
+        {
+            "sample": "v_cafe_122.wav",
+            "pitch": "C5"
+        },
+        {
+            "sample": "v_cafe_123.wav",
+            "pitch": "C5"
+        },
+        {
+            "sample": "v_cafe_124.wav",
+            "pitch": "C5"
+        },
+        {
+            "sample": "v_cafe_125.wav",
+            "pitch": "C5"
+        },
+        {
+            "sample": "v_cafe_126.wav",
+            "pitch": "C5"
+        },
+        {
+            "sample": "v_cafe_127.wav",
+            "pitch": "C5"
+        },
+        {
+            "sample": "v_cafe_128.wav",
+            "pitch": "C5"
+        },
+        {
+            "sample": "v_cafe_129.wav",
+            "pitch": "C5"
+        },
+        {
+            "sample": "v_cafe_130.wav",
+            "pitch": "C5"
+        },
+        {
+            "sample": "v_cafe_131.wav",
+            "pitch": "C5"
+        },
+        {
+            "sample": "v_cafe_132.wav",
+            "pitch": "C5"
+        },
+        {
+            "sample": "v_cafe_133.wav",
+            "pitch": "C5"
+        },
+        {
+            "sample": "v_cafe_134.wav",
+            "pitch": "C5"
+        },
+        {
+            "sample": "v_cafe_135.wav",
+            "pitch": "C5"
+        },
+        {
+            "sample": "v_cafe_136.wav",
+            "pitch": "C5"
+        },
+        {
+            "sample": "v_cafe_137.wav",
+            "pitch": "C5"
+        },
+        {
+            "sample": "v_cafe_138.wav",
+            "pitch": "C5"
+        },
+        {
+            "sample": "v_cafe_139.wav",
+            "pitch": "C5"
+        },
+        {
+            "sample": "v_cafe_dyn0_pre.wav",
+            "pitch": "C5"
+        },
+        {
+            "sample": "v_cafe_dyn0_post.wav",
+            "pitch": "C5"
+        },
+        {
+            "sample": "v_cafe_dyn1_pre.wav",
+            "pitch": "C5"
+        },
+        {
+            "sample": "v_cafe_dyn1_post.wav",
+            "pitch": "C5"
+        },
+        {
+            "sample": "v_cafe_dyn2_pre.wav",
+            "pitch": "C5"
+        },
+        {
+            "sample": "v_cafe_dyn2_post.wav",
+            "pitch": "C5"
+        },
+        {
+            "sample": "v_cafe_dyn3_pre.wav",
+            "pitch": "C5"
+        },
+        {
+            "sample": "v_cafe_dyn3_post.wav",
+            "pitch": "C5"
+        },
+        {
+            "sample": "v_cafe_dyn4_pre.wav",
+            "pitch": "C5"
+        },
+        {
+            "sample": "v_cafe_dyn4_post.wav",
+            "pitch": "C5"
         }
     ]
 }

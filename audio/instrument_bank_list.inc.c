@@ -1,7 +1,8 @@
 union Instrument *instrument_banks[] = {
     /* 000 */ NULL,
     /* 001 */ inst_bank_71,
-    /* 002 */ inst_bank_70,    /* 003 */ inst_bank_mo_ex,
+    /* 002 */ inst_bank_70,
+    /* 003 */ inst_bank_mo_ex,
     /* 004 */ NULL,
     /* 005 */ inst_bank_54,
     /* 006 */ NULL,
@@ -117,5 +118,7 @@ union Instrument *instrument_banks[] = {
     /* 116 */ inst_bank_tts_ok,
     /* 117 */ inst_bank_tts_superb,
     /* 118 */ inst_bank_tts_menu,
+    /* 119 */ inst_bank_tts_cafe,
+    /* 120 */ inst_bank_tts_cafe2,
     (void *)1
 };

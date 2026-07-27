@@ -75,5 +75,6 @@
 #include "instruments/instruments_bank_tts_ok.inc.c"
 #include "instruments/instruments_bank_tts_superb.inc.c"
 #include "instruments/instruments_bank_tts_menu.inc.c"
+#include "instruments/instruments_bank_tts_cafe.inc.c"
 #include "instrument_banks.inc.c"
 #include "instrument_bank_list.inc.c"

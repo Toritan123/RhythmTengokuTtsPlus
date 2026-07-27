@@ -12681,3 +12681,1803 @@ struct SongHeader s_v_p_extra_seqData = {
     /* Song Title    */ s_v_p_extra_seqName,
     /* Song Number   */ 2234
 };
+
+extern const u8 s_v_cafe_000_mid[];
+struct SongHeader s_v_cafe_000_seqData = {
+    /* MIDI Sequence */ s_v_cafe_000_mid,
+    /* Sound Player  */ SFX_PLAYER_4,
+    /* Bank Number   */ INST_BANK_TTS_CAFE,
+    /* Volume        */ 127,
+    /* Priority      */ 127,
+    /* unk8          */ 0x40,
+    /* Song Title    */ s_v_cafe_000_seqName,
+    /* Song Number   */ 2235
+};
+
+extern const u8 s_v_cafe_001_mid[];
+struct SongHeader s_v_cafe_001_seqData = {
+    /* MIDI Sequence */ s_v_cafe_001_mid,
+    /* Sound Player  */ SFX_PLAYER_4,
+    /* Bank Number   */ INST_BANK_TTS_CAFE,
+    /* Volume        */ 127,
+    /* Priority      */ 127,
+    /* unk8          */ 0x40,
+    /* Song Title    */ s_v_cafe_001_seqName,
+    /* Song Number   */ 2236
+};
+
+extern const u8 s_v_cafe_002_mid[];
+struct SongHeader s_v_cafe_002_seqData = {
+    /* MIDI Sequence */ s_v_cafe_002_mid,
+    /* Sound Player  */ SFX_PLAYER_4,
+    /* Bank Number   */ INST_BANK_TTS_CAFE,
+    /* Volume        */ 127,
+    /* Priority      */ 127,
+    /* unk8          */ 0x40,
+    /* Song Title    */ s_v_cafe_002_seqName,
+    /* Song Number   */ 2237
+};
+
+extern const u8 s_v_cafe_003_mid[];
+struct SongHeader s_v_cafe_003_seqData = {
+    /* MIDI Sequence */ s_v_cafe_003_mid,
+    /* Sound Player  */ SFX_PLAYER_4,
+    /* Bank Number   */ INST_BANK_TTS_CAFE,
+    /* Volume        */ 127,
+    /* Priority      */ 127,
+    /* unk8          */ 0x40,
+    /* Song Title    */ s_v_cafe_003_seqName,
+    /* Song Number   */ 2238
+};
+
+extern const u8 s_v_cafe_004_mid[];
+struct SongHeader s_v_cafe_004_seqData = {
+    /* MIDI Sequence */ s_v_cafe_004_mid,
+    /* Sound Player  */ SFX_PLAYER_4,
+    /* Bank Number   */ INST_BANK_TTS_CAFE,
+    /* Volume        */ 127,
+    /* Priority      */ 127,
+    /* unk8          */ 0x40,
+    /* Song Title    */ s_v_cafe_004_seqName,
+    /* Song Number   */ 2239
+};
+
+extern const u8 s_v_cafe_005_mid[];
+struct SongHeader s_v_cafe_005_seqData = {
+    /* MIDI Sequence */ s_v_cafe_005_mid,
+    /* Sound Player  */ SFX_PLAYER_4,
+    /* Bank Number   */ INST_BANK_TTS_CAFE,
+    /* Volume        */ 127,
+    /* Priority      */ 127,
+    /* unk8          */ 0x40,
+    /* Song Title    */ s_v_cafe_005_seqName,
+    /* Song Number   */ 2240
+};
+
+extern const u8 s_v_cafe_006_mid[];
+struct SongHeader s_v_cafe_006_seqData = {
+    /* MIDI Sequence */ s_v_cafe_006_mid,
+    /* Sound Player  */ SFX_PLAYER_4,
+    /* Bank Number   */ INST_BANK_TTS_CAFE,
+    /* Volume        */ 127,
+    /* Priority      */ 127,
+    /* unk8          */ 0x40,
+    /* Song Title    */ s_v_cafe_006_seqName,
+    /* Song Number   */ 2241
+};
+
+extern const u8 s_v_cafe_007_mid[];
+struct SongHeader s_v_cafe_007_seqData = {
+    /* MIDI Sequence */ s_v_cafe_007_mid,
+    /* Sound Player  */ SFX_PLAYER_4,
+    /* Bank Number   */ INST_BANK_TTS_CAFE,
+    /* Volume        */ 127,
+    /* Priority      */ 127,
+    /* unk8          */ 0x40,
+    /* Song Title    */ s_v_cafe_007_seqName,
+    /* Song Number   */ 2242
+};
+
+extern const u8 s_v_cafe_008_mid[];
+struct SongHeader s_v_cafe_008_seqData = {
+    /* MIDI Sequence */ s_v_cafe_008_mid,
+    /* Sound Player  */ SFX_PLAYER_4,
+    /* Bank Number   */ INST_BANK_TTS_CAFE,
+    /* Volume        */ 127,
+    /* Priority      */ 127,
+    /* unk8          */ 0x40,
+    /* Song Title    */ s_v_cafe_008_seqName,
+    /* Song Number   */ 2243
+};
+
+extern const u8 s_v_cafe_009_mid[];
+struct SongHeader s_v_cafe_009_seqData = {
+    /* MIDI Sequence */ s_v_cafe_009_mid,
+    /* Sound Player  */ SFX_PLAYER_4,
+    /* Bank Number   */ INST_BANK_TTS_CAFE,
+    /* Volume        */ 127,
+    /* Priority      */ 127,
+    /* unk8          */ 0x40,
+    /* Song Title    */ s_v_cafe_009_seqName,
+    /* Song Number   */ 2244
+};
+
+extern const u8 s_v_cafe_010_mid[];
+struct SongHeader s_v_cafe_010_seqData = {
+    /* MIDI Sequence */ s_v_cafe_010_mid,
+    /* Sound Player  */ SFX_PLAYER_4,
+    /* Bank Number   */ INST_BANK_TTS_CAFE,
+    /* Volume        */ 127,
+    /* Priority      */ 127,
+    /* unk8          */ 0x40,
+    /* Song Title    */ s_v_cafe_010_seqName,
+    /* Song Number   */ 2245
+};
+
+extern const u8 s_v_cafe_011_mid[];
+struct SongHeader s_v_cafe_011_seqData = {
+    /* MIDI Sequence */ s_v_cafe_011_mid,
+    /* Sound Player  */ SFX_PLAYER_4,
+    /* Bank Number   */ INST_BANK_TTS_CAFE,
+    /* Volume        */ 127,
+    /* Priority      */ 127,
+    /* unk8          */ 0x40,
+    /* Song Title    */ s_v_cafe_011_seqName,
+    /* Song Number   */ 2246
+};
+
+extern const u8 s_v_cafe_012_mid[];
+struct SongHeader s_v_cafe_012_seqData = {
+    /* MIDI Sequence */ s_v_cafe_012_mid,
+    /* Sound Player  */ SFX_PLAYER_4,
+    /* Bank Number   */ INST_BANK_TTS_CAFE,
+    /* Volume        */ 127,
+    /* Priority      */ 127,
+    /* unk8          */ 0x40,
+    /* Song Title    */ s_v_cafe_012_seqName,
+    /* Song Number   */ 2247
+};
+
+extern const u8 s_v_cafe_013_mid[];
+struct SongHeader s_v_cafe_013_seqData = {
+    /* MIDI Sequence */ s_v_cafe_013_mid,
+    /* Sound Player  */ SFX_PLAYER_4,
+    /* Bank Number   */ INST_BANK_TTS_CAFE,
+    /* Volume        */ 127,
+    /* Priority      */ 127,
+    /* unk8          */ 0x40,
+    /* Song Title    */ s_v_cafe_013_seqName,
+    /* Song Number   */ 2248
+};
+
+extern const u8 s_v_cafe_014_mid[];
+struct SongHeader s_v_cafe_014_seqData = {
+    /* MIDI Sequence */ s_v_cafe_014_mid,
+    /* Sound Player  */ SFX_PLAYER_4,
+    /* Bank Number   */ INST_BANK_TTS_CAFE,
+    /* Volume        */ 127,
+    /* Priority      */ 127,
+    /* unk8          */ 0x40,
+    /* Song Title    */ s_v_cafe_014_seqName,
+    /* Song Number   */ 2249
+};
+
+extern const u8 s_v_cafe_015_mid[];
+struct SongHeader s_v_cafe_015_seqData = {
+    /* MIDI Sequence */ s_v_cafe_015_mid,
+    /* Sound Player  */ SFX_PLAYER_4,
+    /* Bank Number   */ INST_BANK_TTS_CAFE,
+    /* Volume        */ 127,
+    /* Priority      */ 127,
+    /* unk8          */ 0x40,
+    /* Song Title    */ s_v_cafe_015_seqName,
+    /* Song Number   */ 2250
+};
+
+extern const u8 s_v_cafe_016_mid[];
+struct SongHeader s_v_cafe_016_seqData = {
+    /* MIDI Sequence */ s_v_cafe_016_mid,
+    /* Sound Player  */ SFX_PLAYER_4,
+    /* Bank Number   */ INST_BANK_TTS_CAFE,
+    /* Volume        */ 127,
+    /* Priority      */ 127,
+    /* unk8          */ 0x40,
+    /* Song Title    */ s_v_cafe_016_seqName,
+    /* Song Number   */ 2251
+};
+
+extern const u8 s_v_cafe_017_mid[];
+struct SongHeader s_v_cafe_017_seqData = {
+    /* MIDI Sequence */ s_v_cafe_017_mid,
+    /* Sound Player  */ SFX_PLAYER_4,
+    /* Bank Number   */ INST_BANK_TTS_CAFE,
+    /* Volume        */ 127,
+    /* Priority      */ 127,
+    /* unk8          */ 0x40,
+    /* Song Title    */ s_v_cafe_017_seqName,
+    /* Song Number   */ 2252
+};
+
+extern const u8 s_v_cafe_018_mid[];
+struct SongHeader s_v_cafe_018_seqData = {
+    /* MIDI Sequence */ s_v_cafe_018_mid,
+    /* Sound Player  */ SFX_PLAYER_4,
+    /* Bank Number   */ INST_BANK_TTS_CAFE,
+    /* Volume        */ 127,
+    /* Priority      */ 127,
+    /* unk8          */ 0x40,
+    /* Song Title    */ s_v_cafe_018_seqName,
+    /* Song Number   */ 2253
+};
+
+extern const u8 s_v_cafe_019_mid[];
+struct SongHeader s_v_cafe_019_seqData = {
+    /* MIDI Sequence */ s_v_cafe_019_mid,
+    /* Sound Player  */ SFX_PLAYER_4,
+    /* Bank Number   */ INST_BANK_TTS_CAFE,
+    /* Volume        */ 127,
+    /* Priority      */ 127,
+    /* unk8          */ 0x40,
+    /* Song Title    */ s_v_cafe_019_seqName,
+    /* Song Number   */ 2254
+};
+
+extern const u8 s_v_cafe_020_mid[];
+struct SongHeader s_v_cafe_020_seqData = {
+    /* MIDI Sequence */ s_v_cafe_020_mid,
+    /* Sound Player  */ SFX_PLAYER_4,
+    /* Bank Number   */ INST_BANK_TTS_CAFE,
+    /* Volume        */ 127,
+    /* Priority      */ 127,
+    /* unk8          */ 0x40,
+    /* Song Title    */ s_v_cafe_020_seqName,
+    /* Song Number   */ 2255
+};
+
+extern const u8 s_v_cafe_021_mid[];
+struct SongHeader s_v_cafe_021_seqData = {
+    /* MIDI Sequence */ s_v_cafe_021_mid,
+    /* Sound Player  */ SFX_PLAYER_4,
+    /* Bank Number   */ INST_BANK_TTS_CAFE,
+    /* Volume        */ 127,
+    /* Priority      */ 127,
+    /* unk8          */ 0x40,
+    /* Song Title    */ s_v_cafe_021_seqName,
+    /* Song Number   */ 2256
+};
+
+extern const u8 s_v_cafe_022_mid[];
+struct SongHeader s_v_cafe_022_seqData = {
+    /* MIDI Sequence */ s_v_cafe_022_mid,
+    /* Sound Player  */ SFX_PLAYER_4,
+    /* Bank Number   */ INST_BANK_TTS_CAFE,
+    /* Volume        */ 127,
+    /* Priority      */ 127,
+    /* unk8          */ 0x40,
+    /* Song Title    */ s_v_cafe_022_seqName,
+    /* Song Number   */ 2257
+};
+
+extern const u8 s_v_cafe_023_mid[];
+struct SongHeader s_v_cafe_023_seqData = {
+    /* MIDI Sequence */ s_v_cafe_023_mid,
+    /* Sound Player  */ SFX_PLAYER_4,
+    /* Bank Number   */ INST_BANK_TTS_CAFE,
+    /* Volume        */ 127,
+    /* Priority      */ 127,
+    /* unk8          */ 0x40,
+    /* Song Title    */ s_v_cafe_023_seqName,
+    /* Song Number   */ 2258
+};
+
+extern const u8 s_v_cafe_024_mid[];
+struct SongHeader s_v_cafe_024_seqData = {
+    /* MIDI Sequence */ s_v_cafe_024_mid,
+    /* Sound Player  */ SFX_PLAYER_4,
+    /* Bank Number   */ INST_BANK_TTS_CAFE,
+    /* Volume        */ 127,
+    /* Priority      */ 127,
+    /* unk8          */ 0x40,
+    /* Song Title    */ s_v_cafe_024_seqName,
+    /* Song Number   */ 2259
+};
+
+extern const u8 s_v_cafe_025_mid[];
+struct SongHeader s_v_cafe_025_seqData = {
+    /* MIDI Sequence */ s_v_cafe_025_mid,
+    /* Sound Player  */ SFX_PLAYER_4,
+    /* Bank Number   */ INST_BANK_TTS_CAFE,
+    /* Volume        */ 127,
+    /* Priority      */ 127,
+    /* unk8          */ 0x40,
+    /* Song Title    */ s_v_cafe_025_seqName,
+    /* Song Number   */ 2260
+};
+
+extern const u8 s_v_cafe_026_mid[];
+struct SongHeader s_v_cafe_026_seqData = {
+    /* MIDI Sequence */ s_v_cafe_026_mid,
+    /* Sound Player  */ SFX_PLAYER_4,
+    /* Bank Number   */ INST_BANK_TTS_CAFE,
+    /* Volume        */ 127,
+    /* Priority      */ 127,
+    /* unk8          */ 0x40,
+    /* Song Title    */ s_v_cafe_026_seqName,
+    /* Song Number   */ 2261
+};
+
+extern const u8 s_v_cafe_027_mid[];
+struct SongHeader s_v_cafe_027_seqData = {
+    /* MIDI Sequence */ s_v_cafe_027_mid,
+    /* Sound Player  */ SFX_PLAYER_4,
+    /* Bank Number   */ INST_BANK_TTS_CAFE,
+    /* Volume        */ 127,
+    /* Priority      */ 127,
+    /* unk8          */ 0x40,
+    /* Song Title    */ s_v_cafe_027_seqName,
+    /* Song Number   */ 2262
+};
+
+extern const u8 s_v_cafe_028_mid[];
+struct SongHeader s_v_cafe_028_seqData = {
+    /* MIDI Sequence */ s_v_cafe_028_mid,
+    /* Sound Player  */ SFX_PLAYER_4,
+    /* Bank Number   */ INST_BANK_TTS_CAFE,
+    /* Volume        */ 127,
+    /* Priority      */ 127,
+    /* unk8          */ 0x40,
+    /* Song Title    */ s_v_cafe_028_seqName,
+    /* Song Number   */ 2263
+};
+
+extern const u8 s_v_cafe_029_mid[];
+struct SongHeader s_v_cafe_029_seqData = {
+    /* MIDI Sequence */ s_v_cafe_029_mid,
+    /* Sound Player  */ SFX_PLAYER_4,
+    /* Bank Number   */ INST_BANK_TTS_CAFE,
+    /* Volume        */ 127,
+    /* Priority      */ 127,
+    /* unk8          */ 0x40,
+    /* Song Title    */ s_v_cafe_029_seqName,
+    /* Song Number   */ 2264
+};
+
+extern const u8 s_v_cafe_030_mid[];
+struct SongHeader s_v_cafe_030_seqData = {
+    /* MIDI Sequence */ s_v_cafe_030_mid,
+    /* Sound Player  */ SFX_PLAYER_4,
+    /* Bank Number   */ INST_BANK_TTS_CAFE,
+    /* Volume        */ 127,
+    /* Priority      */ 127,
+    /* unk8          */ 0x40,
+    /* Song Title    */ s_v_cafe_030_seqName,
+    /* Song Number   */ 2265
+};
+
+extern const u8 s_v_cafe_031_mid[];
+struct SongHeader s_v_cafe_031_seqData = {
+    /* MIDI Sequence */ s_v_cafe_031_mid,
+    /* Sound Player  */ SFX_PLAYER_4,
+    /* Bank Number   */ INST_BANK_TTS_CAFE,
+    /* Volume        */ 127,
+    /* Priority      */ 127,
+    /* unk8          */ 0x40,
+    /* Song Title    */ s_v_cafe_031_seqName,
+    /* Song Number   */ 2266
+};
+
+extern const u8 s_v_cafe_032_mid[];
+struct SongHeader s_v_cafe_032_seqData = {
+    /* MIDI Sequence */ s_v_cafe_032_mid,
+    /* Sound Player  */ SFX_PLAYER_4,
+    /* Bank Number   */ INST_BANK_TTS_CAFE,
+    /* Volume        */ 127,
+    /* Priority      */ 127,
+    /* unk8          */ 0x40,
+    /* Song Title    */ s_v_cafe_032_seqName,
+    /* Song Number   */ 2267
+};
+
+extern const u8 s_v_cafe_033_mid[];
+struct SongHeader s_v_cafe_033_seqData = {
+    /* MIDI Sequence */ s_v_cafe_033_mid,
+    /* Sound Player  */ SFX_PLAYER_4,
+    /* Bank Number   */ INST_BANK_TTS_CAFE,
+    /* Volume        */ 127,
+    /* Priority      */ 127,
+    /* unk8          */ 0x40,
+    /* Song Title    */ s_v_cafe_033_seqName,
+    /* Song Number   */ 2268
+};
+
+extern const u8 s_v_cafe_034_mid[];
+struct SongHeader s_v_cafe_034_seqData = {
+    /* MIDI Sequence */ s_v_cafe_034_mid,
+    /* Sound Player  */ SFX_PLAYER_4,
+    /* Bank Number   */ INST_BANK_TTS_CAFE,
+    /* Volume        */ 127,
+    /* Priority      */ 127,
+    /* unk8          */ 0x40,
+    /* Song Title    */ s_v_cafe_034_seqName,
+    /* Song Number   */ 2269
+};
+
+extern const u8 s_v_cafe_035_mid[];
+struct SongHeader s_v_cafe_035_seqData = {
+    /* MIDI Sequence */ s_v_cafe_035_mid,
+    /* Sound Player  */ SFX_PLAYER_4,
+    /* Bank Number   */ INST_BANK_TTS_CAFE,
+    /* Volume        */ 127,
+    /* Priority      */ 127,
+    /* unk8          */ 0x40,
+    /* Song Title    */ s_v_cafe_035_seqName,
+    /* Song Number   */ 2270
+};
+
+extern const u8 s_v_cafe_036_mid[];
+struct SongHeader s_v_cafe_036_seqData = {
+    /* MIDI Sequence */ s_v_cafe_036_mid,
+    /* Sound Player  */ SFX_PLAYER_4,
+    /* Bank Number   */ INST_BANK_TTS_CAFE,
+    /* Volume        */ 127,
+    /* Priority      */ 127,
+    /* unk8          */ 0x40,
+    /* Song Title    */ s_v_cafe_036_seqName,
+    /* Song Number   */ 2271
+};
+
+extern const u8 s_v_cafe_037_mid[];
+struct SongHeader s_v_cafe_037_seqData = {
+    /* MIDI Sequence */ s_v_cafe_037_mid,
+    /* Sound Player  */ SFX_PLAYER_4,
+    /* Bank Number   */ INST_BANK_TTS_CAFE,
+    /* Volume        */ 127,
+    /* Priority      */ 127,
+    /* unk8          */ 0x40,
+    /* Song Title    */ s_v_cafe_037_seqName,
+    /* Song Number   */ 2272
+};
+
+extern const u8 s_v_cafe_038_mid[];
+struct SongHeader s_v_cafe_038_seqData = {
+    /* MIDI Sequence */ s_v_cafe_038_mid,
+    /* Sound Player  */ SFX_PLAYER_4,
+    /* Bank Number   */ INST_BANK_TTS_CAFE,
+    /* Volume        */ 127,
+    /* Priority      */ 127,
+    /* unk8          */ 0x40,
+    /* Song Title    */ s_v_cafe_038_seqName,
+    /* Song Number   */ 2273
+};
+
+extern const u8 s_v_cafe_039_mid[];
+struct SongHeader s_v_cafe_039_seqData = {
+    /* MIDI Sequence */ s_v_cafe_039_mid,
+    /* Sound Player  */ SFX_PLAYER_4,
+    /* Bank Number   */ INST_BANK_TTS_CAFE,
+    /* Volume        */ 127,
+    /* Priority      */ 127,
+    /* unk8          */ 0x40,
+    /* Song Title    */ s_v_cafe_039_seqName,
+    /* Song Number   */ 2274
+};
+
+extern const u8 s_v_cafe_040_mid[];
+struct SongHeader s_v_cafe_040_seqData = {
+    /* MIDI Sequence */ s_v_cafe_040_mid,
+    /* Sound Player  */ SFX_PLAYER_4,
+    /* Bank Number   */ INST_BANK_TTS_CAFE,
+    /* Volume        */ 127,
+    /* Priority      */ 127,
+    /* unk8          */ 0x40,
+    /* Song Title    */ s_v_cafe_040_seqName,
+    /* Song Number   */ 2275
+};
+
+extern const u8 s_v_cafe_041_mid[];
+struct SongHeader s_v_cafe_041_seqData = {
+    /* MIDI Sequence */ s_v_cafe_041_mid,
+    /* Sound Player  */ SFX_PLAYER_4,
+    /* Bank Number   */ INST_BANK_TTS_CAFE,
+    /* Volume        */ 127,
+    /* Priority      */ 127,
+    /* unk8          */ 0x40,
+    /* Song Title    */ s_v_cafe_041_seqName,
+    /* Song Number   */ 2276
+};
+
+extern const u8 s_v_cafe_042_mid[];
+struct SongHeader s_v_cafe_042_seqData = {
+    /* MIDI Sequence */ s_v_cafe_042_mid,
+    /* Sound Player  */ SFX_PLAYER_4,
+    /* Bank Number   */ INST_BANK_TTS_CAFE,
+    /* Volume        */ 127,
+    /* Priority      */ 127,
+    /* unk8          */ 0x40,
+    /* Song Title    */ s_v_cafe_042_seqName,
+    /* Song Number   */ 2277
+};
+
+extern const u8 s_v_cafe_043_mid[];
+struct SongHeader s_v_cafe_043_seqData = {
+    /* MIDI Sequence */ s_v_cafe_043_mid,
+    /* Sound Player  */ SFX_PLAYER_4,
+    /* Bank Number   */ INST_BANK_TTS_CAFE,
+    /* Volume        */ 127,
+    /* Priority      */ 127,
+    /* unk8          */ 0x40,
+    /* Song Title    */ s_v_cafe_043_seqName,
+    /* Song Number   */ 2278
+};
+
+extern const u8 s_v_cafe_044_mid[];
+struct SongHeader s_v_cafe_044_seqData = {
+    /* MIDI Sequence */ s_v_cafe_044_mid,
+    /* Sound Player  */ SFX_PLAYER_4,
+    /* Bank Number   */ INST_BANK_TTS_CAFE,
+    /* Volume        */ 127,
+    /* Priority      */ 127,
+    /* unk8          */ 0x40,
+    /* Song Title    */ s_v_cafe_044_seqName,
+    /* Song Number   */ 2279
+};
+
+extern const u8 s_v_cafe_045_mid[];
+struct SongHeader s_v_cafe_045_seqData = {
+    /* MIDI Sequence */ s_v_cafe_045_mid,
+    /* Sound Player  */ SFX_PLAYER_4,
+    /* Bank Number   */ INST_BANK_TTS_CAFE,
+    /* Volume        */ 127,
+    /* Priority      */ 127,
+    /* unk8          */ 0x40,
+    /* Song Title    */ s_v_cafe_045_seqName,
+    /* Song Number   */ 2280
+};
+
+extern const u8 s_v_cafe_046_mid[];
+struct SongHeader s_v_cafe_046_seqData = {
+    /* MIDI Sequence */ s_v_cafe_046_mid,
+    /* Sound Player  */ SFX_PLAYER_4,
+    /* Bank Number   */ INST_BANK_TTS_CAFE,
+    /* Volume        */ 127,
+    /* Priority      */ 127,
+    /* unk8          */ 0x40,
+    /* Song Title    */ s_v_cafe_046_seqName,
+    /* Song Number   */ 2281
+};
+
+extern const u8 s_v_cafe_047_mid[];
+struct SongHeader s_v_cafe_047_seqData = {
+    /* MIDI Sequence */ s_v_cafe_047_mid,
+    /* Sound Player  */ SFX_PLAYER_4,
+    /* Bank Number   */ INST_BANK_TTS_CAFE,
+    /* Volume        */ 127,
+    /* Priority      */ 127,
+    /* unk8          */ 0x40,
+    /* Song Title    */ s_v_cafe_047_seqName,
+    /* Song Number   */ 2282
+};
+
+extern const u8 s_v_cafe_048_mid[];
+struct SongHeader s_v_cafe_048_seqData = {
+    /* MIDI Sequence */ s_v_cafe_048_mid,
+    /* Sound Player  */ SFX_PLAYER_4,
+    /* Bank Number   */ INST_BANK_TTS_CAFE,
+    /* Volume        */ 127,
+    /* Priority      */ 127,
+    /* unk8          */ 0x40,
+    /* Song Title    */ s_v_cafe_048_seqName,
+    /* Song Number   */ 2283
+};
+
+extern const u8 s_v_cafe_049_mid[];
+struct SongHeader s_v_cafe_049_seqData = {
+    /* MIDI Sequence */ s_v_cafe_049_mid,
+    /* Sound Player  */ SFX_PLAYER_4,
+    /* Bank Number   */ INST_BANK_TTS_CAFE,
+    /* Volume        */ 127,
+    /* Priority      */ 127,
+    /* unk8          */ 0x40,
+    /* Song Title    */ s_v_cafe_049_seqName,
+    /* Song Number   */ 2284
+};
+
+extern const u8 s_v_cafe_050_mid[];
+struct SongHeader s_v_cafe_050_seqData = {
+    /* MIDI Sequence */ s_v_cafe_050_mid,
+    /* Sound Player  */ SFX_PLAYER_4,
+    /* Bank Number   */ INST_BANK_TTS_CAFE,
+    /* Volume        */ 127,
+    /* Priority      */ 127,
+    /* unk8          */ 0x40,
+    /* Song Title    */ s_v_cafe_050_seqName,
+    /* Song Number   */ 2285
+};
+
+extern const u8 s_v_cafe_051_mid[];
+struct SongHeader s_v_cafe_051_seqData = {
+    /* MIDI Sequence */ s_v_cafe_051_mid,
+    /* Sound Player  */ SFX_PLAYER_4,
+    /* Bank Number   */ INST_BANK_TTS_CAFE,
+    /* Volume        */ 127,
+    /* Priority      */ 127,
+    /* unk8          */ 0x40,
+    /* Song Title    */ s_v_cafe_051_seqName,
+    /* Song Number   */ 2286
+};
+
+extern const u8 s_v_cafe_052_mid[];
+struct SongHeader s_v_cafe_052_seqData = {
+    /* MIDI Sequence */ s_v_cafe_052_mid,
+    /* Sound Player  */ SFX_PLAYER_4,
+    /* Bank Number   */ INST_BANK_TTS_CAFE,
+    /* Volume        */ 127,
+    /* Priority      */ 127,
+    /* unk8          */ 0x40,
+    /* Song Title    */ s_v_cafe_052_seqName,
+    /* Song Number   */ 2287
+};
+
+extern const u8 s_v_cafe_053_mid[];
+struct SongHeader s_v_cafe_053_seqData = {
+    /* MIDI Sequence */ s_v_cafe_053_mid,
+    /* Sound Player  */ SFX_PLAYER_4,
+    /* Bank Number   */ INST_BANK_TTS_CAFE,
+    /* Volume        */ 127,
+    /* Priority      */ 127,
+    /* unk8          */ 0x40,
+    /* Song Title    */ s_v_cafe_053_seqName,
+    /* Song Number   */ 2288
+};
+
+extern const u8 s_v_cafe_054_mid[];
+struct SongHeader s_v_cafe_054_seqData = {
+    /* MIDI Sequence */ s_v_cafe_054_mid,
+    /* Sound Player  */ SFX_PLAYER_4,
+    /* Bank Number   */ INST_BANK_TTS_CAFE,
+    /* Volume        */ 127,
+    /* Priority      */ 127,
+    /* unk8          */ 0x40,
+    /* Song Title    */ s_v_cafe_054_seqName,
+    /* Song Number   */ 2289
+};
+
+extern const u8 s_v_cafe_055_mid[];
+struct SongHeader s_v_cafe_055_seqData = {
+    /* MIDI Sequence */ s_v_cafe_055_mid,
+    /* Sound Player  */ SFX_PLAYER_4,
+    /* Bank Number   */ INST_BANK_TTS_CAFE,
+    /* Volume        */ 127,
+    /* Priority      */ 127,
+    /* unk8          */ 0x40,
+    /* Song Title    */ s_v_cafe_055_seqName,
+    /* Song Number   */ 2290
+};
+
+extern const u8 s_v_cafe_056_mid[];
+struct SongHeader s_v_cafe_056_seqData = {
+    /* MIDI Sequence */ s_v_cafe_056_mid,
+    /* Sound Player  */ SFX_PLAYER_4,
+    /* Bank Number   */ INST_BANK_TTS_CAFE,
+    /* Volume        */ 127,
+    /* Priority      */ 127,
+    /* unk8          */ 0x40,
+    /* Song Title    */ s_v_cafe_056_seqName,
+    /* Song Number   */ 2291
+};
+
+extern const u8 s_v_cafe_057_mid[];
+struct SongHeader s_v_cafe_057_seqData = {
+    /* MIDI Sequence */ s_v_cafe_057_mid,
+    /* Sound Player  */ SFX_PLAYER_4,
+    /* Bank Number   */ INST_BANK_TTS_CAFE,
+    /* Volume        */ 127,
+    /* Priority      */ 127,
+    /* unk8          */ 0x40,
+    /* Song Title    */ s_v_cafe_057_seqName,
+    /* Song Number   */ 2292
+};
+
+extern const u8 s_v_cafe_058_mid[];
+struct SongHeader s_v_cafe_058_seqData = {
+    /* MIDI Sequence */ s_v_cafe_058_mid,
+    /* Sound Player  */ SFX_PLAYER_4,
+    /* Bank Number   */ INST_BANK_TTS_CAFE,
+    /* Volume        */ 127,
+    /* Priority      */ 127,
+    /* unk8          */ 0x40,
+    /* Song Title    */ s_v_cafe_058_seqName,
+    /* Song Number   */ 2293
+};
+
+extern const u8 s_v_cafe_059_mid[];
+struct SongHeader s_v_cafe_059_seqData = {
+    /* MIDI Sequence */ s_v_cafe_059_mid,
+    /* Sound Player  */ SFX_PLAYER_4,
+    /* Bank Number   */ INST_BANK_TTS_CAFE,
+    /* Volume        */ 127,
+    /* Priority      */ 127,
+    /* unk8          */ 0x40,
+    /* Song Title    */ s_v_cafe_059_seqName,
+    /* Song Number   */ 2294
+};
+
+extern const u8 s_v_cafe_060_mid[];
+struct SongHeader s_v_cafe_060_seqData = {
+    /* MIDI Sequence */ s_v_cafe_060_mid,
+    /* Sound Player  */ SFX_PLAYER_4,
+    /* Bank Number   */ INST_BANK_TTS_CAFE,
+    /* Volume        */ 127,
+    /* Priority      */ 127,
+    /* unk8          */ 0x40,
+    /* Song Title    */ s_v_cafe_060_seqName,
+    /* Song Number   */ 2295
+};
+
+extern const u8 s_v_cafe_061_mid[];
+struct SongHeader s_v_cafe_061_seqData = {
+    /* MIDI Sequence */ s_v_cafe_061_mid,
+    /* Sound Player  */ SFX_PLAYER_4,
+    /* Bank Number   */ INST_BANK_TTS_CAFE,
+    /* Volume        */ 127,
+    /* Priority      */ 127,
+    /* unk8          */ 0x40,
+    /* Song Title    */ s_v_cafe_061_seqName,
+    /* Song Number   */ 2296
+};
+
+extern const u8 s_v_cafe_062_mid[];
+struct SongHeader s_v_cafe_062_seqData = {
+    /* MIDI Sequence */ s_v_cafe_062_mid,
+    /* Sound Player  */ SFX_PLAYER_4,
+    /* Bank Number   */ INST_BANK_TTS_CAFE,
+    /* Volume        */ 127,
+    /* Priority      */ 127,
+    /* unk8          */ 0x40,
+    /* Song Title    */ s_v_cafe_062_seqName,
+    /* Song Number   */ 2297
+};
+
+extern const u8 s_v_cafe_063_mid[];
+struct SongHeader s_v_cafe_063_seqData = {
+    /* MIDI Sequence */ s_v_cafe_063_mid,
+    /* Sound Player  */ SFX_PLAYER_4,
+    /* Bank Number   */ INST_BANK_TTS_CAFE,
+    /* Volume        */ 127,
+    /* Priority      */ 127,
+    /* unk8          */ 0x40,
+    /* Song Title    */ s_v_cafe_063_seqName,
+    /* Song Number   */ 2298
+};
+
+extern const u8 s_v_cafe_064_mid[];
+struct SongHeader s_v_cafe_064_seqData = {
+    /* MIDI Sequence */ s_v_cafe_064_mid,
+    /* Sound Player  */ SFX_PLAYER_4,
+    /* Bank Number   */ INST_BANK_TTS_CAFE,
+    /* Volume        */ 127,
+    /* Priority      */ 127,
+    /* unk8          */ 0x40,
+    /* Song Title    */ s_v_cafe_064_seqName,
+    /* Song Number   */ 2299
+};
+
+extern const u8 s_v_cafe_065_mid[];
+struct SongHeader s_v_cafe_065_seqData = {
+    /* MIDI Sequence */ s_v_cafe_065_mid,
+    /* Sound Player  */ SFX_PLAYER_4,
+    /* Bank Number   */ INST_BANK_TTS_CAFE,
+    /* Volume        */ 127,
+    /* Priority      */ 127,
+    /* unk8          */ 0x40,
+    /* Song Title    */ s_v_cafe_065_seqName,
+    /* Song Number   */ 2300
+};
+
+extern const u8 s_v_cafe_066_mid[];
+struct SongHeader s_v_cafe_066_seqData = {
+    /* MIDI Sequence */ s_v_cafe_066_mid,
+    /* Sound Player  */ SFX_PLAYER_4,
+    /* Bank Number   */ INST_BANK_TTS_CAFE,
+    /* Volume        */ 127,
+    /* Priority      */ 127,
+    /* unk8          */ 0x40,
+    /* Song Title    */ s_v_cafe_066_seqName,
+    /* Song Number   */ 2301
+};
+
+extern const u8 s_v_cafe_067_mid[];
+struct SongHeader s_v_cafe_067_seqData = {
+    /* MIDI Sequence */ s_v_cafe_067_mid,
+    /* Sound Player  */ SFX_PLAYER_4,
+    /* Bank Number   */ INST_BANK_TTS_CAFE,
+    /* Volume        */ 127,
+    /* Priority      */ 127,
+    /* unk8          */ 0x40,
+    /* Song Title    */ s_v_cafe_067_seqName,
+    /* Song Number   */ 2302
+};
+
+extern const u8 s_v_cafe_068_mid[];
+struct SongHeader s_v_cafe_068_seqData = {
+    /* MIDI Sequence */ s_v_cafe_068_mid,
+    /* Sound Player  */ SFX_PLAYER_4,
+    /* Bank Number   */ INST_BANK_TTS_CAFE,
+    /* Volume        */ 127,
+    /* Priority      */ 127,
+    /* unk8          */ 0x40,
+    /* Song Title    */ s_v_cafe_068_seqName,
+    /* Song Number   */ 2303
+};
+
+extern const u8 s_v_cafe_069_mid[];
+struct SongHeader s_v_cafe_069_seqData = {
+    /* MIDI Sequence */ s_v_cafe_069_mid,
+    /* Sound Player  */ SFX_PLAYER_4,
+    /* Bank Number   */ INST_BANK_TTS_CAFE,
+    /* Volume        */ 127,
+    /* Priority      */ 127,
+    /* unk8          */ 0x40,
+    /* Song Title    */ s_v_cafe_069_seqName,
+    /* Song Number   */ 2304
+};
+
+extern const u8 s_v_cafe_070_mid[];
+struct SongHeader s_v_cafe_070_seqData = {
+    /* MIDI Sequence */ s_v_cafe_070_mid,
+    /* Sound Player  */ SFX_PLAYER_4,
+    /* Bank Number   */ INST_BANK_TTS_CAFE,
+    /* Volume        */ 127,
+    /* Priority      */ 127,
+    /* unk8          */ 0x40,
+    /* Song Title    */ s_v_cafe_070_seqName,
+    /* Song Number   */ 2305
+};
+
+extern const u8 s_v_cafe_071_mid[];
+struct SongHeader s_v_cafe_071_seqData = {
+    /* MIDI Sequence */ s_v_cafe_071_mid,
+    /* Sound Player  */ SFX_PLAYER_4,
+    /* Bank Number   */ INST_BANK_TTS_CAFE,
+    /* Volume        */ 127,
+    /* Priority      */ 127,
+    /* unk8          */ 0x40,
+    /* Song Title    */ s_v_cafe_071_seqName,
+    /* Song Number   */ 2306
+};
+
+extern const u8 s_v_cafe_072_mid[];
+struct SongHeader s_v_cafe_072_seqData = {
+    /* MIDI Sequence */ s_v_cafe_072_mid,
+    /* Sound Player  */ SFX_PLAYER_4,
+    /* Bank Number   */ INST_BANK_TTS_CAFE,
+    /* Volume        */ 127,
+    /* Priority      */ 127,
+    /* unk8          */ 0x40,
+    /* Song Title    */ s_v_cafe_072_seqName,
+    /* Song Number   */ 2307
+};
+
+extern const u8 s_v_cafe_073_mid[];
+struct SongHeader s_v_cafe_073_seqData = {
+    /* MIDI Sequence */ s_v_cafe_073_mid,
+    /* Sound Player  */ SFX_PLAYER_4,
+    /* Bank Number   */ INST_BANK_TTS_CAFE,
+    /* Volume        */ 127,
+    /* Priority      */ 127,
+    /* unk8          */ 0x40,
+    /* Song Title    */ s_v_cafe_073_seqName,
+    /* Song Number   */ 2308
+};
+
+extern const u8 s_v_cafe_074_mid[];
+struct SongHeader s_v_cafe_074_seqData = {
+    /* MIDI Sequence */ s_v_cafe_074_mid,
+    /* Sound Player  */ SFX_PLAYER_4,
+    /* Bank Number   */ INST_BANK_TTS_CAFE,
+    /* Volume        */ 127,
+    /* Priority      */ 127,
+    /* unk8          */ 0x40,
+    /* Song Title    */ s_v_cafe_074_seqName,
+    /* Song Number   */ 2309
+};
+
+extern const u8 s_v_cafe_075_mid[];
+struct SongHeader s_v_cafe_075_seqData = {
+    /* MIDI Sequence */ s_v_cafe_075_mid,
+    /* Sound Player  */ SFX_PLAYER_4,
+    /* Bank Number   */ INST_BANK_TTS_CAFE,
+    /* Volume        */ 127,
+    /* Priority      */ 127,
+    /* unk8          */ 0x40,
+    /* Song Title    */ s_v_cafe_075_seqName,
+    /* Song Number   */ 2310
+};
+
+extern const u8 s_v_cafe_076_mid[];
+struct SongHeader s_v_cafe_076_seqData = {
+    /* MIDI Sequence */ s_v_cafe_076_mid,
+    /* Sound Player  */ SFX_PLAYER_4,
+    /* Bank Number   */ INST_BANK_TTS_CAFE,
+    /* Volume        */ 127,
+    /* Priority      */ 127,
+    /* unk8          */ 0x40,
+    /* Song Title    */ s_v_cafe_076_seqName,
+    /* Song Number   */ 2311
+};
+
+extern const u8 s_v_cafe_077_mid[];
+struct SongHeader s_v_cafe_077_seqData = {
+    /* MIDI Sequence */ s_v_cafe_077_mid,
+    /* Sound Player  */ SFX_PLAYER_4,
+    /* Bank Number   */ INST_BANK_TTS_CAFE,
+    /* Volume        */ 127,
+    /* Priority      */ 127,
+    /* unk8          */ 0x40,
+    /* Song Title    */ s_v_cafe_077_seqName,
+    /* Song Number   */ 2312
+};
+
+extern const u8 s_v_cafe_078_mid[];
+struct SongHeader s_v_cafe_078_seqData = {
+    /* MIDI Sequence */ s_v_cafe_078_mid,
+    /* Sound Player  */ SFX_PLAYER_4,
+    /* Bank Number   */ INST_BANK_TTS_CAFE,
+    /* Volume        */ 127,
+    /* Priority      */ 127,
+    /* unk8          */ 0x40,
+    /* Song Title    */ s_v_cafe_078_seqName,
+    /* Song Number   */ 2313
+};
+
+extern const u8 s_v_cafe_079_mid[];
+struct SongHeader s_v_cafe_079_seqData = {
+    /* MIDI Sequence */ s_v_cafe_079_mid,
+    /* Sound Player  */ SFX_PLAYER_4,
+    /* Bank Number   */ INST_BANK_TTS_CAFE,
+    /* Volume        */ 127,
+    /* Priority      */ 127,
+    /* unk8          */ 0x40,
+    /* Song Title    */ s_v_cafe_079_seqName,
+    /* Song Number   */ 2314
+};
+
+extern const u8 s_v_cafe_080_mid[];
+struct SongHeader s_v_cafe_080_seqData = {
+    /* MIDI Sequence */ s_v_cafe_080_mid,
+    /* Sound Player  */ SFX_PLAYER_4,
+    /* Bank Number   */ INST_BANK_TTS_CAFE,
+    /* Volume        */ 127,
+    /* Priority      */ 127,
+    /* unk8          */ 0x40,
+    /* Song Title    */ s_v_cafe_080_seqName,
+    /* Song Number   */ 2315
+};
+
+extern const u8 s_v_cafe_081_mid[];
+struct SongHeader s_v_cafe_081_seqData = {
+    /* MIDI Sequence */ s_v_cafe_081_mid,
+    /* Sound Player  */ SFX_PLAYER_4,
+    /* Bank Number   */ INST_BANK_TTS_CAFE,
+    /* Volume        */ 127,
+    /* Priority      */ 127,
+    /* unk8          */ 0x40,
+    /* Song Title    */ s_v_cafe_081_seqName,
+    /* Song Number   */ 2316
+};
+
+extern const u8 s_v_cafe_082_mid[];
+struct SongHeader s_v_cafe_082_seqData = {
+    /* MIDI Sequence */ s_v_cafe_082_mid,
+    /* Sound Player  */ SFX_PLAYER_4,
+    /* Bank Number   */ INST_BANK_TTS_CAFE,
+    /* Volume        */ 127,
+    /* Priority      */ 127,
+    /* unk8          */ 0x40,
+    /* Song Title    */ s_v_cafe_082_seqName,
+    /* Song Number   */ 2317
+};
+
+extern const u8 s_v_cafe_083_mid[];
+struct SongHeader s_v_cafe_083_seqData = {
+    /* MIDI Sequence */ s_v_cafe_083_mid,
+    /* Sound Player  */ SFX_PLAYER_4,
+    /* Bank Number   */ INST_BANK_TTS_CAFE,
+    /* Volume        */ 127,
+    /* Priority      */ 127,
+    /* unk8          */ 0x40,
+    /* Song Title    */ s_v_cafe_083_seqName,
+    /* Song Number   */ 2318
+};
+
+extern const u8 s_v_cafe_084_mid[];
+struct SongHeader s_v_cafe_084_seqData = {
+    /* MIDI Sequence */ s_v_cafe_084_mid,
+    /* Sound Player  */ SFX_PLAYER_4,
+    /* Bank Number   */ INST_BANK_TTS_CAFE,
+    /* Volume        */ 127,
+    /* Priority      */ 127,
+    /* unk8          */ 0x40,
+    /* Song Title    */ s_v_cafe_084_seqName,
+    /* Song Number   */ 2319
+};
+
+extern const u8 s_v_cafe_085_mid[];
+struct SongHeader s_v_cafe_085_seqData = {
+    /* MIDI Sequence */ s_v_cafe_085_mid,
+    /* Sound Player  */ SFX_PLAYER_4,
+    /* Bank Number   */ INST_BANK_TTS_CAFE,
+    /* Volume        */ 127,
+    /* Priority      */ 127,
+    /* unk8          */ 0x40,
+    /* Song Title    */ s_v_cafe_085_seqName,
+    /* Song Number   */ 2320
+};
+
+extern const u8 s_v_cafe_086_mid[];
+struct SongHeader s_v_cafe_086_seqData = {
+    /* MIDI Sequence */ s_v_cafe_086_mid,
+    /* Sound Player  */ SFX_PLAYER_4,
+    /* Bank Number   */ INST_BANK_TTS_CAFE,
+    /* Volume        */ 127,
+    /* Priority      */ 127,
+    /* unk8          */ 0x40,
+    /* Song Title    */ s_v_cafe_086_seqName,
+    /* Song Number   */ 2321
+};
+
+extern const u8 s_v_cafe_087_mid[];
+struct SongHeader s_v_cafe_087_seqData = {
+    /* MIDI Sequence */ s_v_cafe_087_mid,
+    /* Sound Player  */ SFX_PLAYER_4,
+    /* Bank Number   */ INST_BANK_TTS_CAFE,
+    /* Volume        */ 127,
+    /* Priority      */ 127,
+    /* unk8          */ 0x40,
+    /* Song Title    */ s_v_cafe_087_seqName,
+    /* Song Number   */ 2322
+};
+
+extern const u8 s_v_cafe_088_mid[];
+struct SongHeader s_v_cafe_088_seqData = {
+    /* MIDI Sequence */ s_v_cafe_088_mid,
+    /* Sound Player  */ SFX_PLAYER_4,
+    /* Bank Number   */ INST_BANK_TTS_CAFE,
+    /* Volume        */ 127,
+    /* Priority      */ 127,
+    /* unk8          */ 0x40,
+    /* Song Title    */ s_v_cafe_088_seqName,
+    /* Song Number   */ 2323
+};
+
+extern const u8 s_v_cafe_089_mid[];
+struct SongHeader s_v_cafe_089_seqData = {
+    /* MIDI Sequence */ s_v_cafe_089_mid,
+    /* Sound Player  */ SFX_PLAYER_4,
+    /* Bank Number   */ INST_BANK_TTS_CAFE,
+    /* Volume        */ 127,
+    /* Priority      */ 127,
+    /* unk8          */ 0x40,
+    /* Song Title    */ s_v_cafe_089_seqName,
+    /* Song Number   */ 2324
+};
+
+extern const u8 s_v_cafe_090_mid[];
+struct SongHeader s_v_cafe_090_seqData = {
+    /* MIDI Sequence */ s_v_cafe_090_mid,
+    /* Sound Player  */ SFX_PLAYER_4,
+    /* Bank Number   */ INST_BANK_TTS_CAFE,
+    /* Volume        */ 127,
+    /* Priority      */ 127,
+    /* unk8          */ 0x40,
+    /* Song Title    */ s_v_cafe_090_seqName,
+    /* Song Number   */ 2325
+};
+
+extern const u8 s_v_cafe_091_mid[];
+struct SongHeader s_v_cafe_091_seqData = {
+    /* MIDI Sequence */ s_v_cafe_091_mid,
+    /* Sound Player  */ SFX_PLAYER_4,
+    /* Bank Number   */ INST_BANK_TTS_CAFE,
+    /* Volume        */ 127,
+    /* Priority      */ 127,
+    /* unk8          */ 0x40,
+    /* Song Title    */ s_v_cafe_091_seqName,
+    /* Song Number   */ 2326
+};
+
+extern const u8 s_v_cafe_092_mid[];
+struct SongHeader s_v_cafe_092_seqData = {
+    /* MIDI Sequence */ s_v_cafe_092_mid,
+    /* Sound Player  */ SFX_PLAYER_4,
+    /* Bank Number   */ INST_BANK_TTS_CAFE,
+    /* Volume        */ 127,
+    /* Priority      */ 127,
+    /* unk8          */ 0x40,
+    /* Song Title    */ s_v_cafe_092_seqName,
+    /* Song Number   */ 2327
+};
+
+extern const u8 s_v_cafe_093_mid[];
+struct SongHeader s_v_cafe_093_seqData = {
+    /* MIDI Sequence */ s_v_cafe_093_mid,
+    /* Sound Player  */ SFX_PLAYER_4,
+    /* Bank Number   */ INST_BANK_TTS_CAFE,
+    /* Volume        */ 127,
+    /* Priority      */ 127,
+    /* unk8          */ 0x40,
+    /* Song Title    */ s_v_cafe_093_seqName,
+    /* Song Number   */ 2328
+};
+
+extern const u8 s_v_cafe_094_mid[];
+struct SongHeader s_v_cafe_094_seqData = {
+    /* MIDI Sequence */ s_v_cafe_094_mid,
+    /* Sound Player  */ SFX_PLAYER_4,
+    /* Bank Number   */ INST_BANK_TTS_CAFE,
+    /* Volume        */ 127,
+    /* Priority      */ 127,
+    /* unk8          */ 0x40,
+    /* Song Title    */ s_v_cafe_094_seqName,
+    /* Song Number   */ 2329
+};
+
+extern const u8 s_v_cafe_095_mid[];
+struct SongHeader s_v_cafe_095_seqData = {
+    /* MIDI Sequence */ s_v_cafe_095_mid,
+    /* Sound Player  */ SFX_PLAYER_4,
+    /* Bank Number   */ INST_BANK_TTS_CAFE,
+    /* Volume        */ 127,
+    /* Priority      */ 127,
+    /* unk8          */ 0x40,
+    /* Song Title    */ s_v_cafe_095_seqName,
+    /* Song Number   */ 2330
+};
+
+extern const u8 s_v_cafe_096_mid[];
+struct SongHeader s_v_cafe_096_seqData = {
+    /* MIDI Sequence */ s_v_cafe_096_mid,
+    /* Sound Player  */ SFX_PLAYER_4,
+    /* Bank Number   */ INST_BANK_TTS_CAFE,
+    /* Volume        */ 127,
+    /* Priority      */ 127,
+    /* unk8          */ 0x40,
+    /* Song Title    */ s_v_cafe_096_seqName,
+    /* Song Number   */ 2331
+};
+
+extern const u8 s_v_cafe_097_mid[];
+struct SongHeader s_v_cafe_097_seqData = {
+    /* MIDI Sequence */ s_v_cafe_097_mid,
+    /* Sound Player  */ SFX_PLAYER_4,
+    /* Bank Number   */ INST_BANK_TTS_CAFE,
+    /* Volume        */ 127,
+    /* Priority      */ 127,
+    /* unk8          */ 0x40,
+    /* Song Title    */ s_v_cafe_097_seqName,
+    /* Song Number   */ 2332
+};
+
+extern const u8 s_v_cafe_098_mid[];
+struct SongHeader s_v_cafe_098_seqData = {
+    /* MIDI Sequence */ s_v_cafe_098_mid,
+    /* Sound Player  */ SFX_PLAYER_4,
+    /* Bank Number   */ INST_BANK_TTS_CAFE,
+    /* Volume        */ 127,
+    /* Priority      */ 127,
+    /* unk8          */ 0x40,
+    /* Song Title    */ s_v_cafe_098_seqName,
+    /* Song Number   */ 2333
+};
+
+extern const u8 s_v_cafe_099_mid[];
+struct SongHeader s_v_cafe_099_seqData = {
+    /* MIDI Sequence */ s_v_cafe_099_mid,
+    /* Sound Player  */ SFX_PLAYER_4,
+    /* Bank Number   */ INST_BANK_TTS_CAFE,
+    /* Volume        */ 127,
+    /* Priority      */ 127,
+    /* unk8          */ 0x40,
+    /* Song Title    */ s_v_cafe_099_seqName,
+    /* Song Number   */ 2334
+};
+
+extern const u8 s_v_cafe_100_mid[];
+struct SongHeader s_v_cafe_100_seqData = {
+    /* MIDI Sequence */ s_v_cafe_100_mid,
+    /* Sound Player  */ SFX_PLAYER_4,
+    /* Bank Number   */ INST_BANK_TTS_CAFE,
+    /* Volume        */ 127,
+    /* Priority      */ 127,
+    /* unk8          */ 0x40,
+    /* Song Title    */ s_v_cafe_100_seqName,
+    /* Song Number   */ 2335
+};
+
+extern const u8 s_v_cafe_101_mid[];
+struct SongHeader s_v_cafe_101_seqData = {
+    /* MIDI Sequence */ s_v_cafe_101_mid,
+    /* Sound Player  */ SFX_PLAYER_4,
+    /* Bank Number   */ INST_BANK_TTS_CAFE,
+    /* Volume        */ 127,
+    /* Priority      */ 127,
+    /* unk8          */ 0x40,
+    /* Song Title    */ s_v_cafe_101_seqName,
+    /* Song Number   */ 2336
+};
+
+extern const u8 s_v_cafe_102_mid[];
+struct SongHeader s_v_cafe_102_seqData = {
+    /* MIDI Sequence */ s_v_cafe_102_mid,
+    /* Sound Player  */ SFX_PLAYER_4,
+    /* Bank Number   */ INST_BANK_TTS_CAFE,
+    /* Volume        */ 127,
+    /* Priority      */ 127,
+    /* unk8          */ 0x40,
+    /* Song Title    */ s_v_cafe_102_seqName,
+    /* Song Number   */ 2337
+};
+
+extern const u8 s_v_cafe_103_mid[];
+struct SongHeader s_v_cafe_103_seqData = {
+    /* MIDI Sequence */ s_v_cafe_103_mid,
+    /* Sound Player  */ SFX_PLAYER_4,
+    /* Bank Number   */ INST_BANK_TTS_CAFE,
+    /* Volume        */ 127,
+    /* Priority      */ 127,
+    /* unk8          */ 0x40,
+    /* Song Title    */ s_v_cafe_103_seqName,
+    /* Song Number   */ 2338
+};
+
+extern const u8 s_v_cafe_104_mid[];
+struct SongHeader s_v_cafe_104_seqData = {
+    /* MIDI Sequence */ s_v_cafe_104_mid,
+    /* Sound Player  */ SFX_PLAYER_4,
+    /* Bank Number   */ INST_BANK_TTS_CAFE,
+    /* Volume        */ 127,
+    /* Priority      */ 127,
+    /* unk8          */ 0x40,
+    /* Song Title    */ s_v_cafe_104_seqName,
+    /* Song Number   */ 2339
+};
+
+extern const u8 s_v_cafe_105_mid[];
+struct SongHeader s_v_cafe_105_seqData = {
+    /* MIDI Sequence */ s_v_cafe_105_mid,
+    /* Sound Player  */ SFX_PLAYER_4,
+    /* Bank Number   */ INST_BANK_TTS_CAFE,
+    /* Volume        */ 127,
+    /* Priority      */ 127,
+    /* unk8          */ 0x40,
+    /* Song Title    */ s_v_cafe_105_seqName,
+    /* Song Number   */ 2340
+};
+
+extern const u8 s_v_cafe_106_mid[];
+struct SongHeader s_v_cafe_106_seqData = {
+    /* MIDI Sequence */ s_v_cafe_106_mid,
+    /* Sound Player  */ SFX_PLAYER_4,
+    /* Bank Number   */ INST_BANK_TTS_CAFE,
+    /* Volume        */ 127,
+    /* Priority      */ 127,
+    /* unk8          */ 0x40,
+    /* Song Title    */ s_v_cafe_106_seqName,
+    /* Song Number   */ 2341
+};
+
+extern const u8 s_v_cafe_107_mid[];
+struct SongHeader s_v_cafe_107_seqData = {
+    /* MIDI Sequence */ s_v_cafe_107_mid,
+    /* Sound Player  */ SFX_PLAYER_4,
+    /* Bank Number   */ INST_BANK_TTS_CAFE,
+    /* Volume        */ 127,
+    /* Priority      */ 127,
+    /* unk8          */ 0x40,
+    /* Song Title    */ s_v_cafe_107_seqName,
+    /* Song Number   */ 2342
+};
+
+extern const u8 s_v_cafe_108_mid[];
+struct SongHeader s_v_cafe_108_seqData = {
+    /* MIDI Sequence */ s_v_cafe_108_mid,
+    /* Sound Player  */ SFX_PLAYER_4,
+    /* Bank Number   */ INST_BANK_TTS_CAFE,
+    /* Volume        */ 127,
+    /* Priority      */ 127,
+    /* unk8          */ 0x40,
+    /* Song Title    */ s_v_cafe_108_seqName,
+    /* Song Number   */ 2343
+};
+
+extern const u8 s_v_cafe_109_mid[];
+struct SongHeader s_v_cafe_109_seqData = {
+    /* MIDI Sequence */ s_v_cafe_109_mid,
+    /* Sound Player  */ SFX_PLAYER_4,
+    /* Bank Number   */ INST_BANK_TTS_CAFE,
+    /* Volume        */ 127,
+    /* Priority      */ 127,
+    /* unk8          */ 0x40,
+    /* Song Title    */ s_v_cafe_109_seqName,
+    /* Song Number   */ 2344
+};
+
+extern const u8 s_v_cafe_110_mid[];
+struct SongHeader s_v_cafe_110_seqData = {
+    /* MIDI Sequence */ s_v_cafe_110_mid,
+    /* Sound Player  */ SFX_PLAYER_4,
+    /* Bank Number   */ INST_BANK_TTS_CAFE,
+    /* Volume        */ 127,
+    /* Priority      */ 127,
+    /* unk8          */ 0x40,
+    /* Song Title    */ s_v_cafe_110_seqName,
+    /* Song Number   */ 2345
+};
+
+extern const u8 s_v_cafe_111_mid[];
+struct SongHeader s_v_cafe_111_seqData = {
+    /* MIDI Sequence */ s_v_cafe_111_mid,
+    /* Sound Player  */ SFX_PLAYER_4,
+    /* Bank Number   */ INST_BANK_TTS_CAFE,
+    /* Volume        */ 127,
+    /* Priority      */ 127,
+    /* unk8          */ 0x40,
+    /* Song Title    */ s_v_cafe_111_seqName,
+    /* Song Number   */ 2346
+};
+
+extern const u8 s_v_cafe_112_mid[];
+struct SongHeader s_v_cafe_112_seqData = {
+    /* MIDI Sequence */ s_v_cafe_112_mid,
+    /* Sound Player  */ SFX_PLAYER_4,
+    /* Bank Number   */ INST_BANK_TTS_CAFE,
+    /* Volume        */ 127,
+    /* Priority      */ 127,
+    /* unk8          */ 0x40,
+    /* Song Title    */ s_v_cafe_112_seqName,
+    /* Song Number   */ 2347
+};
+
+extern const u8 s_v_cafe_113_mid[];
+struct SongHeader s_v_cafe_113_seqData = {
+    /* MIDI Sequence */ s_v_cafe_113_mid,
+    /* Sound Player  */ SFX_PLAYER_4,
+    /* Bank Number   */ INST_BANK_TTS_CAFE,
+    /* Volume        */ 127,
+    /* Priority      */ 127,
+    /* unk8          */ 0x40,
+    /* Song Title    */ s_v_cafe_113_seqName,
+    /* Song Number   */ 2348
+};
+
+extern const u8 s_v_cafe_114_mid[];
+struct SongHeader s_v_cafe_114_seqData = {
+    /* MIDI Sequence */ s_v_cafe_114_mid,
+    /* Sound Player  */ SFX_PLAYER_4,
+    /* Bank Number   */ INST_BANK_TTS_CAFE,
+    /* Volume        */ 127,
+    /* Priority      */ 127,
+    /* unk8          */ 0x40,
+    /* Song Title    */ s_v_cafe_114_seqName,
+    /* Song Number   */ 2349
+};
+
+extern const u8 s_v_cafe_115_mid[];
+struct SongHeader s_v_cafe_115_seqData = {
+    /* MIDI Sequence */ s_v_cafe_115_mid,
+    /* Sound Player  */ SFX_PLAYER_4,
+    /* Bank Number   */ INST_BANK_TTS_CAFE,
+    /* Volume        */ 127,
+    /* Priority      */ 127,
+    /* unk8          */ 0x40,
+    /* Song Title    */ s_v_cafe_115_seqName,
+    /* Song Number   */ 2350
+};
+
+extern const u8 s_v_cafe_116_mid[];
+struct SongHeader s_v_cafe_116_seqData = {
+    /* MIDI Sequence */ s_v_cafe_116_mid,
+    /* Sound Player  */ SFX_PLAYER_4,
+    /* Bank Number   */ INST_BANK_TTS_CAFE,
+    /* Volume        */ 127,
+    /* Priority      */ 127,
+    /* unk8          */ 0x40,
+    /* Song Title    */ s_v_cafe_116_seqName,
+    /* Song Number   */ 2351
+};
+
+extern const u8 s_v_cafe_117_mid[];
+struct SongHeader s_v_cafe_117_seqData = {
+    /* MIDI Sequence */ s_v_cafe_117_mid,
+    /* Sound Player  */ SFX_PLAYER_4,
+    /* Bank Number   */ INST_BANK_TTS_CAFE,
+    /* Volume        */ 127,
+    /* Priority      */ 127,
+    /* unk8          */ 0x40,
+    /* Song Title    */ s_v_cafe_117_seqName,
+    /* Song Number   */ 2352
+};
+
+extern const u8 s_v_cafe_118_mid[];
+struct SongHeader s_v_cafe_118_seqData = {
+    /* MIDI Sequence */ s_v_cafe_118_mid,
+    /* Sound Player  */ SFX_PLAYER_4,
+    /* Bank Number   */ INST_BANK_TTS_CAFE,
+    /* Volume        */ 127,
+    /* Priority      */ 127,
+    /* unk8          */ 0x40,
+    /* Song Title    */ s_v_cafe_118_seqName,
+    /* Song Number   */ 2353
+};
+
+extern const u8 s_v_cafe_119_mid[];
+struct SongHeader s_v_cafe_119_seqData = {
+    /* MIDI Sequence */ s_v_cafe_119_mid,
+    /* Sound Player  */ SFX_PLAYER_4,
+    /* Bank Number   */ INST_BANK_TTS_CAFE,
+    /* Volume        */ 127,
+    /* Priority      */ 127,
+    /* unk8          */ 0x40,
+    /* Song Title    */ s_v_cafe_119_seqName,
+    /* Song Number   */ 2354
+};
+
+extern const u8 s_v_cafe_120_mid[];
+struct SongHeader s_v_cafe_120_seqData = {
+    /* MIDI Sequence */ s_v_cafe_120_mid,
+    /* Sound Player  */ SFX_PLAYER_4,
+    /* Bank Number   */ INST_BANK_TTS_CAFE,
+    /* Volume        */ 127,
+    /* Priority      */ 127,
+    /* unk8          */ 0x40,
+    /* Song Title    */ s_v_cafe_120_seqName,
+    /* Song Number   */ 2355
+};
+
+extern const u8 s_v_cafe_121_mid[];
+struct SongHeader s_v_cafe_121_seqData = {
+    /* MIDI Sequence */ s_v_cafe_121_mid,
+    /* Sound Player  */ SFX_PLAYER_4,
+    /* Bank Number   */ INST_BANK_TTS_CAFE,
+    /* Volume        */ 127,
+    /* Priority      */ 127,
+    /* unk8          */ 0x40,
+    /* Song Title    */ s_v_cafe_121_seqName,
+    /* Song Number   */ 2356
+};
+
+extern const u8 s_v_cafe_122_mid[];
+struct SongHeader s_v_cafe_122_seqData = {
+    /* MIDI Sequence */ s_v_cafe_122_mid,
+    /* Sound Player  */ SFX_PLAYER_4,
+    /* Bank Number   */ INST_BANK_TTS_CAFE,
+    /* Volume        */ 127,
+    /* Priority      */ 127,
+    /* unk8          */ 0x40,
+    /* Song Title    */ s_v_cafe_122_seqName,
+    /* Song Number   */ 2357
+};
+
+extern const u8 s_v_cafe_123_mid[];
+struct SongHeader s_v_cafe_123_seqData = {
+    /* MIDI Sequence */ s_v_cafe_123_mid,
+    /* Sound Player  */ SFX_PLAYER_4,
+    /* Bank Number   */ INST_BANK_TTS_CAFE,
+    /* Volume        */ 127,
+    /* Priority      */ 127,
+    /* unk8          */ 0x40,
+    /* Song Title    */ s_v_cafe_123_seqName,
+    /* Song Number   */ 2358
+};
+
+extern const u8 s_v_cafe_124_mid[];
+struct SongHeader s_v_cafe_124_seqData = {
+    /* MIDI Sequence */ s_v_cafe_124_mid,
+    /* Sound Player  */ SFX_PLAYER_4,
+    /* Bank Number   */ INST_BANK_TTS_CAFE,
+    /* Volume        */ 127,
+    /* Priority      */ 127,
+    /* unk8          */ 0x40,
+    /* Song Title    */ s_v_cafe_124_seqName,
+    /* Song Number   */ 2359
+};
+
+extern const u8 s_v_cafe_125_mid[];
+struct SongHeader s_v_cafe_125_seqData = {
+    /* MIDI Sequence */ s_v_cafe_125_mid,
+    /* Sound Player  */ SFX_PLAYER_4,
+    /* Bank Number   */ INST_BANK_TTS_CAFE,
+    /* Volume        */ 127,
+    /* Priority      */ 127,
+    /* unk8          */ 0x40,
+    /* Song Title    */ s_v_cafe_125_seqName,
+    /* Song Number   */ 2360
+};
+
+extern const u8 s_v_cafe_126_mid[];
+struct SongHeader s_v_cafe_126_seqData = {
+    /* MIDI Sequence */ s_v_cafe_126_mid,
+    /* Sound Player  */ SFX_PLAYER_4,
+    /* Bank Number   */ INST_BANK_TTS_CAFE,
+    /* Volume        */ 127,
+    /* Priority      */ 127,
+    /* unk8          */ 0x40,
+    /* Song Title    */ s_v_cafe_126_seqName,
+    /* Song Number   */ 2361
+};
+
+extern const u8 s_v_cafe_127_mid[];
+struct SongHeader s_v_cafe_127_seqData = {
+    /* MIDI Sequence */ s_v_cafe_127_mid,
+    /* Sound Player  */ SFX_PLAYER_4,
+    /* Bank Number   */ INST_BANK_TTS_CAFE,
+    /* Volume        */ 127,
+    /* Priority      */ 127,
+    /* unk8          */ 0x40,
+    /* Song Title    */ s_v_cafe_127_seqName,
+    /* Song Number   */ 2362
+};
+
+extern const u8 s_v_cafe_128_mid[];
+struct SongHeader s_v_cafe_128_seqData = {
+    /* MIDI Sequence */ s_v_cafe_128_mid,
+    /* Sound Player  */ SFX_PLAYER_4,
+    /* Bank Number   */ INST_BANK_TTS_CAFE2,
+    /* Volume        */ 127,
+    /* Priority      */ 127,
+    /* unk8          */ 0x40,
+    /* Song Title    */ s_v_cafe_128_seqName,
+    /* Song Number   */ 2363
+};
+
+extern const u8 s_v_cafe_129_mid[];
+struct SongHeader s_v_cafe_129_seqData = {
+    /* MIDI Sequence */ s_v_cafe_129_mid,
+    /* Sound Player  */ SFX_PLAYER_4,
+    /* Bank Number   */ INST_BANK_TTS_CAFE2,
+    /* Volume        */ 127,
+    /* Priority      */ 127,
+    /* unk8          */ 0x40,
+    /* Song Title    */ s_v_cafe_129_seqName,
+    /* Song Number   */ 2364
+};
+
+extern const u8 s_v_cafe_130_mid[];
+struct SongHeader s_v_cafe_130_seqData = {
+    /* MIDI Sequence */ s_v_cafe_130_mid,
+    /* Sound Player  */ SFX_PLAYER_4,
+    /* Bank Number   */ INST_BANK_TTS_CAFE2,
+    /* Volume        */ 127,
+    /* Priority      */ 127,
+    /* unk8          */ 0x40,
+    /* Song Title    */ s_v_cafe_130_seqName,
+    /* Song Number   */ 2365
+};
+
+extern const u8 s_v_cafe_131_mid[];
+struct SongHeader s_v_cafe_131_seqData = {
+    /* MIDI Sequence */ s_v_cafe_131_mid,
+    /* Sound Player  */ SFX_PLAYER_4,
+    /* Bank Number   */ INST_BANK_TTS_CAFE2,
+    /* Volume        */ 127,
+    /* Priority      */ 127,
+    /* unk8          */ 0x40,
+    /* Song Title    */ s_v_cafe_131_seqName,
+    /* Song Number   */ 2366
+};
+
+extern const u8 s_v_cafe_132_mid[];
+struct SongHeader s_v_cafe_132_seqData = {
+    /* MIDI Sequence */ s_v_cafe_132_mid,
+    /* Sound Player  */ SFX_PLAYER_4,
+    /* Bank Number   */ INST_BANK_TTS_CAFE2,
+    /* Volume        */ 127,
+    /* Priority      */ 127,
+    /* unk8          */ 0x40,
+    /* Song Title    */ s_v_cafe_132_seqName,
+    /* Song Number   */ 2367
+};
+
+extern const u8 s_v_cafe_133_mid[];
+struct SongHeader s_v_cafe_133_seqData = {
+    /* MIDI Sequence */ s_v_cafe_133_mid,
+    /* Sound Player  */ SFX_PLAYER_4,
+    /* Bank Number   */ INST_BANK_TTS_CAFE2,
+    /* Volume        */ 127,
+    /* Priority      */ 127,
+    /* unk8          */ 0x40,
+    /* Song Title    */ s_v_cafe_133_seqName,
+    /* Song Number   */ 2368
+};
+
+extern const u8 s_v_cafe_134_mid[];
+struct SongHeader s_v_cafe_134_seqData = {
+    /* MIDI Sequence */ s_v_cafe_134_mid,
+    /* Sound Player  */ SFX_PLAYER_4,
+    /* Bank Number   */ INST_BANK_TTS_CAFE2,
+    /* Volume        */ 127,
+    /* Priority      */ 127,
+    /* unk8          */ 0x40,
+    /* Song Title    */ s_v_cafe_134_seqName,
+    /* Song Number   */ 2369
+};
+
+extern const u8 s_v_cafe_135_mid[];
+struct SongHeader s_v_cafe_135_seqData = {
+    /* MIDI Sequence */ s_v_cafe_135_mid,
+    /* Sound Player  */ SFX_PLAYER_4,
+    /* Bank Number   */ INST_BANK_TTS_CAFE2,
+    /* Volume        */ 127,
+    /* Priority      */ 127,
+    /* unk8          */ 0x40,
+    /* Song Title    */ s_v_cafe_135_seqName,
+    /* Song Number   */ 2370
+};
+
+extern const u8 s_v_cafe_136_mid[];
+struct SongHeader s_v_cafe_136_seqData = {
+    /* MIDI Sequence */ s_v_cafe_136_mid,
+    /* Sound Player  */ SFX_PLAYER_4,
+    /* Bank Number   */ INST_BANK_TTS_CAFE2,
+    /* Volume        */ 127,
+    /* Priority      */ 127,
+    /* unk8          */ 0x40,
+    /* Song Title    */ s_v_cafe_136_seqName,
+    /* Song Number   */ 2371
+};
+
+extern const u8 s_v_cafe_137_mid[];
+struct SongHeader s_v_cafe_137_seqData = {
+    /* MIDI Sequence */ s_v_cafe_137_mid,
+    /* Sound Player  */ SFX_PLAYER_4,
+    /* Bank Number   */ INST_BANK_TTS_CAFE2,
+    /* Volume        */ 127,
+    /* Priority      */ 127,
+    /* unk8          */ 0x40,
+    /* Song Title    */ s_v_cafe_137_seqName,
+    /* Song Number   */ 2372
+};
+
+extern const u8 s_v_cafe_138_mid[];
+struct SongHeader s_v_cafe_138_seqData = {
+    /* MIDI Sequence */ s_v_cafe_138_mid,
+    /* Sound Player  */ SFX_PLAYER_4,
+    /* Bank Number   */ INST_BANK_TTS_CAFE2,
+    /* Volume        */ 127,
+    /* Priority      */ 127,
+    /* unk8          */ 0x40,
+    /* Song Title    */ s_v_cafe_138_seqName,
+    /* Song Number   */ 2373
+};
+
+extern const u8 s_v_cafe_139_mid[];
+struct SongHeader s_v_cafe_139_seqData = {
+    /* MIDI Sequence */ s_v_cafe_139_mid,
+    /* Sound Player  */ SFX_PLAYER_4,
+    /* Bank Number   */ INST_BANK_TTS_CAFE2,
+    /* Volume        */ 127,
+    /* Priority      */ 127,
+    /* unk8          */ 0x40,
+    /* Song Title    */ s_v_cafe_139_seqName,
+    /* Song Number   */ 2374
+};
+
+extern const u8 s_v_cafe_dyn0_pre_mid[];
+struct SongHeader s_v_cafe_dyn0_pre_seqData = {
+    /* MIDI Sequence */ s_v_cafe_dyn0_pre_mid,
+    /* Sound Player  */ SFX_PLAYER_4,
+    /* Bank Number   */ INST_BANK_TTS_MENU,
+    /* Volume        */ 127,
+    /* Priority      */ 127,
+    /* unk8          */ 0x40,
+    /* Song Title    */ s_v_cafe_dyn0_pre_seqName,
+    /* Song Number   */ 2375
+};
+
+extern const u8 s_v_cafe_dyn0_post_mid[];
+struct SongHeader s_v_cafe_dyn0_post_seqData = {
+    /* MIDI Sequence */ s_v_cafe_dyn0_post_mid,
+    /* Sound Player  */ SFX_PLAYER_4,
+    /* Bank Number   */ INST_BANK_TTS_MENU,
+    /* Volume        */ 127,
+    /* Priority      */ 127,
+    /* unk8          */ 0x40,
+    /* Song Title    */ s_v_cafe_dyn0_post_seqName,
+    /* Song Number   */ 2376
+};
+
+extern const u8 s_v_cafe_dyn1_pre_mid[];
+struct SongHeader s_v_cafe_dyn1_pre_seqData = {
+    /* MIDI Sequence */ s_v_cafe_dyn1_pre_mid,
+    /* Sound Player  */ SFX_PLAYER_4,
+    /* Bank Number   */ INST_BANK_TTS_MENU,
+    /* Volume        */ 127,
+    /* Priority      */ 127,
+    /* unk8          */ 0x40,
+    /* Song Title    */ s_v_cafe_dyn1_pre_seqName,
+    /* Song Number   */ 2377
+};
+
+extern const u8 s_v_cafe_dyn1_post_mid[];
+struct SongHeader s_v_cafe_dyn1_post_seqData = {
+    /* MIDI Sequence */ s_v_cafe_dyn1_post_mid,
+    /* Sound Player  */ SFX_PLAYER_4,
+    /* Bank Number   */ INST_BANK_TTS_MENU,
+    /* Volume        */ 127,
+    /* Priority      */ 127,
+    /* unk8          */ 0x40,
+    /* Song Title    */ s_v_cafe_dyn1_post_seqName,
+    /* Song Number   */ 2378
+};
+
+extern const u8 s_v_cafe_dyn2_pre_mid[];
+struct SongHeader s_v_cafe_dyn2_pre_seqData = {
+    /* MIDI Sequence */ s_v_cafe_dyn2_pre_mid,
+    /* Sound Player  */ SFX_PLAYER_4,
+    /* Bank Number   */ INST_BANK_TTS_MENU,
+    /* Volume        */ 127,
+    /* Priority      */ 127,
+    /* unk8          */ 0x40,
+    /* Song Title    */ s_v_cafe_dyn2_pre_seqName,
+    /* Song Number   */ 2379
+};
+
+extern const u8 s_v_cafe_dyn2_post_mid[];
+struct SongHeader s_v_cafe_dyn2_post_seqData = {
+    /* MIDI Sequence */ s_v_cafe_dyn2_post_mid,
+    /* Sound Player  */ SFX_PLAYER_4,
+    /* Bank Number   */ INST_BANK_TTS_MENU,
+    /* Volume        */ 127,
+    /* Priority      */ 127,
+    /* unk8          */ 0x40,
+    /* Song Title    */ s_v_cafe_dyn2_post_seqName,
+    /* Song Number   */ 2380
+};
+
+extern const u8 s_v_cafe_dyn3_pre_mid[];
+struct SongHeader s_v_cafe_dyn3_pre_seqData = {
+    /* MIDI Sequence */ s_v_cafe_dyn3_pre_mid,
+    /* Sound Player  */ SFX_PLAYER_4,
+    /* Bank Number   */ INST_BANK_TTS_MENU,
+    /* Volume        */ 127,
+    /* Priority      */ 127,
+    /* unk8          */ 0x40,
+    /* Song Title    */ s_v_cafe_dyn3_pre_seqName,
+    /* Song Number   */ 2381
+};
+
+extern const u8 s_v_cafe_dyn3_post_mid[];
+struct SongHeader s_v_cafe_dyn3_post_seqData = {
+    /* MIDI Sequence */ s_v_cafe_dyn3_post_mid,
+    /* Sound Player  */ SFX_PLAYER_4,
+    /* Bank Number   */ INST_BANK_TTS_MENU,
+    /* Volume        */ 127,
+    /* Priority      */ 127,
+    /* unk8          */ 0x40,
+    /* Song Title    */ s_v_cafe_dyn3_post_seqName,
+    /* Song Number   */ 2382
+};
+
+extern const u8 s_v_cafe_dyn4_pre_mid[];
+struct SongHeader s_v_cafe_dyn4_pre_seqData = {
+    /* MIDI Sequence */ s_v_cafe_dyn4_pre_mid,
+    /* Sound Player  */ SFX_PLAYER_4,
+    /* Bank Number   */ INST_BANK_TTS_MENU,
+    /* Volume        */ 127,
+    /* Priority      */ 127,
+    /* unk8          */ 0x40,
+    /* Song Title    */ s_v_cafe_dyn4_pre_seqName,
+    /* Song Number   */ 2383
+};
+
+extern const u8 s_v_cafe_dyn4_post_mid[];
+struct SongHeader s_v_cafe_dyn4_post_seqData = {
+    /* MIDI Sequence */ s_v_cafe_dyn4_post_mid,
+    /* Sound Player  */ SFX_PLAYER_4,
+    /* Bank Number   */ INST_BANK_TTS_MENU,
+    /* Volume        */ 127,
+    /* Priority      */ 127,
+    /* unk8          */ 0x40,
+    /* Song Title    */ s_v_cafe_dyn4_post_seqName,
+    /* Song Number   */ 2384
+};

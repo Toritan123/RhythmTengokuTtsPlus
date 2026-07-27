@@ -2188,6 +2188,43 @@ union Instrument inst_bank_mo_ex[] = {
 // 34 Instruments
 // 35 Instruments
 // 36 Instruments
+// 1 Instruments
+// 1 Instruments
+// 2 Instruments
+// 3 Instruments
+// 4 Instruments
+// 5 Instruments
+// 6 Instruments
+// 7 Instruments
+// 8 Instruments
+// 9 Instruments
+// 10 Instruments
+// 11 Instruments
+// 12 Instruments
+// 13 Instruments
+// 14 Instruments
+// 15 Instruments
+// 16 Instruments
+// 17 Instruments
+// 18 Instruments
+// 19 Instruments
+// 20 Instruments
+// 21 Instruments
+// 22 Instruments
+// 23 Instruments
+// 24 Instruments
+// 25 Instruments
+// 26 Instruments
+// 27 Instruments
+// 28 Instruments
+// 29 Instruments
+// 30 Instruments
+// 31 Instruments
+// 32 Instruments
+// 33 Instruments
+// 34 Instruments
+// 35 Instruments
+// 36 Instruments
 // 37 Instruments
 union Instrument inst_bank_tts[] = {
     /* 000 */ { .pcm = &instrument_pcm_5000 } , { .pcm = &instrument_pcm_5001 } , { .pcm = &instrument_pcm_5002 } , { .pcm = &instrument_pcm_5003 },
@@ -2367,6 +2404,58 @@ union Instrument inst_bank_tts[] = {
 // 49 Instruments
 // 50 Instruments
 // 51 Instruments
+// 1 Instruments
+// 1 Instruments
+// 2 Instruments
+// 3 Instruments
+// 4 Instruments
+// 5 Instruments
+// 6 Instruments
+// 7 Instruments
+// 8 Instruments
+// 9 Instruments
+// 10 Instruments
+// 11 Instruments
+// 12 Instruments
+// 13 Instruments
+// 14 Instruments
+// 15 Instruments
+// 16 Instruments
+// 17 Instruments
+// 18 Instruments
+// 19 Instruments
+// 20 Instruments
+// 21 Instruments
+// 22 Instruments
+// 23 Instruments
+// 24 Instruments
+// 25 Instruments
+// 26 Instruments
+// 27 Instruments
+// 28 Instruments
+// 29 Instruments
+// 30 Instruments
+// 31 Instruments
+// 32 Instruments
+// 33 Instruments
+// 34 Instruments
+// 35 Instruments
+// 36 Instruments
+// 37 Instruments
+// 38 Instruments
+// 39 Instruments
+// 40 Instruments
+// 41 Instruments
+// 42 Instruments
+// 43 Instruments
+// 44 Instruments
+// 45 Instruments
+// 46 Instruments
+// 47 Instruments
+// 48 Instruments
+// 49 Instruments
+// 50 Instruments
+// 51 Instruments
 // 52 Instruments
 union Instrument inst_bank_tts_desc[] = {
     /* 000 */ { .pcm = &instrument_pcm_5037 } , { .pcm = &instrument_pcm_5041 } , { .pcm = &instrument_pcm_5045 } , { .pcm = &instrument_pcm_5049 },
@@ -2440,6 +2529,61 @@ union Instrument inst_bank_tts_desc[] = {
 // 53 Instruments
 // 54 Instruments
 // 55 Instruments
+// 1 Instruments
+// 1 Instruments
+// 2 Instruments
+// 3 Instruments
+// 4 Instruments
+// 5 Instruments
+// 6 Instruments
+// 7 Instruments
+// 8 Instruments
+// 9 Instruments
+// 10 Instruments
+// 11 Instruments
+// 12 Instruments
+// 13 Instruments
+// 14 Instruments
+// 15 Instruments
+// 16 Instruments
+// 17 Instruments
+// 18 Instruments
+// 19 Instruments
+// 20 Instruments
+// 21 Instruments
+// 22 Instruments
+// 23 Instruments
+// 24 Instruments
+// 25 Instruments
+// 26 Instruments
+// 27 Instruments
+// 28 Instruments
+// 29 Instruments
+// 30 Instruments
+// 31 Instruments
+// 32 Instruments
+// 33 Instruments
+// 34 Instruments
+// 35 Instruments
+// 36 Instruments
+// 37 Instruments
+// 38 Instruments
+// 39 Instruments
+// 40 Instruments
+// 41 Instruments
+// 42 Instruments
+// 43 Instruments
+// 44 Instruments
+// 45 Instruments
+// 46 Instruments
+// 47 Instruments
+// 48 Instruments
+// 49 Instruments
+// 50 Instruments
+// 51 Instruments
+// 52 Instruments
+// 53 Instruments
+// 54 Instruments
 // 1 Instruments
 // 1 Instruments
 // 2 Instruments
@@ -2732,6 +2876,60 @@ union Instrument inst_bank_tts_try_again[] = {
 // 51 Instruments
 // 52 Instruments
 // 53 Instruments
+// 1 Instruments
+// 1 Instruments
+// 2 Instruments
+// 3 Instruments
+// 4 Instruments
+// 5 Instruments
+// 6 Instruments
+// 7 Instruments
+// 8 Instruments
+// 9 Instruments
+// 10 Instruments
+// 11 Instruments
+// 12 Instruments
+// 13 Instruments
+// 14 Instruments
+// 15 Instruments
+// 16 Instruments
+// 17 Instruments
+// 18 Instruments
+// 19 Instruments
+// 20 Instruments
+// 21 Instruments
+// 22 Instruments
+// 23 Instruments
+// 24 Instruments
+// 25 Instruments
+// 26 Instruments
+// 27 Instruments
+// 28 Instruments
+// 29 Instruments
+// 30 Instruments
+// 31 Instruments
+// 32 Instruments
+// 33 Instruments
+// 34 Instruments
+// 35 Instruments
+// 36 Instruments
+// 37 Instruments
+// 38 Instruments
+// 39 Instruments
+// 40 Instruments
+// 41 Instruments
+// 42 Instruments
+// 43 Instruments
+// 44 Instruments
+// 45 Instruments
+// 46 Instruments
+// 47 Instruments
+// 48 Instruments
+// 49 Instruments
+// 50 Instruments
+// 51 Instruments
+// 52 Instruments
+// 53 Instruments
 // 54 Instruments
 union Instrument inst_bank_tts_ok[] = {
     /* 000 */ { .pcm = &instrument_pcm_5039 } , { .pcm = &instrument_pcm_5043 } , { .pcm = &instrument_pcm_5047 } , { .pcm = &instrument_pcm_5051 },
@@ -2806,6 +3004,61 @@ union Instrument inst_bank_tts_ok[] = {
 // 53 Instruments
 // 54 Instruments
 // 55 Instruments
+// 1 Instruments
+// 1 Instruments
+// 2 Instruments
+// 3 Instruments
+// 4 Instruments
+// 5 Instruments
+// 6 Instruments
+// 7 Instruments
+// 8 Instruments
+// 9 Instruments
+// 10 Instruments
+// 11 Instruments
+// 12 Instruments
+// 13 Instruments
+// 14 Instruments
+// 15 Instruments
+// 16 Instruments
+// 17 Instruments
+// 18 Instruments
+// 19 Instruments
+// 20 Instruments
+// 21 Instruments
+// 22 Instruments
+// 23 Instruments
+// 24 Instruments
+// 25 Instruments
+// 26 Instruments
+// 27 Instruments
+// 28 Instruments
+// 29 Instruments
+// 30 Instruments
+// 31 Instruments
+// 32 Instruments
+// 33 Instruments
+// 34 Instruments
+// 35 Instruments
+// 36 Instruments
+// 37 Instruments
+// 38 Instruments
+// 39 Instruments
+// 40 Instruments
+// 41 Instruments
+// 42 Instruments
+// 43 Instruments
+// 44 Instruments
+// 45 Instruments
+// 46 Instruments
+// 47 Instruments
+// 48 Instruments
+// 49 Instruments
+// 50 Instruments
+// 51 Instruments
+// 52 Instruments
+// 53 Instruments
+// 54 Instruments
 // 1 Instruments
 // 1 Instruments
 // 2 Instruments
@@ -3065,7 +3318,54 @@ union Instrument inst_bank_tts_superb[] = {
 // 34 Instruments
 // 35 Instruments
 // 36 Instruments
+// 1 Instruments
+// 1 Instruments
+// 2 Instruments
+// 3 Instruments
+// 4 Instruments
+// 5 Instruments
+// 6 Instruments
+// 7 Instruments
+// 8 Instruments
+// 9 Instruments
+// 10 Instruments
+// 11 Instruments
+// 12 Instruments
+// 13 Instruments
+// 14 Instruments
+// 15 Instruments
+// 16 Instruments
+// 17 Instruments
+// 18 Instruments
+// 19 Instruments
+// 20 Instruments
+// 21 Instruments
+// 22 Instruments
+// 23 Instruments
+// 24 Instruments
+// 25 Instruments
+// 26 Instruments
+// 27 Instruments
+// 28 Instruments
+// 29 Instruments
+// 30 Instruments
+// 31 Instruments
+// 32 Instruments
+// 33 Instruments
+// 34 Instruments
+// 35 Instruments
+// 36 Instruments
 // 37 Instruments
+// 38 Instruments
+// 39 Instruments
+// 40 Instruments
+// 41 Instruments
+// 42 Instruments
+// 43 Instruments
+// 44 Instruments
+// 45 Instruments
+// 46 Instruments
+// 47 Instruments
 union Instrument inst_bank_tts_menu[] = {
     /* 000 */ { .pcm = &instrument_pcm_5253 } , { .pcm = &instrument_pcm_5254 } , { .pcm = &instrument_pcm_5255 } , { .pcm = &instrument_pcm_5256 },
     /* 004 */ { .pcm = &instrument_pcm_5257 } , { .pcm = &instrument_pcm_5258 } , { .pcm = &instrument_pcm_5259 } , { .pcm = &instrument_pcm_5260 },
@@ -3076,5 +3376,190 @@ union Instrument inst_bank_tts_menu[] = {
     /* 024 */ { .pcm = &instrument_pcm_5277 } , { .pcm = &instrument_pcm_5278 } , { .pcm = &instrument_pcm_5279 } , { .pcm = &instrument_pcm_5280 },
     /* 028 */ { .pcm = &instrument_pcm_5281 } , { .pcm = &instrument_pcm_5282 } , { .pcm = &instrument_pcm_5283 } , { .pcm = &instrument_pcm_5284 },
     /* 032 */ { .pcm = &instrument_pcm_5285 } , { .pcm = &instrument_pcm_5286 } , { .pcm = &instrument_pcm_5287 } , { .pcm = &instrument_pcm_5288 },
-    /* 036 */ { .pcm = &instrument_pcm_5289 }
+    /* 036 */ { .pcm = &instrument_pcm_5289 } , { .pcm = &instrument_pcm_5430 } , { .pcm = &instrument_pcm_5431 } , { .pcm = &instrument_pcm_5432 },
+    /* 040 */ { .pcm = &instrument_pcm_5433 } , { .pcm = &instrument_pcm_5434 } , { .pcm = &instrument_pcm_5435 } , { .pcm = &instrument_pcm_5436 },
+    /* 044 */ { .pcm = &instrument_pcm_5437 } , { .pcm = &instrument_pcm_5438 } , { .pcm = &instrument_pcm_5439 }
+};
+
+// 1 Instruments
+// 1 Instruments
+// 2 Instruments
+// 3 Instruments
+// 4 Instruments
+// 5 Instruments
+// 6 Instruments
+// 7 Instruments
+// 8 Instruments
+// 9 Instruments
+// 10 Instruments
+// 11 Instruments
+// 12 Instruments
+// 13 Instruments
+// 14 Instruments
+// 15 Instruments
+// 16 Instruments
+// 17 Instruments
+// 18 Instruments
+// 19 Instruments
+// 20 Instruments
+// 21 Instruments
+// 22 Instruments
+// 23 Instruments
+// 24 Instruments
+// 25 Instruments
+// 26 Instruments
+// 27 Instruments
+// 28 Instruments
+// 29 Instruments
+// 30 Instruments
+// 31 Instruments
+// 32 Instruments
+// 33 Instruments
+// 34 Instruments
+// 35 Instruments
+// 36 Instruments
+// 37 Instruments
+// 38 Instruments
+// 39 Instruments
+// 40 Instruments
+// 41 Instruments
+// 42 Instruments
+// 43 Instruments
+// 44 Instruments
+// 45 Instruments
+// 46 Instruments
+// 47 Instruments
+// 48 Instruments
+// 49 Instruments
+// 50 Instruments
+// 51 Instruments
+// 52 Instruments
+// 53 Instruments
+// 54 Instruments
+// 55 Instruments
+// 56 Instruments
+// 57 Instruments
+// 58 Instruments
+// 59 Instruments
+// 60 Instruments
+// 61 Instruments
+// 62 Instruments
+// 63 Instruments
+// 64 Instruments
+// 65 Instruments
+// 66 Instruments
+// 67 Instruments
+// 68 Instruments
+// 69 Instruments
+// 70 Instruments
+// 71 Instruments
+// 72 Instruments
+// 73 Instruments
+// 74 Instruments
+// 75 Instruments
+// 76 Instruments
+// 77 Instruments
+// 78 Instruments
+// 79 Instruments
+// 80 Instruments
+// 81 Instruments
+// 82 Instruments
+// 83 Instruments
+// 84 Instruments
+// 85 Instruments
+// 86 Instruments
+// 87 Instruments
+// 88 Instruments
+// 89 Instruments
+// 90 Instruments
+// 91 Instruments
+// 92 Instruments
+// 93 Instruments
+// 94 Instruments
+// 95 Instruments
+// 96 Instruments
+// 97 Instruments
+// 98 Instruments
+// 99 Instruments
+// 100 Instruments
+// 101 Instruments
+// 102 Instruments
+// 103 Instruments
+// 104 Instruments
+// 105 Instruments
+// 106 Instruments
+// 107 Instruments
+// 108 Instruments
+// 109 Instruments
+// 110 Instruments
+// 111 Instruments
+// 112 Instruments
+// 113 Instruments
+// 114 Instruments
+// 115 Instruments
+// 116 Instruments
+// 117 Instruments
+// 118 Instruments
+// 119 Instruments
+// 120 Instruments
+// 121 Instruments
+// 122 Instruments
+// 123 Instruments
+// 124 Instruments
+// 125 Instruments
+// 126 Instruments
+// 127 Instruments
+// 128 Instruments
+union Instrument inst_bank_tts_cafe[] = {
+    /* 000 */ { .pcm = &instrument_pcm_5290 } , { .pcm = &instrument_pcm_5291 } , { .pcm = &instrument_pcm_5292 } , { .pcm = &instrument_pcm_5293 },
+    /* 004 */ { .pcm = &instrument_pcm_5294 } , { .pcm = &instrument_pcm_5295 } , { .pcm = &instrument_pcm_5296 } , { .pcm = &instrument_pcm_5297 },
+    /* 008 */ { .pcm = &instrument_pcm_5298 } , { .pcm = &instrument_pcm_5299 } , { .pcm = &instrument_pcm_5300 } , { .pcm = &instrument_pcm_5301 },
+    /* 012 */ { .pcm = &instrument_pcm_5302 } , { .pcm = &instrument_pcm_5303 } , { .pcm = &instrument_pcm_5304 } , { .pcm = &instrument_pcm_5305 },
+    /* 016 */ { .pcm = &instrument_pcm_5306 } , { .pcm = &instrument_pcm_5307 } , { .pcm = &instrument_pcm_5308 } , { .pcm = &instrument_pcm_5309 },
+    /* 020 */ { .pcm = &instrument_pcm_5310 } , { .pcm = &instrument_pcm_5311 } , { .pcm = &instrument_pcm_5312 } , { .pcm = &instrument_pcm_5313 },
+    /* 024 */ { .pcm = &instrument_pcm_5314 } , { .pcm = &instrument_pcm_5315 } , { .pcm = &instrument_pcm_5316 } , { .pcm = &instrument_pcm_5317 },
+    /* 028 */ { .pcm = &instrument_pcm_5318 } , { .pcm = &instrument_pcm_5319 } , { .pcm = &instrument_pcm_5320 } , { .pcm = &instrument_pcm_5321 },
+    /* 032 */ { .pcm = &instrument_pcm_5322 } , { .pcm = &instrument_pcm_5323 } , { .pcm = &instrument_pcm_5324 } , { .pcm = &instrument_pcm_5325 },
+    /* 036 */ { .pcm = &instrument_pcm_5326 } , { .pcm = &instrument_pcm_5327 } , { .pcm = &instrument_pcm_5328 } , { .pcm = &instrument_pcm_5329 },
+    /* 040 */ { .pcm = &instrument_pcm_5330 } , { .pcm = &instrument_pcm_5331 } , { .pcm = &instrument_pcm_5332 } , { .pcm = &instrument_pcm_5333 },
+    /* 044 */ { .pcm = &instrument_pcm_5334 } , { .pcm = &instrument_pcm_5335 } , { .pcm = &instrument_pcm_5336 } , { .pcm = &instrument_pcm_5337 },
+    /* 048 */ { .pcm = &instrument_pcm_5338 } , { .pcm = &instrument_pcm_5339 } , { .pcm = &instrument_pcm_5340 } , { .pcm = &instrument_pcm_5341 },
+    /* 052 */ { .pcm = &instrument_pcm_5342 } , { .pcm = &instrument_pcm_5343 } , { .pcm = &instrument_pcm_5344 } , { .pcm = &instrument_pcm_5345 },
+    /* 056 */ { .pcm = &instrument_pcm_5346 } , { .pcm = &instrument_pcm_5347 } , { .pcm = &instrument_pcm_5348 } , { .pcm = &instrument_pcm_5349 },
+    /* 060 */ { .pcm = &instrument_pcm_5350 } , { .pcm = &instrument_pcm_5351 } , { .pcm = &instrument_pcm_5352 } , { .pcm = &instrument_pcm_5353 },
+    /* 064 */ { .pcm = &instrument_pcm_5354 } , { .pcm = &instrument_pcm_5355 } , { .pcm = &instrument_pcm_5356 } , { .pcm = &instrument_pcm_5357 },
+    /* 068 */ { .pcm = &instrument_pcm_5358 } , { .pcm = &instrument_pcm_5359 } , { .pcm = &instrument_pcm_5360 } , { .pcm = &instrument_pcm_5361 },
+    /* 072 */ { .pcm = &instrument_pcm_5362 } , { .pcm = &instrument_pcm_5363 } , { .pcm = &instrument_pcm_5364 } , { .pcm = &instrument_pcm_5365 },
+    /* 076 */ { .pcm = &instrument_pcm_5366 } , { .pcm = &instrument_pcm_5367 } , { .pcm = &instrument_pcm_5368 } , { .pcm = &instrument_pcm_5369 },
+    /* 080 */ { .pcm = &instrument_pcm_5370 } , { .pcm = &instrument_pcm_5371 } , { .pcm = &instrument_pcm_5372 } , { .pcm = &instrument_pcm_5373 },
+    /* 084 */ { .pcm = &instrument_pcm_5374 } , { .pcm = &instrument_pcm_5375 } , { .pcm = &instrument_pcm_5376 } , { .pcm = &instrument_pcm_5377 },
+    /* 088 */ { .pcm = &instrument_pcm_5378 } , { .pcm = &instrument_pcm_5379 } , { .pcm = &instrument_pcm_5380 } , { .pcm = &instrument_pcm_5381 },
+    /* 092 */ { .pcm = &instrument_pcm_5382 } , { .pcm = &instrument_pcm_5383 } , { .pcm = &instrument_pcm_5384 } , { .pcm = &instrument_pcm_5385 },
+    /* 096 */ { .pcm = &instrument_pcm_5386 } , { .pcm = &instrument_pcm_5387 } , { .pcm = &instrument_pcm_5388 } , { .pcm = &instrument_pcm_5389 },
+    /* 100 */ { .pcm = &instrument_pcm_5390 } , { .pcm = &instrument_pcm_5391 } , { .pcm = &instrument_pcm_5392 } , { .pcm = &instrument_pcm_5393 },
+    /* 104 */ { .pcm = &instrument_pcm_5394 } , { .pcm = &instrument_pcm_5395 } , { .pcm = &instrument_pcm_5396 } , { .pcm = &instrument_pcm_5397 },
+    /* 108 */ { .pcm = &instrument_pcm_5398 } , { .pcm = &instrument_pcm_5399 } , { .pcm = &instrument_pcm_5400 } , { .pcm = &instrument_pcm_5401 },
+    /* 112 */ { .pcm = &instrument_pcm_5402 } , { .pcm = &instrument_pcm_5403 } , { .pcm = &instrument_pcm_5404 } , { .pcm = &instrument_pcm_5405 },
+    /* 116 */ { .pcm = &instrument_pcm_5406 } , { .pcm = &instrument_pcm_5407 } , { .pcm = &instrument_pcm_5408 } , { .pcm = &instrument_pcm_5409 },
+    /* 120 */ { .pcm = &instrument_pcm_5410 } , { .pcm = &instrument_pcm_5411 } , { .pcm = &instrument_pcm_5412 } , { .pcm = &instrument_pcm_5413 },
+    /* 124 */ { .pcm = &instrument_pcm_5414 } , { .pcm = &instrument_pcm_5415 } , { .pcm = &instrument_pcm_5416 } , { .pcm = &instrument_pcm_5417 }
+};
+
+// 1 Instruments
+// 1 Instruments
+// 2 Instruments
+// 3 Instruments
+// 4 Instruments
+// 5 Instruments
+// 6 Instruments
+// 7 Instruments
+// 8 Instruments
+// 9 Instruments
+// 10 Instruments
+// 11 Instruments
+// 12 Instruments
+union Instrument inst_bank_tts_cafe2[] = {
+    /* 000 */ { .pcm = &instrument_pcm_5418 } , { .pcm = &instrument_pcm_5419 } , { .pcm = &instrument_pcm_5420 } , { .pcm = &instrument_pcm_5421 },
+    /* 004 */ { .pcm = &instrument_pcm_5422 } , { .pcm = &instrument_pcm_5423 } , { .pcm = &instrument_pcm_5424 } , { .pcm = &instrument_pcm_5425 },
+    /* 008 */ { .pcm = &instrument_pcm_5426 } , { .pcm = &instrument_pcm_5427 } , { .pcm = &instrument_pcm_5428 } , { .pcm = &instrument_pcm_5429 }
 };

@@ -11,6 +11,64 @@
 /* CAFE SCENE */
 
 
+#include "data/scenes/cafe/tts_voices.inc.c"
+#include "data/scenes/game_select/tts_voices.inc.c"   /* ゲーム名を差し込むため */
+#include "src/tts_speech.inc.c"
+
+// 会話文そのものをキーにして音声を引く。読み上げ表は文字列のハッシュを
+// 持っているので、会話データ側には手を入れずに済む。
+// tools/tts/extract_cafe.py と同じ FNV-1a。
+static u32 cafe_tts_hash(const char *text) {
+    u32 hash = 0x811C9DC5;
+
+    while (*text != '\0') {
+        hash ^= (u8)*text++;
+        hash *= 0x01000193;
+    }
+    return hash;
+}
+
+
+// 表示される 1 ページ分を読み上げる。表にない文（実行時に組み立てた文など）は黙る。
+static void cafe_tts_speak_page(const char *text) {
+    u32 hash;
+    u32 i;
+
+    if (text == NULL) {
+        return;
+    }
+
+    hash = cafe_tts_hash(text);
+    for (i = 0; i < TTS_CAFE_TABLE_LEN; i++) {
+        if (tts_cafe_table[i].hash == hash) {
+            tts_speak(tts_cafe_table[i].phrase);
+            return;
+        }
+    }
+}
+
+
+// 「固定文 + ゲーム名 + 固定文」で組み立てられる台詞。ゲーム名はゲームセレクトと
+// 同じ音声を借りてくるので、前後の固定文だけ録音してあればよい。
+static void cafe_tts_speak_about_level(u32 templateID, s32 levelID) {
+    const struct TtsPhrase *name = NULL;
+    u32 i;
+
+    for (i = 0; i < TTS_VOICE_TABLE_LEN; i++) {
+        if (tts_voice_table[i].levelID == levelID) {
+            name = tts_voice_table[i].phrase;
+            break;
+        }
+    }
+
+    tts_build_reset();
+    tts_build_add(&tts_cafe_part_table[templateID * 2]);
+    tts_build_add(name);
+    tts_build_add(&tts_cafe_part_table[(templateID * 2) + 1]);
+    tts_build_speak();
+}
+
+
 // Set Level Session Play Time
 void cafe_session_init_level_playtime(struct LevelPlayActivity *activity) {
     activity->timeOfLastPlay = get_total_playtime(T_MINUTE);
@@ -292,6 +350,7 @@ void cafe_print_dialogue(void) {
     const char **dialogue;
     const char *string;
     const char *levelName;
+    s32 ttsLevelID = LEVEL_NULL;
     char *s;
     u32 playtime;
     u32 topic;
@@ -403,11 +462,15 @@ void cafe_print_dialogue(void) {
                     topic = CAFE_TOPIC_REMEMBERING;
                 }
                 levelName = game_select_get_level_name(activity->levelID);
+                ttsLevelID = activity->levelID;
             } else {
                 if ((D_030046a8->data.campaignState == CAMPAIGN_STATE_AVAILABLE)
                   && (D_030046a8->data.playsUntilNextCampaign < 3)
                   && !D_030046a8->data.unk291) {
                     levelName = get_level_name_from_campaign(D_030046a8->data.currentCampaign);
+                    ttsLevelID = get_level_id_from_grid_xy(
+                            campaign_gifts_table[D_030046a8->data.currentCampaign].x,
+                            campaign_gifts_table[D_030046a8->data.currentCampaign].y);
                     topic = CAFE_TOPIC_UPCOMING_CAMPAIGN;
                 }
             }
@@ -425,6 +488,7 @@ void cafe_print_dialogue(void) {
                     strcat(s, "\0054" "\0018" "で\n");
                     strcat(s, "パーフェクト　だしたんだって！？");
                     string = s;
+                    cafe_tts_speak_about_level(0, ttsLevelID);
                     activity->levelID = LEVEL_NULL;
                     dialogueTask = CAFE_EV_CAMPAIGN_CLEAR_00;
                     break;
@@ -441,6 +505,7 @@ void cafe_print_dialogue(void) {
                     strcat(s, "\0054" "\0018" "で\n");
                     strcat(s, "行きづまってませんか？\n" "\n");
                     string = s;
+                    cafe_tts_speak_about_level(1, ttsLevelID);
                     gCafe->levelToClear = activity->levelID;
                     activity->levelID = LEVEL_NULL;
                     dialogueTask = CAFE_EV_OFFER_CLEAR_00;
@@ -457,6 +522,7 @@ void cafe_print_dialogue(void) {
                     strcat(s, "\0054" "\0018" "に\n");
                     strcat(s, "てこずってるんですねぇ。\n" "\n");
                     string = s;
+                    cafe_tts_speak_about_level(2, ttsLevelID);
                     dialogue = cafe_dialogue_keep_trying;
                     activity->levelID = LEVEL_NULL;
                     break;
@@ -473,6 +539,7 @@ void cafe_print_dialogue(void) {
                     strcat(s, "\0054" "\0018" "　ばかり\n");
                     strcat(s, "してるみたいですね。");
                     string = s;
+                    cafe_tts_speak_about_level(3, ttsLevelID);
                     activity->levelID = LEVEL_NULL;
                     dialogueTask = CAFE_EV_CAMPAIGN_ADVICE_00;
                     break;
@@ -498,6 +565,7 @@ void cafe_print_dialogue(void) {
                               "パーフェクトキャンペーンを\n"
                               "するそうですヨ。");
                     string = s;
+                    cafe_tts_speak_about_level(4, ttsLevelID);
                     dialogueTask = CAFE_EV_UPCOMING_CAMPAIGN_00;
                     D_030046a8->data.unk291 = TRUE;
                     break;
@@ -676,6 +744,11 @@ void cafe_print_dialogue(void) {
     text_printer_show_text(gCafe->printer, TRUE);
     text_printer_set_string(gCafe->printer, string);
 
+    // 実行時に組み立てた台詞は各 case で読み上げ済みなので、ここでは拾わない。
+    if (string != gCafe->string) {
+        cafe_tts_speak_page(string);
+    }
+
     if (dialogueExhausted) {
         beatscript_disable_loops();
     }
@@ -792,6 +865,8 @@ void cafe_scene_paused(void *sVar, s32 dArg) {
 
 // Scene Update (Active)
 void cafe_scene_update(void *sVar, s32 dArg) {
+    tts_update();
+
     if (cafe_scene_inputs_enabled()) {
         cafe_update_dialogue_inputs();
     }

@@ -170,6 +170,8 @@ enum InstrumentBanksEnum {
     /* 116 */ INST_BANK_TTS_OK,
     /* 117 */ INST_BANK_TTS_SUPERB,
     /* 118 */ INST_BANK_TTS_MENU,
+    /* 119 */ INST_BANK_TTS_CAFE,
+    /* 120 */ INST_BANK_TTS_CAFE2,
 };
 
 
